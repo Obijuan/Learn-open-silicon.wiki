@@ -25,7 +25,7 @@ Pero vamos a empezar por el principio, los átomos
 
 Toda la materia que está a nuestro alrededor está formada por átomos. El átomo más sencillo es el de hidrógeno, H, que tiene un núcleo con solo un  **protón**, y hay un único **electrón** que lo orbita
 
-En la naturaleza no hay átomos de hidrógeno aislados, sino que están combinados con otros elementos, o consigo mismo. Así, cuando hablamos de hidrógeno como gas, nos estamos refiriendo a la molécula $H_2$, compuesta por la unión de 2 átomos de hidrógeno
+En la naturaleza no hay átomos de hidrógeno aislados, sino que están combinados con otros elementos, o consigo mismo. Cuando hablamos de hidrógeno como gas, nos estamos refiriendo a la molécula $H_2$, compuesta por la unión de 2 átomos de hidrógeno
 
 
 
