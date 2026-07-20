@@ -10,11 +10,11 @@ En este borrador voy a ir aprendiendo y profundizando sobre todo esto
 
 * [Introducción](https://github.com/Obijuan/Learn-open-silicon/wiki#introducci%C3%B3n)  
 
-🚧 TODO 🚧  
-
 # Introducción
 
 🚧 TODO 🚧  
 
 # Materiales conductores
+
+🚧 TODO 🚧  
 
