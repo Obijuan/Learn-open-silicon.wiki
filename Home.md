@@ -41,6 +41,9 @@ El resto de elementos siguen este simple patrón: cada vez tienen un protón má
 
 Pues bien, el átomo de cobre (Cu) tiene **29** protones y 29 electrones, por eso tiene asignado el número 29
 
+El cobre, como material, está formado por millones de átomos agrupados formando una estructura 3D, que denominamos **estructura cristalina**. Están empaquetamos en una estructura de tipo **Cúbica Centrada en las Caras** que es **muy compacta**. En este dibujo se muestra esta estructura, suponiendo que los átomos son **esferas**
+
+(Dibujo)   
 
 🚧 TODO 🚧  
 
