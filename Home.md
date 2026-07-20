@@ -31,13 +31,15 @@ En la naturaleza no hay átomos de hidrógeno aislados, sino que están combinad
 
 Aunque en la naturaleza hay muchísimos tipos de minerales y materiales, es sorprendente la simplicidad subyacente a todos ellos. Al final están compuestas por átomos unidos entre sí. Y lo único en que se diferencian estos átomos es en la cantidad de protones que hay que hay en el núcleo. Esto permite organizarlos fácilmente en la conocida **tabla periódica de los elementos**. El hidrógeno tiene sólo 1 protón, por lo que se le asigna el número 1.
 
-El siguiente elemento es el Helio, cuyo símbolo es **He**, que está formado por 2 protones. En su núclero hay 2 protones, que están orbitados por 2 electrones
+El siguiente elemento es el Helio, cuyo símbolo es **He**, que está formado por 2 protones. En su núcleo hay 2 protones, que están orbitados por 2 electrones
 
 A diferencia del hidrógeno, el Helio NO SE COMBINA CON NADA. Por eso recibe el nombre de **gas inerte**. Es un átomo muy estable, que no interacciona con ningún otro átomo, ni siquiera consigo mismo. Como tiene 2 protones en el núcleo, su número asignado es el 2
 
 ## El átomo de cobre
 
+El resto de elementos siguen este simple patrón: cada vez tienen un protón más. El litio (Li) tiene 3, el Berilio (Be) 4, el Boro (B) 5... con sus correspondientes electrones
 
+Pues bien, el átomo de cobre (Cu) tiene **29** protones y 29 electrones, por eso tiene asignado el número 29
 
 
 🚧 TODO 🚧  
