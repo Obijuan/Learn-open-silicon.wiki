@@ -1,3 +1,11 @@
+# Viaje al centro de los chips
+
+🚧 TODO 🚧  
+
+# Contenido
+
+🚧 TODO 🚧  
+
 # Introducción
 
 Notas y documentacion sobre el nivel más bajo de los circuitos: transistores en silicio. Es el nivel fundamental, que enlaza directamente con los átomos, la física y la química. Todo el edificio de nuestra tecnología actual parte de este punto
