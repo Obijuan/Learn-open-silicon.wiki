@@ -26,11 +26,17 @@ En nuestros **modelos simplificados**, vamos a representar cada átomo como una 
 
 Este modelo, aunque simplificado, es lo suficientemente preciso como para entender la disposición de los átomos para formar materiales. Utilizando un [microscopio de efecto tunel](https://es.wikipedia.org/wiki/Microscopio_de_efecto_t%C3%BAnel) es posible visualizar los átomos, y apreciar cómo se distribuyen en los mateales
 
-Esta es la famosa imagen [IBM en átomos](https://en.wikipedia.org/wiki/IBM_%28atoms%29) donde los científicos de la empresa **IBM** escribieron el nombre de la compañía utilizando 35 átomos de xenón (Xe)
+Esta es la famosa imagen [IBM en átomos](https://en.wikipedia.org/wiki/IBM_%28atoms%29) de 1989 donde los científicos de la empresa **IBM** escribieron el nombre de la compañía utilizando 35 átomos de xenón (Xe)
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/IBM_in_atoms.gif)  
 
 Los átomos se observan como si fuesen pequeñas "bolitas"  
+
+En 2013 fueron un paso más lejos y crearon la película [Un chico y su átomo](https://es.wikipedia.org/wiki/Un_chico_y_su_%C3%A1tomo): un corto de animación creado usando átomos
+
+🚧 TODO 🚧  
+
+https://www.youtube.com/watch?v=oSCX78-8-q0
  
 🚧 TODO 🚧  
 * https://en.wikipedia.org/wiki/IBM_%28atoms%29
