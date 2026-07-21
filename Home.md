@@ -36,10 +36,11 @@ En 2013 los científicos de IBM fueron un paso más lejos y crearon la película
 
 [![Click to see the youtube video](http://img.youtube.com/vi/oSCX78-8-q0/0.jpg)](https://www.youtube.com/watch?v=oSCX78-8-q0)
 
+Esta es la representación que vamos a utilizar nosotros. En esta imagen se muestra un átomo apoyado en una superficie que para nosotros será el **suelo**
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/01-atomo-esfera.svg)  
  
 🚧 TODO 🚧  
-* Dibujo: Un átomo como esfera
 * Dibujo: Núcleo con protones y electrones...
 
 # Materiales conductores
