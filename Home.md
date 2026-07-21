@@ -18,8 +18,15 @@ Antes de entender la tecnología de los chips y los circuitos digitales, vamos a
 
 El objetivo no es mostrar los modelos reales, que tienen bastante complicación, sino aproximaciones simplistas donde se recojan las ideas principales que nos permitan entender los principios subyacentes. A  partir de ellos iremos presentando, concepto a concepto, la tecnología de los chips
 
-# Punto de partida: Los átomos 
+# Punto de partida: Los átomos
+
+Toda la **materia** que está a nuestro alrededor está formada por **átomos**. Este conocimiento lo hemos obtenido gracias a los **científicos**, cuya misión es desvelar los secretos de **la naturaleza**, y obtener sus **leyes fundamentales**
+
+En nuestros **modelos simplificados**, vamos a representar cada átomo como una **esfera** que ocupa un volumen. Esto **NO ES LA REALIDAD**. Los átomos **NO SON ESFERAS**. Sin embargo es una **representación simplificada** que nos sirve para entender las ideas principales de los chips
+ 
 🚧 TODO 🚧  
+* Dibujo: Un átomo como esfera
+* Dibujo: Núcleo con protones y electrones...
 
 # Materiales conductores
 
