@@ -23,8 +23,17 @@ El objetivo no es mostrar los modelos reales, que tienen bastante complicación,
 Toda la **materia** que está a nuestro alrededor está formada por **átomos**. Este conocimiento lo hemos obtenido gracias a los **científicos**, cuya misión es desvelar los secretos de **la naturaleza**, y obtener sus **leyes fundamentales**
 
 En nuestros **modelos simplificados**, vamos a representar cada átomo como una **esfera** que ocupa un volumen. Esto **NO ES LA REALIDAD**. Los átomos **NO SON ESFERAS**. Sin embargo es una **representación simplificada** que nos sirve para entender las ideas principales de los chips
+
+Este modelo, aunque simplificado, es lo suficientemente preciso como para entender la disposición de los átomos para formar materiales. Utilizando un [microscopio de efecto tunel](https://es.wikipedia.org/wiki/Microscopio_de_efecto_t%C3%BAnel) es posible visualizar los átomos, y apreciar cómo se distribuyen en los mateales
+
+Esta es la famosa imagen [IBM en átomos](https://en.wikipedia.org/wiki/IBM_%28atoms%29) donde los científicos de la empresa **IBM** escribieron el nombre de la compañía utilizando 35 átomos de xenón (Xe)
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/IBM_in_atoms.gif)  
+
+Los átomos se observan como si fuesen pequeñas "bolitas"  
  
 🚧 TODO 🚧  
+* https://en.wikipedia.org/wiki/IBM_%28atoms%29
 * Dibujo: Un átomo como esfera
 * Dibujo: Núcleo con protones y electrones...
 
@@ -60,3 +69,6 @@ El cobre, como material, está formado por millones de átomos agrupados formand
 
 🚧 TODO 🚧  
 
+# Créditos
+
+* Imagen [IBM en átomos](https://en.wikipedia.org/wiki/IBM_%28atoms%29) By IBM Almaden Research Center - https://web.archive.org/web/20210510184405/https://foresight.org/UTF/Unbound_LBW/chapt_4.html, Fair use, https://en.wikipedia.org/w/index.php?curid=36514818
