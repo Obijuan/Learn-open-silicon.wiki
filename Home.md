@@ -40,8 +40,14 @@ Esta es la representación que vamos a utilizar nosotros. En esta imagen se mues
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/01-atomo-esfera.svg)  
  
+Nuestro átomo parece una bola de billar, pero no nos dejemos engañar por este modelo simplificado. En realidad el átomo está prácticamente vacío. En su interior tiene un **núcleo**, muy muy muy pequeño en comparación con su volumen total. Alrededor de este núcleo están los **electrones** orbitando, que son una partículas con carga negativa
+
+Si bien también estamos representando los electrones como "bolitas" más pequeñas, en realidad NO LO SON tampoco. En este modelo nos los vamos a imaginar como pequeños puntos que se mueven a muchísima velocidad
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/02-atomo-esfera-nucleo.svg)  
+
 🚧 TODO 🚧  
-* Dibujo: Núcleo con protones y electrones...
+* Dibujo: Dibujo del núcleo
 
 # Materiales conductores
 
