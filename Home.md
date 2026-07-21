@@ -34,9 +34,11 @@ Los átomos se observan como si fuesen pequeñas "bolitas"
 
 En 2013 fueron un paso más lejos y crearon la película [Un chico y su átomo](https://es.wikipedia.org/wiki/Un_chico_y_su_%C3%A1tomo): un corto de animación creado usando átomos
 
+[![Click to see the youtube video](http://img.youtube.com/vi/oSCX78-8-q0/0.jpg)](https://www.youtube.com/watch?v=oSCX78-8-q0)
+
 🚧 TODO 🚧  
 
-https://www.youtube.com/watch?v=oSCX78-8-q0
+
  
 🚧 TODO 🚧  
 * https://en.wikipedia.org/wiki/IBM_%28atoms%29
