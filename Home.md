@@ -13,6 +13,11 @@ En este borrador voy a ir aprendiendo y profundizando sobre todo esto
 
 # Introducción
 
+Antes de entender la tecnología de los chips y los circuitos digitales, vamos a empezar por el principio: **los átomos**. De esta manera veremos cómo se ha construido el edificio tecnológico a partir de conceptos científicos fundamentales
+
+El objetivo no es mostrar los modelos reales, que tienen bastante complicación, sino aproximaciones simplistas donde se recojan las ideas principales que nos permitan entender los principios subyacentes. A  partir de ellos iremos presentando, concepto a concepto, la tecnología de los chips
+
+# Punto de partida: Los átomos 
 🚧 TODO 🚧  
 
 # Materiales conductores
