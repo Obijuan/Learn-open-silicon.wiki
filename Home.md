@@ -101,7 +101,7 @@ Otra clave en la diferencia entre los átomos es en dónde se sitúan **los órb
 
 # Materiales conductores
 
-En la naturaleza existen materiales que tienen la capacidad de **conducir la electricidad**. Cuando se someten a la acción de un campo eléctrico, los electrones se desplazan por el material. Uno de los elementos más conductore que existen es el **cobre**, que es el que utilizaremos como ejemplo. La mayoría de los cables que utilizamos para conectar nuestros aparatos electrónicos utilizan **cables de coble**
+En la naturaleza existen materiales que tienen la capacidad de **conducir la electricidad**. Cuando se someten a la acción de un **campo eléctrico**, los electrones se desplazan por el material. Uno de los elementos más conductores que existen es el **cobre**, que es el que utilizaremos como ejemplo. La mayoría de los cables que utilizamos para conectar nuestros aparatos electrónicos utilizan **cables de coble**
 
 ## El átomo de cobre
 
