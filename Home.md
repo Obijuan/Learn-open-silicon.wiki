@@ -133,6 +133,8 @@ Cada átomo de cobre **comparte su electrón exterior** con el resto, formándos
 
 En este orbital del enlace metálico es donde los electrones se están moviendo libremente por todo el material. Y estos son los electrones que reaccionan a los campos eléctricos. Debido a esto, el material **conduce la electricidad**
 
+Cuando tenemos un material de cobre, como un cable, **sin conectar** a ninguna **fuente de tensión**, los electrones se mueven, pero su **desplazamiento medio es 0**. Es decir, que no producen ninguna corriente eléctrica media
+
 🚧 TODO 🚧  
 
 
