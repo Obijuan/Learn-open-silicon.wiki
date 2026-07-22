@@ -57,9 +57,11 @@ La masa del átomo se encuentra en las partículas del núcleo. Los electrones t
 
 ## Clasificando átomos
 
-¿En qué se diferencian unos átomos de otros? Sólo en la **cantidad de protones**. Los neutrones aportan masa, pero no tienen carga. Las partículas que nos interesan son los protones, con carga positiva, y los electrones, negativa. Los protones están fijos en el núcleo, mientras que los electrones se mueven alrededor, siguiendo unos orbitales
+Aunque en la naturaleza hay muchísimos tipos de minerales y materiales, es sorprendente la simplicidad subyacente a todos ellos. Al final están compuestas por **átomos** unidos entre sí. Y lo único en que se diferencian estos átomos es en la **cantidad de protones** que hay que hay en el núcleo. 
 
-Lo interesante es conocer cómo van apareciendo los átomos de los diferentes elementos. Su única diferencia es en la cantidad de protones (y sus correspondientes electrones que neutralizan la carga positiva). Es sorprendente cómo añadiendo un único protón, un elemento se convierte en otro. Pero vamos a empezar por el principio...
+Los neutrones aporta masa, pero no tienen carga. Y no cambian las propiedades fundamentales de los materiales. Por ello, nos centraremos en las dos partículas fundamentales: los electrones con la carga negativa y los protones con la positiva
+
+Los diferentes átomos los podemos clasificar atendiendo al **número de protones** que tienen. Y sólo eso. Basta con añadir un protón más al núcleo de un elemento para convertirlo en otro diferente. Es increible cómo toda la complejidad de los materiales queda reducida sólo a eso: elementos que difieren en la cantidad de protones. Pero vamos a empezar por el principio...
 
 ## El átomo de hidrógeno
 
