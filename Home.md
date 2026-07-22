@@ -119,7 +119,9 @@ Para entender mejor esta estructura lo mejor es abrir el archivo 3D en FreeCAD: 
 
 En esta serie de imágenes lo vemos desglosado en capas. Utilizamos un cubo como referencia. En la primera capa se sitúan 5 átomos de sobre: 4 en los vértices y uno en el centro de la cara inferior, que se apoya en el suelo
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/08-Cobre-cristal-layer0.svg)  
 
+En los huecos dejados por la capa 0, situados 4 átomos. Coinciden con los 4 centros de las caras verticales del cubo de referencia
 
 🚧 TODO 🚧  
 
