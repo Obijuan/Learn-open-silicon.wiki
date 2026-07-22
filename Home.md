@@ -92,6 +92,8 @@ A diferencia del hidrógeno, el Helio NO SE COMBINA CON NADA. Por eso recibe el 
 
 La molécula de hidrógeno $H_2$ tiene también 2 protones, y 2 electrones, pero es COMPLETAMENTE DIFERENTE. Es un elemento diferente. De hecho, el hidrógeno como gas es inflamable (explota en presencia de oxígeno), mientras que el He es inerte. No reacciona con nada
 
+## El resto de átomos
+
 🚧 TODO 🚧  
 
 
