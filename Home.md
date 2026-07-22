@@ -84,16 +84,16 @@ En esta molécula, los dos electrones pertenecen a ambos núcleos. Es una unión
 
 ## El átomo de Helio
 
+El siguiente elemento es el Helio, cuyo símbolo es **He**, que está formado por 2 protones, y tiene 2 electrones orbitando. Su número atómico es 2
+
 🚧 TODO 🚧  
 
-Aunque en la naturaleza hay muchísimos tipos de minerales y materiales, es sorprendente la simplicidad subyacente a todos ellos. Al final están compuestas por átomos unidos entre sí. Y lo único en que se diferencian estos átomos es en la cantidad de protones que hay que hay en el núcleo. Esto permite organizarlos fácilmente en la conocida **tabla periódica de los elementos**. El hidrógeno tiene sólo 1 protón, por lo que se le asigna el número 1.
-
-El siguiente elemento es el Helio, cuyo símbolo es **He**, que está formado por 2 protones. En su núcleo hay 2 protones, que están orbitados por 2 electrones
+(Dibujo)  
 
 A diferencia del hidrógeno, el Helio NO SE COMBINA CON NADA. Por eso recibe el nombre de **gas inerte**. Es un átomo muy estable, que no interacciona con ningún otro átomo, ni siquiera consigo mismo. Como tiene 2 protones en el núcleo, su número asignado es el 2
 
 
-🚧 TODO 🚧  
+
 
 
 # Materiales conductores
