@@ -15,6 +15,7 @@ En este borrador voy a ir aprendiendo y profundizando sobre todo esto
   * [El átomo de helio](#el-%C3%A1tomo-de-helio)  
   * [El resto de átomos](#el-resto-de-%C3%A1tomos)  
 * [Materiales conductores](#materiales-conductores)  
+  * [El átomo de cobre](#el-%C3%A1tomo-de-cobre)  
 
 # Introducción
 
