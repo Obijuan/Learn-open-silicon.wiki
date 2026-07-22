@@ -53,6 +53,11 @@ El núcleo está compuesto por dos tipos de partículas: los protones, que tiene
 
 La masa del átomo se encuentra en las partículas del núcleo. Los electrones tienen masa, pero es despreciable frente a la de protones y neutrones
 
+## Clasificando átomos
+
+¿En qué se diferencian unos átomos de otros? Sólo en la **cantidad de protones**. Los neutrones aportan masa, pero no tienen carga. Las partículas que nos interesan son los protones, con carga positiva, y los electrones, negativa. Los protones están fijos en el núcleo, mientras que los electrones se mueven alrededor, siguiendo unos orbitales
+
+Lo interesante es conocer cómo van apareciendo los átomos de los diferentes elementos. Su única diferencia es en la cantidad de protones (y sus correspondientes electrones que neutralizan la carga positiva)
 
 🚧 TODO 🚧  
 
