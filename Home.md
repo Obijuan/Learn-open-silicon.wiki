@@ -129,10 +129,11 @@ Por último están los átomos de la cara superior, que es igual a la inferior: 
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/10-Cobre-cristal-layer2.svg)  
 
+Cada átomo de cobre **comparte su electrón exterior** con el resto, formándose un **orbital gigante** que recorre todo el material, manteniendo unidos los átomos de cobre. Esto es lo que se conoce como **enlace metálico**
+
+En este orbital del enlace metálico es donde los electrones se están moviendo libremente por todo el material. Y estos son los electrones que reaccionan a los campos eléctricos. Debido a esto, el material **conduce la electricidad**
+
 🚧 TODO 🚧  
-
-(Dibujo)   
-
 
 
 # Créditos
