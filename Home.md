@@ -136,9 +136,15 @@ En este orbital del enlace metálico es donde los electrones se están moviendo 
 
 ## Comportamiento eléctrico
 
-Cuando tenemos un material de cobre, como un cable, **sin conectar** a ninguna **fuente de tensión**, los electrones se mueven, pero su **desplazamiento medio es 0**. Es decir, que **no producen ninguna corriente eléctrica media**. Decimos que la corriente es 0 ($I=0$)
+Cuando tenemos un material de cobre, como un cable, **sin conectar** a ninguna **fuente de tensión**, los electrones se mueven, pero su **desplazamiento medio es 0**. Es decir, que **no producen ninguna corriente eléctrica media**. La corriente es 0 ($I=0$), aunque hay movimiento de electrones
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/11-Cobre-sin-conexion.svg)  
+
+Ahora conectamos una **fuente de tensión** a ambos extremos del fragmento de cobre para generar un **campo eléctrico**. Todos los electrones libres ahora se desplazan hacia el **polo positivo** (lo que genenera una corriente, que por convenio se dibuja en el sentido del polo positivo al negativo, aunque los electrones van en sentido contrario)
 
 🚧 TODO 🚧  
+
+(Dibujo)  
 
 (Dibujo)  
 
