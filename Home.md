@@ -106,11 +106,9 @@ En la naturaleza existen materiales que tienen la capacidad de **conducir la ele
 
 ## El átomo de cobre
 
+El cobre (Cu) tiene el **número atómico 29**: Es decir, que tiene 29 protones en el núcleo y 29 electrones orbitando
+
 🚧 TODO 🚧  
-
-El resto de elementos siguen este simple patrón: cada vez tienen un protón más. El litio (Li) tiene 3, el Berilio (Be) 4, el Boro (B) 5... con sus correspondientes electrones
-
-Pues bien, el átomo de cobre (Cu) tiene **29** protones y 29 electrones, por eso tiene asignado el número 29
 
 El cobre, como material, está formado por millones de átomos agrupados formando una estructura 3D, que denominamos **estructura cristalina**. Están empaquetamos en una estructura de tipo **Cúbica Centrada en las Caras** que es **muy compacta**. En este dibujo se muestra esta estructura, suponiendo que los átomos son **esferas**
 
