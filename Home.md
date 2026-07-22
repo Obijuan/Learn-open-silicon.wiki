@@ -18,6 +18,7 @@ En este borrador voy a ir aprendiendo y profundizando sobre todo esto
   * [El átomo de cobre](#el-%C3%A1tomo-de-cobre)  
   * [El cobre como material](#el-cobre-como-material)   
   * [Comportamiento eléctrico](#comportamiento-el%C3%A9ctrico)  
+* [El Silio](#el-silicio)  
 
 # Introducción
 
