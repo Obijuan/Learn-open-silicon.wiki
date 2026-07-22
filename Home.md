@@ -47,10 +47,14 @@ Si bien también estamos representando los electrones como "bolitas" más peque�
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/02-atomo-esfera-nucleo.svg)  
 (El dibuno No está a escala)  
 
+El núcleo está compuesto por dos tipos de partículas: los protones, que tienen carga positiva, y los neutrones, sin carga
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/03-nucleo.svg)  
+
+La masa del átomo se encuentra en las partículas del núcleo. Los electrones tienen masa, pero es despreciable frente a la de protones y neutrones
 
 
 🚧 TODO 🚧  
-* Dibujo: Dibujo del núcleo
 
 # Materiales conductores
 
