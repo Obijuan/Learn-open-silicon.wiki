@@ -61,23 +61,29 @@ Aunque en la naturaleza hay muchísimos tipos de minerales y materiales, es sorp
 
 Los neutrones aporta masa, pero no tienen carga. Y no cambian las propiedades fundamentales de los materiales. Por ello, nos centraremos en las dos partículas fundamentales: los electrones con la carga negativa y los protones con la positiva
 
-Los diferentes átomos los podemos clasificar atendiendo al **número de protones** que tienen. Y sólo eso. Basta con añadir un protón más al núcleo de un elemento para convertirlo en otro diferente. Es increible cómo toda la complejidad de los materiales queda reducida sólo a eso: elementos que difieren en la cantidad de protones. Pero vamos a empezar por el principio...
+Los diferentes átomos los podemos clasificar atendiendo al **número de protones** que tienen. Y sólo eso. Basta con añadir un protón más al núcleo de un elemento para convertirlo en otro diferente. Es increible cómo toda la complejidad de los materiales queda reducida sólo a eso: elementos que difieren en la cantidad de protones. 
+
+Atendiendo al número de protones en el núcleo, los elementos se **organizan** muy fácilmente en la conocida [tabla periódica de los elementos(https://es.wikipedia.org/wiki/Tabla_peri%C3%B3dica_de_los_elementos)
+
+Pero vamos a empezar por el principio...
 
 ## El átomo de hidrógeno
 
+El átomo más sencillo es el de **Hidrógeno** (H), que sólo tiene **1 protón** en el núcleo, y **1 electrón orbinando**. Debido a esto, se le asigna el **número 1**. El número de protones se conoce como **Número atómico**. Decimos que el **hidrógeno** tiene **número atómico 1**
+
 🚧 TODO 🚧  
+(Dibujo)  
+
+
+En la naturaleza **no hay átomos de hidrógeno aislados**, sino que están combinados con otros elementos, o consigo mismo. Cuando hablamos de hidrógeno como gas, nos estamos refiriendo a la molécula $H_2$, compuesta por la unión de 2 átomos de hidrógeno
+
+
 
 # Materiales conductores
 
 En la naturaleza existen materiales que tienen la capacidad de **conducir la electricidad**. Cuando se someten a la acción de un campo eléctrico, los electrones se desplazan a por el material. Uno de los elementos más conductore que existen es el **cobre**, que es el que utilizaremos como ejemplo. La mayoría de los cables que utilizamos para conectar nuestros aparatos electrónicos utilizan **cables de coble**
 
 Pero vamos a empezar por el principio, los átomos
-
-## El átomo de hidrógeno--
-
-Toda la materia que está a nuestro alrededor está formada por átomos. El átomo más sencillo es el de hidrógeno, H, que tiene un núcleo con solo un  **protón**, y hay un único **electrón** que lo orbita
-
-En la naturaleza no hay átomos de hidrógeno aislados, sino que están combinados con otros elementos, o consigo mismo. Cuando hablamos de hidrógeno como gas, nos estamos refiriendo a la molécula $H_2$, compuesta por la unión de 2 átomos de hidrógeno
 
 ## El átomo de Helio
 
