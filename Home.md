@@ -71,13 +71,11 @@ Pero vamos a empezar por el principio...
 
 El átomo más sencillo es el de **Hidrógeno** (H), que sólo tiene **1 protón** en el núcleo, y **1 electrón orbinando**. Debido a esto, se le asigna el **número 1**. El número de protones se conoce como **Número atómico**. Decimos que el **hidrógeno** tiene **número atómico 1**
 
-🚧 TODO 🚧  
-(Dibujo)  
-
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/04-hidrogeno.svg)  
 
 En la naturaleza **no hay átomos de hidrógeno aislados**, sino que están combinados con otros elementos, o consigo mismo. Cuando hablamos de hidrógeno como gas, nos estamos refiriendo a la molécula $H_2$, compuesta por la unión de 2 átomos de hidrógeno
 
-
+🚧 TODO 🚧  
 
 # Materiales conductores
 
