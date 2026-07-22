@@ -108,7 +108,9 @@ En la naturaleza existen materiales que tienen la capacidad de **conducir la ele
 
 El cobre (Cu) tiene el **número atómico 29**: Es decir, que tiene 29 protones en el núcleo y 29 electrones orbitando. De todos ellos, 28 están en orbitales estables. Esto significa que son electrones internos que no forman enlaces con otros átomos. Pero queda un **electrón exterior** de baja energía, que tiende a compartirse con otros átomos. A todos los efectos es como si se tratase de un átomo de hidrógeno, que tiene un único electrón que puede compartir con otros átomos
 
-El cobre, como material, está formado por millones de átomos agrupados formando una estructura 3D, que denominamos **estructura cristalina**. Están empaquetados en una estructura de tipo **Cúbica Centrada en las Caras** que es **muy compacta**. En este dibujo se muestra esta estructura:
+## El cobre como material
+
+El cobre, como metal, está formado por millones de átomos agrupados formando una estructura 3D, que denominamos **estructura cristalina**. Están empaquetados en una estructura de tipo **Cúbica Centrada en las Caras** que es **muy compacta**. En este dibujo se muestra esta estructura:
 
 🚧 TODO 🚧  
 
