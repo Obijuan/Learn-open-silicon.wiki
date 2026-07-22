@@ -111,7 +111,9 @@ El cobre (Cu) tiene el **número atómico 29**: Es decir, que tiene 29 protones 
 
 ## El cobre como material
 
-El cobre, como metal, está formado por millones de átomos agrupados formando una estructura 3D, que denominamos **estructura cristalina**. Están empaquetados en una estructura de tipo **Cúbica Centrada en las Caras** que es **muy compacta**. En este dibujo se muestra esta estructura:
+El cobre, como metal, está formado por millones de átomos agrupados formando una estructura 3D, que denominamos **estructura cristalina**. Están empaquetados en una estructura de tipo **Cúbica Centrada en las Caras** que es **muy compacta**. En este dibujo se muestra la estructura, utilizando un cubo como referencia. En total hay **14 átomos** en este cubo: **8** en los **vértices** y **6** en los centros de las caras
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/07-Cobre-cristal.svg)  
 
 🚧 TODO 🚧  
 
