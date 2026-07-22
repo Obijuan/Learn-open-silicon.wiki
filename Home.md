@@ -75,11 +75,25 @@ El átomo más sencillo es el de **Hidrógeno** (H), que sólo tiene **1 protón
 
 En la naturaleza **no hay átomos de hidrógeno aislados**, sino que están combinados con otros elementos, o consigo mismo. Cuando hablamos de hidrógeno como gas, nos estamos refiriendo a la molécula $H_2$, compuesta por la unión de 2 átomos de hidrógeno
 
-En esta **molécula** los dos núcleos de hidrógeno comparten ambos electrones, formando un orbital de 2 electrones compartido entre ambos nucleos. Este nuevo **orbital** lo representamos mediante un elipsoide verde. Cuando los dos núcleos comparten sus electrones para formar este nuevo orbinal, quedan fuertemente unidos mediante lo que llamamos un **enlace covalente**
+En esta **molécula** los dos núcleos de hidrógeno comparten ambos electrones, formando un orbital de 2 electrones compartido entre ambos nucleos. Este nuevo **orbital** lo representamos mediante un elipsoide verde. Cuando los dos núcleos comparten sus electrones para formar este nuevo orbinal, quedan **fuertemente unidos** mediante lo que llamamos un **enlace covalente**
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/05-hidrogeno-covalente.svg)  
+
+En esta molécula, los dos electrones pertenecen a ambos núcleos. Es una unión estable
+
+## El átomo de Helio
 
 🚧 TODO 🚧  
 
-(Dibujo)  
+Aunque en la naturaleza hay muchísimos tipos de minerales y materiales, es sorprendente la simplicidad subyacente a todos ellos. Al final están compuestas por átomos unidos entre sí. Y lo único en que se diferencian estos átomos es en la cantidad de protones que hay que hay en el núcleo. Esto permite organizarlos fácilmente en la conocida **tabla periódica de los elementos**. El hidrógeno tiene sólo 1 protón, por lo que se le asigna el número 1.
+
+El siguiente elemento es el Helio, cuyo símbolo es **He**, que está formado por 2 protones. En su núcleo hay 2 protones, que están orbitados por 2 electrones
+
+A diferencia del hidrógeno, el Helio NO SE COMBINA CON NADA. Por eso recibe el nombre de **gas inerte**. Es un átomo muy estable, que no interacciona con ningún otro átomo, ni siquiera consigo mismo. Como tiene 2 protones en el núcleo, su número asignado es el 2
+
+
+🚧 TODO 🚧  
+
 
 # Materiales conductores
 
@@ -87,13 +101,6 @@ En la naturaleza existen materiales que tienen la capacidad de **conducir la ele
 
 Pero vamos a empezar por el principio, los átomos
 
-## El átomo de Helio
-
-Aunque en la naturaleza hay muchísimos tipos de minerales y materiales, es sorprendente la simplicidad subyacente a todos ellos. Al final están compuestas por átomos unidos entre sí. Y lo único en que se diferencian estos átomos es en la cantidad de protones que hay que hay en el núcleo. Esto permite organizarlos fácilmente en la conocida **tabla periódica de los elementos**. El hidrógeno tiene sólo 1 protón, por lo que se le asigna el número 1.
-
-El siguiente elemento es el Helio, cuyo símbolo es **He**, que está formado por 2 protones. En su núcleo hay 2 protones, que están orbitados por 2 electrones
-
-A diferencia del hidrógeno, el Helio NO SE COMBINA CON NADA. Por eso recibe el nombre de **gas inerte**. Es un átomo muy estable, que no interacciona con ningún otro átomo, ni siquiera consigo mismo. Como tiene 2 protones en el núcleo, su número asignado es el 2
 
 ## El átomo de cobre
 
