@@ -10,6 +10,7 @@ En este borrador voy a ir aprendiendo y profundizando sobre todo esto
 
 * [Introducción](https://github.com/Obijuan/Learn-open-silicon/wiki#introducci%C3%B3n)  
 * [Punto de partida: Los átomos](#punto-de-partida-los-%C3%A1tomos)  
+  * [Clasificando átomos](#clasificando-%C3%A1tomos)  
 * [Materiales conductores](#materiales-conductores)  
 
 # Introducción
