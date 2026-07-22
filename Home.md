@@ -150,7 +150,7 @@ Ahora conectamos una **fuente de tensión** a ambos extremos del fragmento de co
 # El Silicio
 
 🚧 TODO 🚧  
-
+* Elementos aislantes
 
 # Créditos
 
