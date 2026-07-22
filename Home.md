@@ -150,7 +150,7 @@ Ahora conectamos una **fuente de tensión** a ambos extremos del fragmento de co
 # El Silicio
 
 🚧 TODO 🚧  
-* Elementos aislantes
+* Elementos aislantes: Dióxido de silicio (SiO2). Sílice. Forma cristales de cuarzo. Un átomo de silicio rodeado de 4 oxígenos formando un tetraedro. Si - O - Si. La union entre dos tetraedors no es de 180 grados, es de 144 grados
 
 # Créditos
 
