@@ -45,7 +45,7 @@ Nuestro átomo parece una bola de billar, pero no nos dejemos engañar por este 
 Si bien también estamos representando los electrones como "bolitas" más pequeñas, en realidad NO LO SON tampoco. En este modelo nos los vamos a imaginar como pequeños puntos que se mueven a muchísima velocidad, cada uno dentro su propio **orbital**
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/02-atomo-esfera-nucleo.svg)  
-(El dibuno No está a escala)  
+(El dibujo No está a escala)  
 
 El núcleo está compuesto por dos tipos de partículas: los protones, que tienen carga positiva, y los neutrones, sin carga
 
