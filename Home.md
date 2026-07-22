@@ -58,7 +58,9 @@ La masa del átomo se encuentra en las partículas del núcleo. Los electrones t
 
 ¿En qué se diferencian unos átomos de otros? Sólo en la **cantidad de protones**. Los neutrones aportan masa, pero no tienen carga. Las partículas que nos interesan son los protones, con carga positiva, y los electrones, negativa. Los protones están fijos en el núcleo, mientras que los electrones se mueven alrededor, siguiendo unos orbitales
 
-Lo interesante es conocer cómo van apareciendo los átomos de los diferentes elementos. Su única diferencia es en la cantidad de protones (y sus correspondientes electrones que neutralizan la carga positiva)
+Lo interesante es conocer cómo van apareciendo los átomos de los diferentes elementos. Su única diferencia es en la cantidad de protones (y sus correspondientes electrones que neutralizan la carga positiva). Es sorprendente cómo añadiendo un único protón, un elemento se convierte en otro. Pero vamos a empezar por el principio...
+
+## El átomo de hidrógeno
 
 🚧 TODO 🚧  
 
@@ -68,7 +70,7 @@ En la naturaleza existen materiales que tienen la capacidad de **conducir la ele
 
 Pero vamos a empezar por el principio, los átomos
 
-## El átomo de hidrógeno
+## El átomo de hidrógeno--
 
 Toda la materia que está a nuestro alrededor está formada por átomos. El átomo más sencillo es el de hidrógeno, H, que tiene un núcleo con solo un  **protón**, y hay un único **electrón** que lo orbita
 
