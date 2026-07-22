@@ -13,6 +13,7 @@ En este borrador voy a ir aprendiendo y profundizando sobre todo esto
   * [Clasificando átomos](#clasificando-%C3%A1tomos)  
   * [El átomo de hidrógeno](#el-%C3%A1tomo-de-hidr%C3%B3geno)  
   * [El átomo de helio](#el-%C3%A1tomo-de-helio)  
+  * [El resto de átomos](#el-resto-de-%C3%A1tomos)  
 * [Materiales conductores](#materiales-conductores)  
 
 # Introducción
