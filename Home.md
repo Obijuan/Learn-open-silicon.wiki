@@ -123,6 +123,12 @@ En esta serie de imágenes lo vemos desglosado en capas. Utilizamos un cubo como
 
 En los huecos dejados por la capa 0, situados 4 átomos. Coinciden con los 4 centros de las caras verticales del cubo de referencia
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/09-Cobre-cristal-layer1.svg)  
+
+Por último están los átomos de la cara superior, que es igual a la inferior: 4 átomos en los vértices y uno en el centro de la cara superior
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/10-Cobre-cristal-layer2.svg)  
+
 🚧 TODO 🚧  
 
 (Dibujo)   
