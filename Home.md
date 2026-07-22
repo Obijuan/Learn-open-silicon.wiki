@@ -86,13 +86,13 @@ En esta molécula, los dos electrones pertenecen a ambos núcleos. Es una unión
 
 El siguiente elemento es el Helio, cuyo símbolo es **He**, que está formado por 2 protones, y tiene 2 electrones orbitando. Su número atómico es 2
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/06-helio.svg)  
+
+A diferencia del hidrógeno, el Helio NO SE COMBINA CON NADA. Por eso recibe el nombre de **gas inerte**. Es un átomo muy estable, que no interacciona con ningún otro átomo, ni siquiera consigo mismo
+
+La molécula de hidrógeno $H_2$ tiene también 2 protones, y 2 electrones, pero es COMPLETAMENTE DIFERENTE. Es un elemento diferente. De hecho, el hidrógeno como gas es inflamable (explota en presencia de oxígeno), mientras que el He es inerte. No reacciona con nada
+
 🚧 TODO 🚧  
-
-(Dibujo)  
-
-A diferencia del hidrógeno, el Helio NO SE COMBINA CON NADA. Por eso recibe el nombre de **gas inerte**. Es un átomo muy estable, que no interacciona con ningún otro átomo, ni siquiera consigo mismo. Como tiene 2 protones en el núcleo, su número asignado es el 2
-
-
 
 
 
