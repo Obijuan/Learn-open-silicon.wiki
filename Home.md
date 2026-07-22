@@ -95,18 +95,17 @@ La molécula de hidrógeno $H_2$ tiene también 2 protones, y 2 electrones, pero
 
 ## El resto de átomos
 
-🚧 TODO 🚧  
+El siguiente átomo es el de Litio (Li), que tiene número atómico 3, luego el Berilio (Be) con 4, y así sucesivamente con todos los elementos conocidos. Cada nuevo elemento tiene un protón más que el anterior. También tiene más neutrones, pero esto lo vamos a obviar, porque los neutrones sólo aportan masa al átomo, y no es importante para el diseño de circuitos
 
-
+Otra clave en la diferencia entre los átomos es en dónde se sitúan **los órbitales de los electrones**. Cuando más protones, más electrones se necesitan, y estos se sitúan en diferentes orbitales, en regiones diferentes del espacio. Para el estudio de los circuitos lo único que nos interesa es conocer son los electrones situados en **los orbitales más exteriores**, que tiene la **menor energia**, y son los causantes de que los átomos se enlacen a otros átomos
 
 # Materiales conductores
 
-En la naturaleza existen materiales que tienen la capacidad de **conducir la electricidad**. Cuando se someten a la acción de un campo eléctrico, los electrones se desplazan a por el material. Uno de los elementos más conductore que existen es el **cobre**, que es el que utilizaremos como ejemplo. La mayoría de los cables que utilizamos para conectar nuestros aparatos electrónicos utilizan **cables de coble**
-
-Pero vamos a empezar por el principio, los átomos
-
+En la naturaleza existen materiales que tienen la capacidad de **conducir la electricidad**. Cuando se someten a la acción de un campo eléctrico, los electrones se desplazan por el material. Uno de los elementos más conductore que existen es el **cobre**, que es el que utilizaremos como ejemplo. La mayoría de los cables que utilizamos para conectar nuestros aparatos electrónicos utilizan **cables de coble**
 
 ## El átomo de cobre
+
+🚧 TODO 🚧  
 
 El resto de elementos siguen este simple patrón: cada vez tienen un protón más. El litio (Li) tiene 3, el Berilio (Be) 4, el Boro (B) 5... con sus correspondientes electrones
 
