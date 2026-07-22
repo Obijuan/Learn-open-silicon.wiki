@@ -142,11 +142,13 @@ Cuando tenemos un material de cobre, como un cable, **sin conectar** a ninguna *
 
 Ahora conectamos una **fuente de tensión** a ambos extremos del fragmento de cobre para generar un **campo eléctrico**. Todos los electrones libres ahora se desplazan hacia el **polo positivo** (lo que genenera una corriente, que por convenio se dibuja en el sentido del polo positivo al negativo, aunque los electrones van en sentido contrario)
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/12-Cobre-conexion.svg)  
+
+¡OJO! Los electrones que se mueven NO son los 29 del átomo de cobre, sino sólo 1 de cada átomo, que es el que está en el orbital exterior, de baja energía
+
+# El Silicio
+
 🚧 TODO 🚧  
-
-(Dibujo)  
-
-(Dibujo)  
 
 
 # Créditos
