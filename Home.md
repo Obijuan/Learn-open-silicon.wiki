@@ -115,6 +115,12 @@ El cobre, como metal, está formado por millones de átomos agrupados formando u
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/07-Cobre-cristal.svg)  
 
+Para entender mejor esta estructura lo mejor es abrir el archivo 3D en FreeCAD: [07-Cobre-cristal.FCStd](https://github.com/Obijuan/Learn-open-silicon/raw/refs/heads/main/wiki/borrador/images/07-Cobre-cristal.FCStd) y juguetear con él
+
+En esta serie de imágenes lo vemos desglosado en capas. Utilizamos un cubo como referencia. En la primera capa se sitúan 5 átomos de sobre: 4 en los vértices y uno en el centro de la cara inferior, que se apoya en el suelo
+
+
+
 🚧 TODO 🚧  
 
 (Dibujo)   
