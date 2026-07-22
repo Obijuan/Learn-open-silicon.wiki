@@ -136,7 +136,7 @@ En este orbital del enlace metálico es donde los electrones se están moviendo 
 
 ## Comportamiento eléctrico
 
-Cuando tenemos un material de cobre, como un cable, **sin conectar** a ninguna **fuente de tensión**, los electrones se mueven, pero su **desplazamiento medio es 0**. Es decir, que **no producen ninguna corriente eléctrica media**. Decimos que I=0
+Cuando tenemos un material de cobre, como un cable, **sin conectar** a ninguna **fuente de tensión**, los electrones se mueven, pero su **desplazamiento medio es 0**. Es decir, que **no producen ninguna corriente eléctrica media**. Decimos que la corriente es 0 ($I=0$)
 
 🚧 TODO 🚧  
 
