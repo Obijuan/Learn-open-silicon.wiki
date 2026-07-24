@@ -96,9 +96,6 @@ Normalmente las moléculas se representan mediante esferas para los átomos que 
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/05-2-hidrogeno-molecula.svg)  
 
-🚧 TODO 🚧  
-* Apartado molécula de hidrógeno?
-
 ## El átomo de Helio
 
 El siguiente elemento es el Helio, cuyo símbolo es **He**, que está formado por 2 protones, y tiene 2 electrones orbitando. Su número atómico es 2
