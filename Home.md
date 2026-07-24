@@ -169,8 +169,16 @@ El átomo de oxígene tiene el **número 8**, es decir, tiene **8 protones** en 
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/13-atomo-oxigeno.svg)  
 
+El oxígeno tiene 2 electrones sin aparear, y por ello tiende a compartirlos con otros elementos para formar enlaces covalentes
+
+## Molécula de oxígeno
+
+El oxígeno, al igual que le ocurría al hidrógeno, no se encuentra como un átomo aislado, sino que tiende a combinarse con otros átomos, incluso del mismo tipo. En la naturaleza el oxígeno es un gas, que se forma cuando se combina entre sí dos átomos de oxígeno ($O_2$). Esta unión se aproxima como dos enlaces convalentes (aunque la realidad es más compleja)
+
+La molécula de oxígeno $O_2$ la representaremos igual que la de $H_2$: Mediante dos esferas (átomos) unidos mediante un cilindro, que en este caso es un enlace covalente doble, pero ese detalle nos es indiferente
+
+
 🚧 TODO 🚧  
-* Molecula O2 (cultura general)
 * Molecula H2O  (cultura general)
 * Átomo de silicio
 * Dióxido de silicio
