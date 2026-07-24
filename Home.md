@@ -89,6 +89,9 @@ En esta **molécula** los dos núcleos de hidrógeno comparten ambos electrones,
 
 En esta molécula, los dos electrones pertenecen a ambos núcleos. Es una unión estable
 
+🚧 TODO 🚧  
+* Dibujar la molecula H2 con dos esferas y un cilindro. Es la representación típica
+
 ## El átomo de Helio
 
 El siguiente elemento es el Helio, cuyo símbolo es **He**, que está formado por 2 protones, y tiene 2 electrones orbitando. Su número atómico es 2
@@ -161,7 +164,9 @@ El oxígeno es un elemento indispensable en la vida en la tierra, y se encuentra
 El átomo de oxígene tiene el **número 8**, es decir, tiene **8 protones** en el núcleo y **8 electrones** orbitando. Típicamente tiene también **8 neutrones**
 
 🚧 TODO 🚧  
-(Dibujo atomo oxígeno)  
+* (Dibujo atomo oxígeno)
+* Molecula O2 (cultura general)
+* Molecula H2O  (cultura general)
 * Átomo de silicio
 * Dióxido de silicio
 * Comportamiento eléctrico
