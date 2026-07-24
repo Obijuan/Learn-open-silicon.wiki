@@ -177,9 +177,14 @@ El oxígeno, al igual que le ocurría al hidrógeno, no se encuentra como un át
 
 La molécula de oxígeno $O_2$ la representaremos igual que la de $H_2$: Mediante dos esferas (átomos) unidos mediante un cilindro, que en este caso es un enlace covalente doble, pero ese detalle nos es indiferente
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/14-oxigeno-molecula.svg)  
+
+## Molécula de agua
+
+Como el oxígeno tiene esos 2 electrones para compartir, los puede usar para enlazarse con **dos átomos de hidrógeno**, formando la conocidísima molécula de agua $H_2O$, cuyo estado principal en la naturaleza es el líquido
 
 🚧 TODO 🚧  
-* Molecula H2O  (cultura general)
+* (Dibujo molécula de agua)  
 * Átomo de silicio
 * Dióxido de silicio
 * Comportamiento eléctrico
