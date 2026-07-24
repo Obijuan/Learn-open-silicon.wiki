@@ -19,6 +19,7 @@ En este borrador voy a ir aprendiendo y profundizando sobre todo esto
   * [El cobre como material](#el-cobre-como-material)   
   * [Comportamiento eléctrico](#comportamiento-el%C3%A9ctrico)  
 * [Materiales aislantes](#materiales-aislantes)  
+  * [Átomos de oxígeno](#%C3%A1tomos-de-ox%C3%ADgeno)  
 * [El Silicio](#el-silicio)  
 
 # Introducción
