@@ -164,8 +164,9 @@ Existen muchísimos materiales aislantes, la mayoría, pero nos vamos a centrar 
 El oxígeno es un elemento indispensable en la vida en la tierra, y se encuentra en muchísimos compuestos, incluida el agua  
 El átomo de oxígene tiene el **número 8**, es decir, tiene **8 protones** en el núcleo y **8 electrones** orbitando. Típicamente tiene también **8 neutrones**
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/13-atomo-oxigeno.svg)  
+
 🚧 TODO 🚧  
-* (Dibujo atomo oxígeno)
 * Molecula O2 (cultura general)
 * Molecula H2O  (cultura general)
 * Átomo de silicio
