@@ -12,6 +12,7 @@ En este borrador voy a ir aprendiendo y profundizando sobre todo esto
 * [Punto de partida: Los átomos](#punto-de-partida-los-%C3%A1tomos)  
   * [Clasificando átomos](#clasificando-%C3%A1tomos)  
   * [El átomo de hidrógeno](#el-%C3%A1tomo-de-hidr%C3%B3geno)  
+  * [Molécula de hidrógeno](#mol%C3%A9cula-de-hidr%C3%B3geno)  
   * [El átomo de helio](#el-%C3%A1tomo-de-helio)  
   * [El resto de átomos](#el-resto-de-%C3%A1tomos)  
 * [Materiales conductores](#materiales-conductores)  
