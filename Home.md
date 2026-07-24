@@ -150,7 +150,15 @@ Ahora conectamos una **fuente de tensión** a ambos extremos del fragmento de co
 
 # Materiales aislantes
 
+Los materiales aislantes **NO permiten** la **circulación de los electrones**. Y por tanto, al someterlos a un **campo eléctrico**, no disponen de **electrones libres** que se puedan mover. Todos están **fuertemente ligados a sus núcleos**
+
+Existen muchísimos materiales aislantes, la mayoría, pero nos vamos a centrar en uno en partícular que es el que se utiliza en los chips: El [dióxido de silicio](https://es.wikipedia.org/wiki/%C3%93xido_de_silicio(IV)), también conocido como **sílice**
+
 🚧 TODO 🚧  
+* Átomo de oxígeno
+* Átomo de silicio
+* Dióxido de silicio
+* Comportamiento eléctrico
 
 # El Silicio
 
