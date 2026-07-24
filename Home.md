@@ -91,6 +91,7 @@ En esta molécula, los dos electrones pertenecen a ambos núcleos. Es una unión
 
 🚧 TODO 🚧  
 * Dibujar la molecula H2 con dos esferas y un cilindro. Es la representación típica
+* Apartado molécula de hidrógeno?
 
 ## El átomo de Helio
 
