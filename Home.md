@@ -147,6 +147,10 @@ Ahora conectamos una **fuente de tensión** a ambos extremos del fragmento de co
 
 ¡OJO! Los electrones que se mueven NO son los 29 del átomo de cobre, sino sólo 1 de cada átomo, que es el que está en el orbital exterior, de baja energía
 
+# Materiales aislantes
+
+🚧 TODO 🚧  
+
 # El Silicio
 
 🚧 TODO 🚧  
