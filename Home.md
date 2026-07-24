@@ -81,6 +81,8 @@ El átomo más sencillo es el de **Hidrógeno** (H), que sólo tiene **1 protón
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/04-hidrogeno.svg)  
 
+## Molécula de hidrógeno
+
 En la naturaleza **no hay átomos de hidrógeno aislados**, sino que están combinados con otros elementos, o consigo mismo. Cuando hablamos de hidrógeno como gas, nos estamos refiriendo a la molécula $H_2$, compuesta por la unión de 2 átomos de hidrógeno
 
 En esta **molécula** los dos núcleos de hidrógeno comparten ambos electrones, formando un orbital de 2 electrones compartido entre ambos nucleos. Este nuevo **orbital** lo representamos mediante un elipsoide verde. Cuando los dos núcleos comparten sus electrones para formar este nuevo orbinal, quedan **fuertemente unidos** mediante lo que llamamos un **enlace covalente**
