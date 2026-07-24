@@ -89,6 +89,8 @@ En esta **molécula** los dos núcleos de hidrógeno comparten ambos electrones,
 
 En esta molécula, los dos electrones pertenecen a ambos núcleos. Es una unión estable
 
+Normalmente las moléculas se representan mediante esferas para los átomos que están unidas por los **enlaces covalentes**. Estas uniones se representan mediante cilindros. Así, la molécula $H_2$ se representa típicamente así:
+
 🚧 TODO 🚧  
 * Dibujar la molecula H2 con dos esferas y un cilindro. Es la representación típica
 * Apartado molécula de hidrógeno?
