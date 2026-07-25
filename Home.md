@@ -199,9 +199,17 @@ En esta figura se muestra el átomo de Silicio con sus 4 electrones de valencia
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/16-atomo-silicio.svg)  
 
-El silicio es el **elemento fundamental** para la construcción de los chips. Tiende a compartir sus 4 electrones de valencia con otros átomos, por lo que típicamente se enlaza con 4 átomos y los orbitales se distribuyen equitativamente en el espacio formando una **estructura tetraédrica**. En esta figura se han representado los **orbitales** en verde, y se muestra cómo cada uno apunta hacia uno de los 4 vértices del tetraedro
+El silicio es el **elemento fundamental** para la construcción de los chips. Tiende a compartir sus 4 electrones de valencia con otros átomos, por lo que típicamente se enlaza con 4 átomos y los orbitales se distribuyen equitativamente en el espacio formando una **estructura tetraédrica**. Para entenderlo bien vamos a ver una serie de figuras
+
+Primero representamos el **núcleo de silicio** en el centro de un tetraedro regular, que denominamos **tetraedro de referencia**
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/17-atomo-silicio-orbitales.svg)  
+
+🚧 TODO 🚧  
 
 (Dibujo)  
+
+En esta figura se han representado los **orbitales** en verde, y se muestra cómo cada uno apunta hacia uno de los 4 vértices del tetraedro
 
 🚧 TODO 🚧  
 * Dióxido de silicio
