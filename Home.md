@@ -24,6 +24,7 @@ En este borrador voy a ir aprendiendo y profundizando sobre todo esto
   * [Molécula de oxígeno](#mol%C3%A9cula-de-ox%C3%ADgeno)  
   * [Molécula de agua](#mol%C3%A9cula-de-agua)  
   * [Átomo de silicio](#%C3%A1tomo-de-silicio)  
+  * [Molécula de silano](#mol%C3%A9cula-de-silano)  
 * [El Silicio](#el-silicio)  
 
 # Introducción
