@@ -229,7 +229,7 @@ La estructura básica es, por tanto, el tetraedro del silicio, unido a 4 oxígen
 
 
 🚧 TODO 🚧  
-* Sistema cristalino: Hexagonal
+* Sistema cristalino: Hexagonal (144 grados union si - o - si)
 * Comportamiento eléctrico
 
 # El Silicio
