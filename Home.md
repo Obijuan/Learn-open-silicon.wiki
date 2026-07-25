@@ -218,9 +218,11 @@ La molécula más sencilla que se puede construir con silicio es el [Silano](htt
 
 Esta molécula tiene una estructura 3D, y no es plana. Como los átomos de Hidrógeno sólo tiene 1 electrón, no se pueden enlazar con otros elementos, y la molécula es simple. De hecho, el silano es un gas. Veremos cómo en el caso del dióxido de silicio se crea una red cristalina, ya que el silicio se une a otros átomos que a su vez se unen a más silicios
 
+## Óxido de silicio
+
+
 
 🚧 TODO 🚧  
-* Dióxido de silicio
 * Comportamiento eléctrico
 
 # El Silicio
