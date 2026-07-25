@@ -207,9 +207,15 @@ Primero representamos el **núcleo de silicio** en el centro de un tetraedro reg
 
 Ahora dibujamos los **orbitales**. Cada uno apunta hacia uno de los vértices del tetraedro de referencia
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/17-2-atomo-silicio-orbitales.svg)  
+
+## Molécula de Silano
+
 🚧 TODO 🚧  
 
-(Dibujo)  
+https://es.wikipedia.org/wiki/Silano
+
+
 
 
 🚧 TODO 🚧  
