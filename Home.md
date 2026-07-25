@@ -214,10 +214,7 @@ Ahora dibujamos los **orbitales**. Cada uno apunta hacia uno de los vértices de
 
 La molécula más sencilla que se puede construir con silicio es el [Silano](https://es.wikipedia.org/wiki/Silano) cuya fórmula es $SiH_4$. Es un **atomo de silicio** unido a **4 átomos de hidrógeno**, uno en cada vértice del tetraedro
 
-🚧 TODO 🚧  
-
-(Dibujo)  
-
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/18-molecula-silano.svg)  
 
 
 
