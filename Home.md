@@ -193,6 +193,16 @@ La [molécula de agua](https://es.wikipedia.org/wiki/Mol%C3%A9cula_de_agua) no l
 
 ## Átomo de silicio
 
+El átomo de silicio tiene **número atómico 14**, con **14 protones** y **14 electrones**. En el núcleo tiene típicamente **14 neutros** junto a los protones. De los 14 electrones, hay 4 que están en la capa exterior, que se denominan electrones de valencia. Estos son los 4 electrones que tienen tendencia a compartirse con otros átomos para formar enlaces covalente
+
+En esta figura se muestra el átomo de Silicio con sus 4 electrones de valencia
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/16-atomo-silicio.svg)  
+
+El silicio es el **elemento fundamental** para la construcción de los chips. Tiende a compartir sus 4 electrones de valencia con otros átomos, por lo que típicamente se enlaza con 4 átomos y los orbitales se distribuyen equitativamente en el espacio formando una estructura tetraédrica. En esta figura se han representado los orbitales en verde, y se muestra cómo cada uno apunta hacia uno de los 4 vértices del tetraedro
+
+(Dibujo)  
+
 🚧 TODO 🚧  
 * Dióxido de silicio
 * Comportamiento eléctrico
