@@ -205,11 +205,12 @@ Primero representamos el **núcleo de silicio** en el centro de un tetraedro reg
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/17-atomo-silicio-orbitales.svg)  
 
+Ahora dibujamos los **orbitales**. Cada uno apunta hacia uno de los vértices del tetraedro de referencia
+
 🚧 TODO 🚧  
 
 (Dibujo)  
 
-En esta figura se han representado los **orbitales** en verde, y se muestra cómo cada uno apunta hacia uno de los 4 vértices del tetraedro
 
 🚧 TODO 🚧  
 * Dióxido de silicio
