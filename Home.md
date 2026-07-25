@@ -21,6 +21,7 @@ En este borrador voy a ir aprendiendo y profundizando sobre todo esto
   * [Comportamiento eléctrico](#comportamiento-el%C3%A9ctrico)  
 * [Materiales aislantes](#materiales-aislantes)  
   * [Átomos de oxígeno](#%C3%A1tomos-de-ox%C3%ADgeno)  
+  * [Átomo de silicio](#%C3%A1tomo-de-silicio)  
 * [El Silicio](#el-silicio)  
 
 # Introducción
