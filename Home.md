@@ -183,9 +183,14 @@ La molécula de oxígeno $O_2$ la representaremos igual que la de $H_2$: Mediant
 
 Como el oxígeno tiene esos 2 electrones para compartir, los puede usar para enlazarse con **dos átomos de hidrógeno**, formando la conocidísima molécula de agua $H_2O$, cuyo estado principal en la naturaleza es el líquido
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/15-agua-molecula.svg)  
+
+Los 3 átomos no están alineados, sino que los hidrógenos forman un ángulo de 104.45 grados
+La [molécula de agua](https://es.wikipedia.org/wiki/Mol%C3%A9cula_de_agua) no la necesitamos para el diseño de chips, pero se incluye aquí para entender mejor el comportamiento del átomo de oxígeno
+
+## Átomo de silicio
+
 🚧 TODO 🚧  
-* (Dibujo molécula de agua)  
-* Átomo de silicio
 * Dióxido de silicio
 * Comportamiento eléctrico
 
