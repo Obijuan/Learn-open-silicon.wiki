@@ -225,8 +225,7 @@ El [óxido de silicio](https://es.wikipedia.org/wiki/%C3%93xido_de_silicio(IV)),
 
 La estructura básica es, por tanto, el tetraedro del silicio, unido a 4 oxígenos
 
-🚧 TODO 🚧  
-* Dibujo del tegraedro básico Si - O
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/19-oxido-silicio.svg)  
 
 
 🚧 TODO 🚧  
