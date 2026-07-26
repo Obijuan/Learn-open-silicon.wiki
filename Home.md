@@ -231,6 +231,10 @@ Estos tetraedros se unen entre sí con diferentes orientaciones formando una red
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/20-oxido-silicio.svg)  
 
+El óxido de silicio forma un material sólido, con una estructura 3D, que se puede hacer todo lo grande que se quiera. En esta estructura, TODOS los electrones se emplean para la unión entre los átomos. Y por tanto, NO HAY ELECTRONES LIBRES. No hay una **banda de conducción** donde los electrones pueden moverse libremente cuando están sometidos a un campo eléctrico
+
+Por ello, el dióxido de silicio, a diferencia del cobre, es un **material aislate**
+
 🚧 TODO 🚧  
 * Comportamiento eléctrico
 
