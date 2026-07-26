@@ -257,6 +257,8 @@ Vamos a estudiar cómo se construyen estos materiales, y qué propiedades aparec
 
 ## El silicio
 
+La base de los semiconductores es el **silicio**. Vamos a comenzar entendiendo la estructura del silicio como material
+
 🚧 TODO 🚧  
 
 
