@@ -244,6 +244,7 @@ Por ello, el dióxido de silicio, a diferencia del cobre, es un **material aisla
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/22-oxido-silicio-voltaje.svg)  
 
+# Semiconductores
 
 🚧 TODO 🚧  
 # El Silicio
