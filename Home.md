@@ -227,7 +227,7 @@ La estructura básica es el tetraedro del silicio, unido a 4 oxígenos
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/19-oxido-silicio.svg)  
 
-Estos tetraedros se unen entre sí con diferentes orientaciones formando una red tridimensional sólida
+Estos tetraedros se unen entre sí con diferentes orientaciones formando una red tridimensional sólida. En la figura sólo se muestran 6 átomos de silicio formando un camino cerrado, pero hay más tetraedros conectos por el resto de átomos de oxígeno
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/20-oxido-silicio.svg)  
 
