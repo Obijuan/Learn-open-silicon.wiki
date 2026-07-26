@@ -28,6 +28,7 @@ En este borrador voy a ir aprendiendo y profundizando sobre todo esto
   * [Óxido de silicio](#%C3%B3xido-de-silicio)  
   * [Comportamiento eléctrico](#comportamiento-el%C3%A9ctrico-1)  
 * [Semiconductores](#semiconductores)  
+  * [El silicio](#el-silicio)  
 
 # Introducción
 
