@@ -242,9 +242,10 @@ En el **óxido de silicio**, TODOS **los electrones** se emplean para la **unió
 
 Por ello, el dióxido de silicio, a diferencia del cobre, es un **material aislate**. Si se conecta a una **fuente de tensión**, NO aparece una corriente. Es un circuito abierto
 
-🚧 TODO 🚧  
-* (Dibujo)  
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/22-oxido-silicio-voltaje.svg)  
 
+
+🚧 TODO 🚧  
 # El Silicio
 
 🚧 TODO 🚧  
