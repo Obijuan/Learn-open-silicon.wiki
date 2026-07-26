@@ -249,8 +249,6 @@ Por ello, el dióxido de silicio, a diferencia del cobre, es un **material aisla
 🚧 TODO 🚧  
 # El Silicio
 
-🚧 TODO 🚧  
-* Elementos aislantes: Dióxido de silicio (SiO2). Sílice. Forma cristales de cuarzo. Un átomo de silicio rodeado de 4 oxígenos formando un tetraedro. Si - O - Si. La union entre dos tetraedors no es de 180 grados, es de 144 grados
 
 # Créditos
 
