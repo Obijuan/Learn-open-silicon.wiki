@@ -231,7 +231,9 @@ Estos tetraedros se unen entre sí con diferentes orientaciones formando una red
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/20-oxido-silicio.svg)  
 
-El óxido de silicio forma un material sólido, con una estructura 3D, que se puede hacer todo lo grande que se quiera. 
+El óxido de silicio forma un material sólido, con una estructura 3D, que se puede hacer todo lo grande que se quiera 
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/21-oxido-silicio-material.svg)  
 
 ## Comportamiento eléctrico
 
