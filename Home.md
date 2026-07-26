@@ -235,7 +235,7 @@ El óxido de silicio forma un material sólido, con una estructura 3D, que se pu
 
 ## Comportamiento eléctrico
 
-En el óxido de silicio, **TODOS los electrones** se emplean para la **unión** entre los átomos. Y por tanto, **NO HAY ELECTRONES LIBRES**. No hay una **banda de conducción** donde los electrones pueden moverse libremente cuando están sometidos a un campo eléctrico
+En el **óxido de silicio**, TODOS **los electrones** se emplean para la **unión** entre los átomos. Y por tanto, **NO HAY ELECTRONES LIBRES**. No hay una **banda de conducción** donde los electrones pueden moverse libremente cuando están sometidos a un campo eléctrico
 
 Por ello, el dióxido de silicio, a diferencia del cobre, es un **material aislate**. Si se conecta a una **fuente de tensión**, NO aparece una corriente. Es un circuito abierto
 
