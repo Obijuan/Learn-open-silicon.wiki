@@ -221,15 +221,17 @@ Esta molécula tiene una estructura 3D, y no es plana. Como los átomos de Hidr�
 
 ## Óxido de silicio
 
-El [óxido de silicio](https://es.wikipedia.org/wiki/%C3%93xido_de_silicio(IV)), también conocido como **dióxido de silicio** o **sílice** es un compuesto sólido dispuesto en una red tridimensional. Se obtiene cuando al átomo de silicion se le unen 4 oxígenes en sus 4 vértices. Y estos oxígenos, a su vez, están unidos a Silicio. Así, cada silicio está unido a 4 oxígenos y cada oxígeno a 2 silicios. Esta estrucutra es muy rígida y estable. Y es lo que conocemos como **cuarzo**
+El [óxido de silicio](https://es.wikipedia.org/wiki/%C3%93xido_de_silicio(IV)), también conocido como **dióxido de silicio** o **sílice** es un compuesto sólido dispuesto en una red tridimensional. Se obtiene cuando al átomo de silicion se le unen 4 oxígenes en sus 4 vértices. Y estos oxígenos, a su vez, están unidos a Silicio. Así, cada silicio está unido a 4 oxígenos y cada oxígeno a 2 silicios, formando un cristal 3D, no regular
 
-La estructura básica es, por tanto, el tetraedro del silicio, unido a 4 oxígenos
+La estructura básica es el tetraedro del silicio, unido a 4 oxígenos
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/19-oxido-silicio.svg)  
 
+Estos tetraedros se unen entre sí con diferentes orientaciones formando una red tridimensional sólida
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/20-oxido-silicio.svg)  
 
 🚧 TODO 🚧  
-* Sistema cristalino: Hexagonal (144 grados union si - o - si)
 * Comportamiento eléctrico
 
 # El Silicio
