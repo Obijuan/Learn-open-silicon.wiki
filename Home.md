@@ -250,10 +250,13 @@ Hemos visto que en la naturaleza tenemos **materiales conductores**, como por ej
 
 También se tiene el término medio. No todos los metales conducen igual. Su resistencia varía. En unos metales hay más electrones libres y por tanto la resistencia es menor, pero en otros la resistencia el mayor
 
-Sin embargo los **semiconductores** son unos **materiales artificiales**, creados por el hombre, y que NO EXISTEN en la naturaleza. Son manufacturados por el hombre. Y tienen una propiedad increible: podemos controlar su **conductividad** eléctricamente, mediante la tensión aplicada. El mismo material podemos hacer que se comporte como un conductor muy bueno, o como un aislante casi perfecto. Simplemente aplicando una tensión. Esto es lo maravilloso de los semiconductores
+Sin embargo los **semiconductores** son unos **materiales artificiales**, creados por el hombre, y que NO EXISTEN en la naturaleza. Son manufacturados por el hombre. Y tienen una propiedad increible: podemos controlar su **conductividad** eléctricamente, mediante la tensión aplicada. El mismo material podemos hacer que se comporte como un **conductor muy bueno**, o como un **aislante casi perfecto**. Simplemente aplicando una tensión. Esto es lo maravilloso de los semiconductores
+
+Vamos a estudiar cómo se construyen estos materiales, y qué propiedades aparecen
+
+## El silicio
 
 🚧 TODO 🚧  
-# El Silicio
 
 
 # Créditos
