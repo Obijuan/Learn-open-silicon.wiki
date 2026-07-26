@@ -27,7 +27,7 @@ En este borrador voy a ir aprendiendo y profundizando sobre todo esto
   * [Molécula de silano](#mol%C3%A9cula-de-silano)  
   * [Óxido de silicio](#%C3%B3xido-de-silicio)  
   * [Comportamiento eléctrico](#comportamiento-el%C3%A9ctrico-1)  
-* [El Silicio](#el-silicio)  
+* [Semiconductores](#semiconductores)  
 
 # Introducción
 
