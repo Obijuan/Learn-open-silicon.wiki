@@ -297,6 +297,7 @@ Esta es la pinta que tiene el mismo tetraedro dentro del **cubo unitario**
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/23-2-silicio-tetraedro.svg)  
 
+Ahora los vamos a ir colocando capa a capa. Sabemos que hay 14 átomos sobre el cubo
 
 
 🚧 TODO 🚧  
