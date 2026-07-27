@@ -269,6 +269,10 @@ Para entender el empaquetado del silicio partimos de este tetraedro, que en real
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/22-2-silicio-tetraedro.svg)  
 
+Este cubo unitario lo rotamos 90 grados y lo desplazamos, uniendo los dos tetraedros
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/22-3-silicio-tetraedro.svg)  
+
 🚧 TODO 🚧  
 
 # Créditos
