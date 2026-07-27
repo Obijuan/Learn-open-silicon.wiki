@@ -285,6 +285,10 @@ Y por último obtenemos la estructura final del silicio, que se repite en todas 
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/22-6-silicio-tetraedro.svg)  
 
+En esta imagen se muestran los átomos de silicio en referencia al cubo envoltorio. Esto nos permite entender mejor la estructura. Hay 8 átomos en los vértices del cubo, y 6 en los centros de las caras. Además hay 8 en el interior. En total hay 22
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/22-7-silicio-tetraedro.svg)  
+
 🚧 TODO 🚧  
 
 # Créditos
