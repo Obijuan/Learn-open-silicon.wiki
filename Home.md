@@ -299,7 +299,9 @@ Esta es la pinta que tiene el mismo tetraedro dentro del **cubo unitario**
 
 Ahora los vamos a ir colocando capa a capa. Sabemos que hay 14 átomos sobre el cubo envoltorio (en los vértices y centros de las caras). Los pintamos de amarillo. Luego hay 8 más en la parte interior, que pintaremos de un color naranja. En total hay **5 capas** de átomos, unas sobre otras
 
-* **Capa 1**: Hay 5 átomos sobre la base. Uno en el centro y 4 en los vértices de las esquinas
+* **Capa 1**: Hay 5 átomos sobre la base. Uno en el centro y 4 en los vértices de las esquinas  
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/23-3-silicio-tetraedro.svg)  
 
 
 🚧 TODO 🚧  
