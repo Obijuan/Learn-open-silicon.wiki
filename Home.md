@@ -265,6 +265,10 @@ Los **átomos de silicio** también se pueden enlazar consigo mismo. Cada uno se
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/22-silicio-tetraedro.svg)  
 
+Para entender el empaquetado del silicio partimos de este tetraedro, que en realidad lo podemos situar en un **cubo unitario** de referencia, donde un silicio está en su centro, y los otros 4 en 4 vértices de este cubo
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/22-2-silicio-tetraedro.svg)  
+
 🚧 TODO 🚧  
 
 # Créditos
