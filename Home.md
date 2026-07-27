@@ -273,6 +273,12 @@ Este cubo unitario lo rotamos 90 grados y lo desplazamos, uniendo los dos tetrae
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/22-3-silicio-tetraedro.svg)  
 
+Hacemos lo mismo con otro cubo unidad
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/22-4-silicio-tetraedro.svg)  
+
+Y completamos la primera parte con un total de 4 cubos unidad
+
 🚧 TODO 🚧  
 
 # Créditos
