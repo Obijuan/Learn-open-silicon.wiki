@@ -289,6 +289,10 @@ En esta imagen se muestran los átomos de silicio en referencia al cubo envoltor
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/22-7-silicio-tetraedro.svg)  
 
+Vamos a repetir otra vez todo el proceso de generar la red de silicios, pero utilizando un modelo geométrico diferente, donde se han eliminado los enlaces. Ahora las esferas de los átomos de silicio las agrandamos hasta que se tocan entre ellas. Este es el tetraédrico básico que forman los grupos 5 Silicios. Uno en el centro y 4 en los vértices del tetraedro
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/23-silicio-tetraedro.svg)  
+
 🚧 TODO 🚧  
 
 # Créditos
