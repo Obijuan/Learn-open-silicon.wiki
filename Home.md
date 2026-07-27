@@ -283,6 +283,8 @@ Y completamos la primera parte con un total de 4 cubos unidad
 
 Y por último obtenemos la estructura final del silicio, que se repite en todas las direcciones del espacio. Recibe el nombre de **estructura cúbica de diamante**
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/22-6-silicio-tetraedro.svg)  
+
 🚧 TODO 🚧  
 
 # Créditos
