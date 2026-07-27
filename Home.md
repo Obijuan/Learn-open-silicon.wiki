@@ -303,6 +303,9 @@ Ahora los vamos a ir colocando capa a capa. Sabemos que hay 14 átomos sobre el 
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/23-3-silicio-tetraedro.svg)  
 
+* **Capa 2**: Hay 5 átomos situados en los centros de los cubos unitarios. Se han dibujado de otro color para diferenciar las dos capas
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/23-4-silicio-tetraedro.svg)  
 
 🚧 TODO 🚧  
 
