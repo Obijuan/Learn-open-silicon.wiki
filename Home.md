@@ -315,6 +315,10 @@ Ahora los vamos a ir colocando capa a capa. Sabemos que hay 14 átomos sobre el 
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/23-6-silicio-tetraedro.svg)  
 
+* **Capa 5**: Es igual a la capa 1, pero en la parte superior. 5 Átomos, 4 en los vértices y 1 en el centro de la cara superior
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/23-7-silicio-tetraedro.svg)  
+
 🚧 TODO 🚧  
 
 # Créditos
