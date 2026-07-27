@@ -259,8 +259,12 @@ Vamos a estudiar cómo se construyen estos materiales, y qué propiedades aparec
 
 La base de los semiconductores es el **silicio**. Vamos a comenzar entendiendo la estructura del silicio como material
 
-🚧 TODO 🚧  
+Hemos visto cómo el silicio tiene 4 electrones para compartir, con los que forma enlaces covalentes con otros átomos. Estos enlaces pueden ser con hidrógenos. En ese caso tenemos una única molécula (silano), que es un gas. También se puede enlazar con 4 oxígenes, y cada oxígeno a su vez está enlazado a 2 silicios, por lo que se genera un material, el **óxido de silicio** con estructura 3D, que es aislante
 
+Los átomos de silicio también se pueden enlazar consigo mismo. Cada uno se enlaza con otros 4 silicios, formando una estructura 3D que es la que conocemos como Sílicio como material. La estrucutra básica es la del **tetraedro**, con un átomo de silicio en el centro y 4 en los vértices
+
+🚧 TODO 🚧  
+* (Dibujo tetraedo silicio)  
 
 # Créditos
 
