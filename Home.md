@@ -293,6 +293,12 @@ Vamos a repetir otra vez todo el proceso de generar la red de silicios, pero uti
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/23-silicio-tetraedro.svg)  
 
+Esta es la pinta que tiene el mismo tetraedro dentro del **cubo unitario**
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/23-2-silicio-tetraedro.svg)  
+
+
+
 🚧 TODO 🚧  
 
 # Créditos
