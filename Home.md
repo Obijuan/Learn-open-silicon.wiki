@@ -311,6 +311,10 @@ Ahora los vamos a ir colocando capa a capa. Sabemos que hay 14 átomos sobre el 
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/23-5-silicio-tetraedro.svg)  
 
+* **Capa 4**: Es igual a la capa 2: Hay 4 átomos situados en los cubos unitarios superiores
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/23-6-silicio-tetraedro.svg)  
+
 🚧 TODO 🚧  
 
 # Créditos
