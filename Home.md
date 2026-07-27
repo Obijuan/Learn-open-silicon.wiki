@@ -319,6 +319,10 @@ Ahora los vamos a ir colocando capa a capa. Sabemos que hay 14 átomos sobre el 
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/23-7-silicio-tetraedro.svg)  
 
+Así es como quedan los 22 átomos de silicio delimitados por el **cubo envoltorio**
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/23-8-silicio-tetraedro.svg)  
+
 🚧 TODO 🚧  
 
 # Créditos
