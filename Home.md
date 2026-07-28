@@ -331,6 +331,11 @@ En esta imagen se muestra una muestra de silicio, formada a partir de 3x3x3 cubo
 ## Silicio tipo P
 
 🚧 TODO 🚧  
+* Atomo de boro (B)
+* Valencia de B es 3. Tiende a unirse a 3 silicios
+* Queda un enlace libre: hueco. Los electrones se mueven hacia los huecos-> provoca un movimiento del hueco
+
+🚧 TODO 🚧  
 
 # Créditos
 
