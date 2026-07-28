@@ -327,6 +327,8 @@ En esta imagen se muestra una muestra de silicio, formada a partir de 3x3x3 cubo
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/24-silicio-material.svg)  
 
+## Silicio tipo P
+
 🚧 TODO 🚧  
 
 # Créditos
