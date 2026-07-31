@@ -331,7 +331,11 @@ En esta imagen se muestra una muestra de silicio, formada a partir de 3x3x3 cubo
 
 ### Comportamiento eléctrico
 
-🚧 TODO 🚧  
+El silicio es un **material aislante**. Esto es debido a que todos los átomos están colocados en una red cristalina, y todos los electrones se usan en los enlaces convalentes entre los átomos de silicio, por lo que no queda ninguno libre que pueda moverse libremente en presencia de un campo eléctrico
+
+Si tomamos un trozo de silicio y conectamos dos electrodos de cobre conectados a una fuente de tensión, observamos que **NO HAY CORRIENTE**
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/25-silicio-material-tension.svg)  
 
 ## Silicio tipo P
 
