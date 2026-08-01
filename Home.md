@@ -30,6 +30,7 @@ En este borrador voy a ir aprendiendo y profundizando sobre todo esto
 * [Semiconductores](#semiconductores)  
   * [El silicio](#el-silicio)  
     * [Comportamiento eléctrico](#comportamiento-el%C3%A9ctrico-2)  
+  * [Silicio dopado](#silicio-dopado)  
   * [Silicio tipo P](#silicio-tipo-p)  
 
 # Introducción
