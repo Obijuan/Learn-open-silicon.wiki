@@ -337,7 +337,17 @@ Si tomamos un trozo de silicio y conectamos dos electrodos de cobre conectados a
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/25-silicio-material-tension.svg)  
 
+## Silicio dopado
+
+🚧 TODO 🚧  
+
 ## Silicio tipo P
+
+🚧 TODO 🚧  
+
+El silicio como material se encuentra en la naturaleza. Lo consideramos como un material "natural". Pero a partir de él podemos crear **compuestos artificiales** que no se encuentran en la naturaleza, que tienen propiedades nuevas. Para lograrlo se introduce en el cristal de silicio átomos de otros elementos, que denominamos **impurezas**. Cuando al silicio le agregamos estas impurezas decimos que el silicio está **dopado**
+
+Según las impurezas añadidas obtenemos dos tipos de silicio: Tipo P y tipo N
 
 🚧 TODO 🚧  
 * Atomo de boro (B)
