@@ -396,6 +396,12 @@ Y este **hueco** se puede desplazar dentro de la red de silicio
 
 El resultado es que, debido al dopaje con Boro, aparecen **huecos**, que a todos los efectos se consideran como "cargas positivas" que se mueven. Estas cargas positivas NO se generan debido a que haya más protones que electrones en los átomos. La nueva red dopada es **neutra**: hay la misma cantidad de electrones que protones. Lo que ocurre es que estos enlaces covalentes "se mueven", y son capaces de captar electrones
 
+### Substrato P
+
+Los chips se fabrican por **capas**, que se van depositando unas sobre otras. La capa inferior, que hace de base para el resto se denomina **substrato**. Típicamente el substrato es **Silicio de tipo P**
+
+🚧 TODO 🚧  
+
 ### Comportamiento eléctrico
 
 🚧 TODO 🚧  
