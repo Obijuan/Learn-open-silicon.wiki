@@ -386,11 +386,23 @@ Un electron de un enlace covalente vecino puede saltar a este hueco, dejando otr
 
 Y nuevamente salta otro electrón, del enlace izquierdo hacia el central, desplazando el hueco más hacia la izquierda
 
-🚧 TODO 🚧  
-* Repetir imagen con 2 tetraedros, para que se vea que el átomo de silicio huérfano está enlazado en realidad con otros
-* Queda un enlace libre: hueco. Los electrones se mueven hacia los huecos-> provoca un movimiento del hueco
+Volvemos a repetir este concepto de dopaje, pero ahora usando **2 tetraedros** de silicio como meustra de la red cristalina. Al dopar con boro desaparece uno de los enlaces con un silicio
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/33-dopaje-boro-2.svg)  
+
+Y este **hueco** se puede desplazar dentro de la red de silicio
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/34-movimiento-hueco-2.svg)  
+
+El resultado es que, debido al dopaje con Boro, aparecen **huecos**, que a todos los efectos se consideran como "cargas positivas" que se mueven. Estas cargas positivas NO se generan debido a que haya más protones que electrones en los átomos. La nueva red dopada es **neutra**: hay la misma cantidad de electrones que protones. Lo que ocurre es que estos enlaces covalentes "se mueven", y son capaces de captar electrones
+
 
 🚧 TODO 🚧  
+* Material con silicio tipo P (substrato)
+* Propiedades eléctricas del silicio tipo P
+  - Conexión a fuente de tensión (una polaridad y la otra)
+  - Conexión a tráves de un aislante (óxido de silicio). ¿Qué pasa con los electrones y los huecos?
+
 
 # Créditos
 
