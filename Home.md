@@ -366,6 +366,9 @@ En las figuras representaremos al átomo de boro como una esfera "rojiza"
 
 El átomo de fósforo (P) es el número 15. Tiene 15 protones y 15 electrones, de los cuales 5 están disponibles para establecer enlaces covalentes con otros elementos. Se utiliza para generar el **silicio tipo N**
 
+🚧 TODO 🚧  
+* Esfera verduzca para representar al fósforo
+
 ## Silicio tipo P
 
 Cuando se dopa el silicio con **átomos de Boro** obtenemos el **silicio tipo P**. Inicialmente hay un átomo de silicio que está enlazado a otros 4 átomos de silicio, mediante 4 enlaces covalentes, formando la estructura cristalina que ya conocemos. Mediante el proceso químico de **dopaje** se sustituyen algunos átomos de silicio por otros de Boro
