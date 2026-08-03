@@ -401,12 +401,11 @@ El resultado es que, debido al dopaje con Boro, aparecen **huecos**, que a todos
 
 Los chips se fabrican por **capas**, que se van depositando unas sobre otras. La capa inferior, que hace de base para el resto se denomina **substrato**. Típicamente el substrato es **Silicio de tipo P**
 
-🚧 TODO 🚧  
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/35-sustrato-tipoP.svg)  
 
 ### Comportamiento eléctrico
 
 🚧 TODO 🚧  
-* Material con silicio tipo P (substrato)
 * Propiedades eléctricas del silicio tipo P
   - Conexión a fuente de tensión (una polaridad y la otra)
   - Conexión a tráves de un aislante (óxido de silicio). ¿Qué pasa con los electrones y los huecos?
