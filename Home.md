@@ -380,9 +380,11 @@ Este proceso, en apariencia inocuo, tiene una gran repercusión: cambia las prop
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/31-dopaje-boro.svg)  
 
-🚧 TODO 🚧  
-* Un electron de un enlace covalente vecino puede saltar a este hueco, dejando otro hueco en un lugar diferente: Decimos que el hueco se ha desplazado
+Un electron de un enlace covalente vecino puede saltar a este hueco, dejando otro hueco en un lugar diferente: Decimos que el hueco se ha desplazado. En esta figura se muestra visualmente este efecto. Se parte de un tetraedro de silicio en una red cristalina, donde hay un átomo de silicio que le falta un enlace. En un momento determinado el electrón del enlace situado a la izquierda "salta" al enlace derecho, provocando que el **hueco** se mueva en sentido contrario: hacia la izquierda
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/32-movimiento-hueco.svg)  
+
+Y nuevamente salta otro electrón, del enlace izquierdo hacia el central, desplazando el hueco más hacia la izquierda
 
 🚧 TODO 🚧  
 * Atomo de boro (B)
