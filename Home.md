@@ -366,8 +366,9 @@ En las figuras representaremos al átomo de boro como una esfera "rojiza"
 
 El átomo de fósforo (P) es el número 15. Tiene 15 protones y 15 electrones, de los cuales 5 están disponibles para establecer enlaces covalentes con otros elementos. Se utiliza para generar el **silicio tipo N**
 
-🚧 TODO 🚧  
-* Esfera verduzca para representar al fósforo
+En las figuras representaremos el átomo de fósforo como una esfera "verduzca"
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/30-atomo-fosforo.svg)  
 
 ## Silicio tipo P
 
