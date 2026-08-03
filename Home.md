@@ -342,7 +342,11 @@ Si tomamos un trozo de silicio y conectamos dos electrodos de cobre conectados a
 
 Partimos de un trozo de **silicio puro**, donde todos sus átomos están perfectamente ordenados en una red cristalina, y NO hay electrones libres. Es un material aislante. Esto ya lo conocemos
 
-Mediante **procesos químicos** es posible sustituir **algunos átomos de silicio** por los de otros elementos, que denominamos **impurezas**. Cuando se agregan estas impurezas decimos que el **silicio está dopado**. La nueva estructura del silicio es como la mostrada en esta figura. Es básicamente el mismo silicio, con la misma estructura cristalina, pero hay un porcentaje pequeño de átomos de otro elemento en lugar del silicio. Son los que tienen el color magenta
+Mediante **procesos químicos** es posible sustituir **algunos átomos de silicio** por los de otros elementos, que denominamos **impurezas**. Cuando se agregan estas impurezas decimos que el **silicio está dopado**. La nueva estructura del silicio es como la mostrada en esta figura. 
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/26-silicio-dopado.svg)  
+
+Es básicamente el mismo silicio, con la misma estructura cristalina, pero hay un porcentaje pequeño de átomos de otro elemento en lugar del silicio. Son los que tienen el color magenta. Los átomos de silicio son los mostrados en los colores amarillentos (se usan 2 colores para diferenciar las diferentes capas, y resaltar la estructura 3D)
 
 🚧 TODO 🚧  
 
