@@ -378,8 +378,10 @@ Cuando se dopa el silicio con **átomos de Boro** obtenemos el **silicio tipo P*
 
 Este proceso, en apariencia inocuo, tiene una gran repercusión: cambia las propiedades eléctricas del nuevo material. El átomo de boro establece enlaces convalentes con 3 átomos de silicio de la red, dejando un átomo de **silicio huérfano**. Este átomo no está suelto. Está enlazado a otros 3 átomos de silicio, dentro de la red. Sin embargo tiene un electrón deseoso de aparearse con otro para formar un enlace covalente. Genera un **hueco** que puede ser ocupado por cualquier otro electrón de los enlaces covalentes cercanos
 
-🚧 TODO 🚧  
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/31-dopaje-boro.svg)  
 
+🚧 TODO 🚧  
+* Un electron de un enlace covalente vecino puede saltar a este hueco, dejando otro hueco en un lugar diferente: Decimos que el hueco se ha desplazado
 
 
 🚧 TODO 🚧  
