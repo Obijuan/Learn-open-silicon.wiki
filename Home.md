@@ -387,8 +387,7 @@ Un electron de un enlace covalente vecino puede saltar a este hueco, dejando otr
 Y nuevamente salta otro electrón, del enlace izquierdo hacia el central, desplazando el hueco más hacia la izquierda
 
 🚧 TODO 🚧  
-* Atomo de boro (B)
-* Valencia de B es 3. Tiende a unirse a 3 silicios
+* Repetir imagen con 2 tetraedros, para que se vea que el átomo de silicio huérfano está enlazado en realidad con otros
 * Queda un enlace libre: hueco. Los electrones se mueven hacia los huecos-> provoca un movimiento del hueco
 
 🚧 TODO 🚧  
