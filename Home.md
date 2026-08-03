@@ -346,14 +346,17 @@ Mediante **procesos químicos** es posible sustituir **algunos átomos de silici
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/26-silicio-dopado.svg)  
 
-Es básicamente el mismo silicio, con la misma estructura cristalina, pero hay un porcentaje pequeño de átomos de otro elemento en lugar del silicio. Son los que tienen el color magenta. Los átomos de silicio son los mostrados en los colores amarillentos (se usan 2 colores para diferenciar las diferentes capas, y resaltar la estructura 3D)
+Es básicamente el mismo silicio, con la misma estructura cristalina, pero hay un porcentaje pequeño de átomos de otro elemento en lugar del silicio. Son los que tienen el color magenta. Los átomos de silicio son los mostrados en los colores amarillentos (se usan 2 colores para  resaltar la estructura 3D)
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/27-silicio-dopado.svg)  
+
+Las impurezas que típicamente se usan son los átomos de **Boro** y **Fósforo**. Según las impurezas añadidas obtenemos dos tipos de silicio: **Tipo P** y **tipo N**
+
+### Átomo de Boro
 
 🚧 TODO 🚧  
 
 
-
-
-Según las impurezas añadidas obtenemos dos tipos de silicio: Tipo P y tipo N
 
 🚧 TODO 🚧  
 
