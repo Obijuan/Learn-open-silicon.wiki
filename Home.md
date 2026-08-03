@@ -355,11 +355,11 @@ Las impurezas que típicamente se usan son los átomos de **Boro** y **Fósforo*
 
 ### Átomo de Boro
 
-🚧 TODO 🚧  
+El átomo de boro (B) es el número 5. Tiene 5 protones y 5 electrones, de los cuales 3 están disponibles para generar 3 enlaces covalentes con otros elementos. Así, tiende a unirse con 3 átomos de silicio, mediante 3 enlaces covalentes. El Boro se usa para generar **silicio tipo P**
 
+### Átomo de Fósforo
 
-
-🚧 TODO 🚧  
+El átomo de fósforo (P) es el número 15. Tiene 15 protones y 15 electrones, de los cuales 5 están disponibles para establecer enlaces covalentes con otros elementos. Se utiliza para generar el **silicio tipo N**
 
 ## Silicio tipo P
 
