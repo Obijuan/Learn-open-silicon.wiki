@@ -406,6 +406,10 @@ Los chips se fabrican por **capas**, que se van depositando unas sobre otras. La
 
 ### Comportamiento eléctrico
 
+Los huecos del silicio tipo P, a todos los efectos, se comportan como partículas de carga positiva, aunque realmente no lo son. En ausencia de campo eléctrico se mueven aleatóriamente, y su desplazamiento medio es 0. Es decir, que aunque hay cargar positivas moviéndose, no hay una corriente efectiva. La corriente es 0
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/36-sustrato-tipoP-huecos.svg)  
+
 🚧 TODO 🚧  
 * Propiedades eléctricas del silicio tipo P
   - Conexión a fuente de tensión (una polaridad y la otra)
