@@ -31,6 +31,7 @@ En este borrador voy a ir aprendiendo y profundizando sobre todo esto
   * [El silicio](#el-silicio)  
     * [Comportamiento eléctrico](#comportamiento-el%C3%A9ctrico-2)  
   * [Silicio dopado](#silicio-dopado)  
+    * [Átomo de Boro](#%C3%A1tomo-de-boro)  
   * [Silicio tipo P](#silicio-tipo-p)  
 
 # Introducción
