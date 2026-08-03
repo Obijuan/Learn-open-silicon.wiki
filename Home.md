@@ -35,6 +35,7 @@ En este borrador voy a ir aprendiendo y profundizando sobre todo esto
     * [Átomo de Fósforo](#%C3%A1tomo-de-f%C3%B3sforo)  
   * [Silicio tipo P](#silicio-tipo-p)  
     * [Substrato tipo P](#substrato-p)  
+    * [Comportamiento eléctrico](#comportamiento-el%C3%A9ctrico-3)  
 
 # Introducción
 
