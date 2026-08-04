@@ -440,6 +440,8 @@ El nuevo átomo de fósforo tiene 5 electrones libres, para formar enlaces coval
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/43-dopaje-fosforo.svg)  
 
+El silicio tipo N es neutro, pero tiene electrones libres, uno por cada átomo de fósforo
+
 🚧 TODO 🚧  
 * Si tipo N es neutro, pero tiene electrones libres, uno por cada átomo de fósforo
 
