@@ -425,7 +425,8 @@ Si la polaridad de la fuente de tensión se cambia, la corriente cambia de senti
 
 🚧 TODO 🚧  
 
-* Conexión a tráves de un aislante (óxido de silicio). ¿Qué pasa con los electrones y los huecos?
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/40-Metal-oxido-tipoP-tension.svg)  
+
 
 
 # Créditos
