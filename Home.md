@@ -434,9 +434,9 @@ Ambas capas de metal se conectan a una **fuente de tensión**. Como el óxido es
 
 Cuando el silicio se dopa con **átomos de Fósforo** (P) obtenemos el **silicio tipo N**. Inicialmente tenemos un átomo de Si que está enlazado a otros 4 átomos también de Si, mediante 4 enlaces covalentes, formando la estructura cristalina que ya conocemos. Mediante el **dopaje** se sustituyen algunos átomos de Si por otros de fósforo (P)
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/41-silicio-dopado-fosforo.svg)  
 
 🚧 TODO 🚧  
-* Dibujo silicio dopado con P
 * Dibujo tetraedro de Si dopado con P: añadir un orbital con el electrón, sin conectar a nada...
 
 
