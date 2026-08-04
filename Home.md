@@ -436,8 +436,12 @@ Cuando el silicio se dopa con **átomos de Fósforo** (P) obtenemos el **silicio
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/41-silicio-dopado-fosforo.svg)  
 
+El nuevo átomo de fósforo tiene 5 electrones libres, para formar enlaces covalentes con el Si, pero sólo puede enlazarse con cuatro de ellos, quedano un orbital sin enlazar. Es decir, que queda un **electrón suelto**, que se puede mover libremente
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/43-dopaje-fosforo.svg)  
+
 🚧 TODO 🚧  
-* Dibujo tetraedro de Si dopado con P: añadir un orbital con el electrón, sin conectar a nada...
+* Si tipo N es neutro, pero tiene electrones libres, uno por cada átomo de fósforo
 
 
 
