@@ -418,12 +418,13 @@ La conductividad no es tan buena como en el caso del cobre, donde todos los áto
 
 Si la polaridad de la fuente de tensión se cambia, la corriente cambia de sentido, como cualquier otro material conductor
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/38-sustrato-tipoP-huecos-tension-inversa.svg)  
 
+### Estructura Metal-Óxido-Silicio tipo P
 
 🚧 TODO 🚧  
-* Propiedades eléctricas del silicio tipo P
-  - Conexión a fuente de tensión (una polaridad y la otra)
-  - Conexión a tráves de un aislante (óxido de silicio). ¿Qué pasa con los electrones y los huecos?
+
+* Conexión a tráves de un aislante (óxido de silicio). ¿Qué pasa con los electrones y los huecos?
 
 
 # Créditos
