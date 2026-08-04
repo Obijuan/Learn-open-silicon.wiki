@@ -410,6 +410,12 @@ Los huecos del silicio tipo P, a todos los efectos, se comportan como partícula
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/36-sustrato-tipoP-huecos.svg)  
 
+Cuando se aplica una tensión, los huecos se mueven en el sentido de la corriente, desde el positivo al negativo, generando una corriente
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/37-sustrato-tipoP-huecos-tension.svg)  
+
+
+
 🚧 TODO 🚧  
 * Propiedades eléctricas del silicio tipo P
   - Conexión a fuente de tensión (una polaridad y la otra)
