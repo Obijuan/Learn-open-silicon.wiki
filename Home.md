@@ -436,7 +436,8 @@ Cuando el silicio se dopa con **átomos de Fósforo** (P) obtenemos el **silicio
 
 
 🚧 TODO 🚧  
-* 
+* Dibujo silicio dopado con P
+* Dibujo tetraedro de Si dopado con P: añadir un orbital con el electrón, sin conectar a nada...
 
 
 
