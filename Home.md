@@ -447,7 +447,9 @@ El silicio tipo N es neutro, pero tiene electrones libres, uno por cada átomo d
 
 🚧 TODO 🚧  
 * Dibujo del material tipo N, con un zoom de la estructura de átomos
-
+* Comportamiento eléctrico: Se comporta como un conductor
+  - Dibujo del tipo N con los electrones (I=0)
+  - Dibujo del tipo N conectado a fuente de tensión (Hay corriente!)
 
 
 # Créditos
