@@ -442,8 +442,10 @@ El nuevo átomo de fósforo tiene 5 electrones libres, para formar enlaces coval
 
 El silicio tipo N es neutro, pero tiene electrones libres, uno por cada átomo de fósforo. Estos electrones pasan a la banda de conducción, y se pueden mover libremente por todo el silicio, como si fuese un material conductor (aunque con mayor resistividad)
 
+### Capa de silicio tipo N
+
 🚧 TODO 🚧  
-* 
+* Dibujo del material tipo N, con un zoom de la estructura de átomos
 
 
 
