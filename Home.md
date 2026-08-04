@@ -425,13 +425,17 @@ Si la polaridad de la fuente de tensión se cambia, la corriente cambia de senti
 
 Vamos a analizar una estructura nueva, construida mediante la **unión de capas**. Partimos de un **sustrato de silicio tipo P**. En la parte superior colocamos una capa de **óxido de silicio**, que sabemos que es aislante. Sobre esta ponemos una **capa de metal** conductor (cobre). El sustrato lo conectamos también a una capa de metal, situado en la parte inferior
 
-Ambas capas de metal se conectan a una **fuente de tensión**. Como el óxido es aislante, la corriente que circula en régimen permanente es 0. Como el silicio tipo P es conductor, esta estructura se comporta como un condensador, que almacena carga. Los huecos se desplazan hacia el polo negativo, mientras que los electrones se acumulan en la parte superior, antes del óxido. Esta es la parte importante: Esa zona está repleta de electrones con capacidad de moverse. Y esta propiedad es la que permite que los transistores MOSFET conduzcan cuando están activos, como veremos más adelante
+Ambas capas de metal se conectan a una **fuente de tensión**. Como el óxido es aislante, la corriente que circula en régimen permanente es 0. Como el silicio tipo P es conductor, esta estructura se comporta como un condensador, que almacena carga. Los huecos se desplazan hacia el polo negativo, mientras que los electrones se acumulan en la parte superior, antes del óxido. Esta es la parte importante: Esa zona está repleta de electrones con capacidad de moverse. Y esta propiedad es la que permite que los **transistores MOSFET** conduzcan cuando están activos, como veremos más adelante
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/40-Metal-oxido-tipoP-tension.svg)  
 
+## Silicio tipo N
+
+Cuando el silicio se dopa con **átomos de Fósforo** (P) obtenemos el **silicio tipo N**. Inicialmente tenemos un átomo de Si que está enlazado a otros 4 átomos también de Si, mediante 4 enlaces covalentes, formando la estructura cristalina que ya conocemos. Mediante el **dopaje** se sustituyen algunos átomos de Si por otros de fósforo (P)
+
+
 🚧 TODO 🚧  
-
-
+* 
 
 
 
