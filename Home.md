@@ -423,6 +423,10 @@ Si la polaridad de la fuente de tensión se cambia, la corriente cambia de senti
 
 ### Estructura Metal-Óxido-Silicio tipo P
 
+Vamos a analizar una estructura nueva, construida mediante la **unión de capas**. Partimos de un **sustrato de silicio tipo P**. En la parte superior colocamos una capa de **óxido de silicio**, que sabemos que es aislante. Sobre esta ponemos una **capa de metal** conductor (cobre). El sustrato lo conectamos también a una capa de metal, situado en la parte inferior
+
+Ambas capas de metal se conectan a una **fuente de tensión**. Como el óxido es aislante, la corriente que circula en régimen permanente es 0. Como el silicio tipo P es conductor
+
 🚧 TODO 🚧  
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/40-Metal-oxido-tipoP-tension.svg)  
