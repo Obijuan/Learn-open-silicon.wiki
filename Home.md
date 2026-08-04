@@ -36,6 +36,7 @@ En este borrador voy a ir aprendiendo y profundizando sobre todo esto
   * [Silicio tipo P](#silicio-tipo-p)  
     * [Substrato tipo P](#substrato-p)  
     * [Comportamiento eléctrico](#comportamiento-el%C3%A9ctrico-3)  
+    * [Estructura metal-oxido-silicio tipo P](#estructura-metal-%C3%B3xido-silicio-tipo-p)  
 
 # Introducción
 
