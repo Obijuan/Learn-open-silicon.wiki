@@ -414,6 +414,10 @@ Cuando se aplica una tensión, los huecos se mueven en el sentido de la corrient
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/37-sustrato-tipoP-huecos-tension.svg)  
 
+La conductividad no es tan buena como en el caso del cobre, donde todos los átomos de Cu aportan electrones libre. En el caso del silicio tipo P por cada átomo de boro introducido se genera un hueco. Y hay menos átomos de boro que de Silicio, por lo que hay menos portadores de carga y las corrientes son menores (el material tiene mayor resistividad)
+
+Si la polaridad de la fuente de tensión se cambia, la corriente cambia de sentido, como cualquier otro material conductor
+
 
 
 🚧 TODO 🚧  
