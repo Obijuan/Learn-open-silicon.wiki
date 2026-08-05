@@ -466,9 +466,9 @@ La conductividad no es tan buena como en el caso del cobre, donde todos los áto
 
 Si la polaridad de la fuente de tensión se cambia, la corriente cambia de sentido, como cualquier otro material conductor
 
-🚧 TODO 🚧  
-  - Dibujo del tipo N conectado a fuente de tensión (Hay corriente!)
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/47-silicio-tipoN-tension-inversa.svg)  
 
+🚧 TODO 🚧  
 
 # Créditos
 
