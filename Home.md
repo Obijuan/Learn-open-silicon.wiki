@@ -460,6 +460,12 @@ Como el silicio tipo N tiene electrones libres, se pueden mover en presencia de 
 
 Cuando se aplica una tensión, los electrones se mueven y aparece una corriente desde el positivo al negativo (aunque los electrones se mueven hacia el positivo), generando una corriente
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/46-silicio-tipoN-tension.svg)  
+
+La conductividad no es tan buena como en el caso del cobre, donde todos los átomos de Cu aportan electrones libre. En el caso del silicio tipo N por cada átomo de fósforo introducido se genera un electrón libre. Y hay menos átomos de fósforo que de Silicio, por lo que hay menos portadores de carga y las corrientes son menores (el material tiene mayor resistividad)
+
+Si la polaridad de la fuente de tensión se cambia, la corriente cambia de sentido, como cualquier otro material conductor
+
 🚧 TODO 🚧  
   - Dibujo del tipo N conectado a fuente de tensión (Hay corriente!)
 
