@@ -445,8 +445,15 @@ El silicio tipo N es neutro, pero tiene electrones libres, uno por cada átomo d
 
 ### Capa de silicio tipo N
 
+Dentro de los chips se sitúan capas de silicio tipo N, que representaremos como un trozo de material sólido como el mostrado en esta figura
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/44-silicion-tipoN.svg)  
+
+Se utiliza el color verde para mostrar que es silicio dopado con átomos de fósforo, y que por tanto tiene electrones libres disponibles para conducir la electricidad
+
+### Comportamiento eléctrico
+
 🚧 TODO 🚧  
-* Dibujo del material tipo N, con un zoom de la estructura de átomos
 * Comportamiento eléctrico: Se comporta como un conductor
   - Dibujo del tipo N con los electrones (I=0)
   - Dibujo del tipo N conectado a fuente de tensión (Hay corriente!)
