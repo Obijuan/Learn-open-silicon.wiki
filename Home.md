@@ -475,9 +475,11 @@ Hemos visto que los nuevos materiales creados a partir del silicio, **tipo N** y
 
 ¿Qué ocurre si los **conectamos en serie**? La intuición nos dice que si conectamos dos materiales conductores en serie, también será un material conductor. Los huecos se mueven aleatoriamente por el material tipo P, y los electrones por el tipo N, pero en ausencia de fuente de tensión la corriente es 0, como era de esperar
 
-🚧 TODO 🚧  
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/48-unionPN.svg)  
 
-* Dibujo union tipo PN: con los huecos y los electrones
+## Polarización directa
+
+🚧 TODO 🚧  
 
 # Créditos
 
