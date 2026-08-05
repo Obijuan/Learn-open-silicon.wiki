@@ -471,7 +471,13 @@ Si la polaridad de la fuente de tensión se cambia, la corriente cambia de senti
 
 # La unión PN
 
+Hemos visto que los nuevos materiales creados a partir del silicio, **tipo N** y **tipo P**, se comportan como **conductores** de la electricidad, aunque los mecanismos son diferentes. En el caso del tipo P es debido a la presencia de **huecos**, que para nosotros serán como cargas positivas. Sin embargo en el caso del tipo N es debido a la presencia de electrones. Pero ambos conducen la electricidad
+
+¿Qué ocurre si los **conectamos en serie**? La intuición nos dice que si conectamos dos materiales conductores en serie, también será un material conductor. Los huecos se mueven aleatoriamente por el material tipo P, y los electrones por el tipo N, pero en ausencia de fuente de tensión la corriente es 0, como era de esperar
+
 🚧 TODO 🚧  
+
+* Dibujo union tipo PN: con los huecos y los electrones
 
 # Créditos
 
