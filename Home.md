@@ -40,6 +40,7 @@ En este borrador voy a ir aprendiendo y profundizando sobre todo esto
   * [Silicio tipo N](https://github.com/Obijuan/Learn-open-silicon/wiki#silicio-tipo-n)  
     * [Capa de silicio tipo N](#capa-de-silicio-tipo-n)  
     * [Comportamiento eléctrico](#comportamiento-el%C3%A9ctrico-4)  
+* [La unión PN](#la-uni%C3%B3n-pn)  
 
 # Introducción
 
