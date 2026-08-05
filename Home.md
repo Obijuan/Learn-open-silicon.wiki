@@ -468,6 +468,8 @@ Si la polaridad de la fuente de tensión se cambia, la corriente cambia de senti
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/47-silicio-tipoN-tension-inversa.svg)  
 
+# La unión PN
+
 🚧 TODO 🚧  
 
 # Créditos
