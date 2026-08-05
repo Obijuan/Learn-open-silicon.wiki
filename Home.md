@@ -487,7 +487,15 @@ Hemos visto que los nuevos materiales creados a partir del silicio, **tipo N** y
 
 ## Polarización inversa
 
+Si ahora aplicamos tensión negativa al silicio tipo P y positiva al tipo N, lo que se conoce como **polarización inversa**, los huecos tienen a moverse hacia el lado negativo, y los electrones hacia el positivo. Y la zona central, la frontera entre ambos materiales, **se queda sin portadores de carga**. Es lo que se conoce como la **zona despoblada**. Y por tanto se convierte en un **material aislante**. Hay un campo eléctrico que lo atraviesa, pero NO hay cargas que lo puedan a travesar 
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/50-unionPN-inversa.svg)  
+
+Debido a esto la corriente que circula en régimen permanente es 0
+
 🚧 TODO 🚧  
+
+
 
 # Créditos
 
