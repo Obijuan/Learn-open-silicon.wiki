@@ -454,9 +454,13 @@ Se utiliza el color verde para mostrar que es silicio dopado con átomos de fós
 
 ### Comportamiento eléctrico
 
+Como el silicio tipo N tiene electrones libres, se pueden mover en presencia de un campo eléctrico. Es decir, que se comportas como un material conductor. En ausencia de este campo, los electrones libres se mueven aleatoriamente, con un desplazamiento medio igual a 0, por lo que no hay corriente efectiva. La corriente es 0
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/45-silicio-tipoN-electrones.svg)  
+
+Cuando se aplica una tensión, los electrones se mueven y aparece una corriente desde el positivo al negativo (aunque los electrones se mueven hacia el positivo), generando una corriente
+
 🚧 TODO 🚧  
-* Comportamiento eléctrico: Se comporta como un conductor
-  - Dibujo del tipo N con los electrones (I=0)
   - Dibujo del tipo N conectado a fuente de tensión (Hay corriente!)
 
 
