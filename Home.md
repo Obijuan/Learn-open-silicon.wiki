@@ -480,10 +480,13 @@ Hemos visto que los nuevos materiales creados a partir del silicio, **tipo N** y
 
 ## Polarización directa
 
-¿Qué ocurre cuando aplicamos una tensión? Cuando aplicamos una tensión positiva al silicio tipo P y una negativa al tipo N decimos que estamos polarizando la unión PN en directa. Lo que ocurre es que los huecos se mueven hacia el lado negativo, y los electrones hacia el positivo. Los huecos saltan sin problemas desde el tipo P al tipo N, y lo electrones desde el tipo N al tipo P, sin mayor dificultad. Esto genera una corriente eléctrica
+¿Qué ocurre cuando aplicamos una tensión? Cuando ponemos una tensión positiva al silicio tipo P y una negativa al tipo N decimos que estamos **polarizando** la unión PN en **directa**. Lo que ocurre es que los huecos se mueven hacia el lado negativo, y los electrones hacia el positivo. Los huecos saltan sin problemas desde el tipo P al tipo N, y lo electrones desde el tipo N al tipo P, sin mayor dificultad. Esto genera una corriente eléctrica
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/49-unionPN-directa.svg)  
+
+## Polarización inversa
 
 🚧 TODO 🚧  
-* Dibujo unión PN con tensión 
 
 # Créditos
 
