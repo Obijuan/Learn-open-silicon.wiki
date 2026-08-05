@@ -495,6 +495,9 @@ Debido a esto la corriente que circula en régimen permanente es 0
 
 🚧 TODO 🚧  
 
+* El diodo
+* El MOSFET
+* Elementos o capas dentro de un chip...
 
 
 # Créditos
