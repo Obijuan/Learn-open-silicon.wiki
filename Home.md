@@ -45,6 +45,7 @@ En este borrador voy a ir aprendiendo y profundizando sobre todo esto
   * [Polarización inversa](#polarizaci%C3%B3n-inversa)  
   * [El diodo](#el-diodo)  
 * [El transistor MOSFET](#el-transistor-mosfet)  
+  * [MOSFET](#mosfet-n)  
 
 # Introducción
 
@@ -522,6 +523,8 @@ Lo importante es que este comportamiento se consigue usando elementos de **estad
 Hay dos **tipos de MOSFET**, según los semiconducotres utilizados por su construcción: **Tipo N** y **tipo P**
 
 ## MOSFET N
+
+
 
 🚧 TODO 🚧  
 
