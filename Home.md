@@ -519,8 +519,11 @@ Para accionar el pulsador se usa **energía mecánica**, proveniente de nuestro 
 
 Lo importante es que este comportamiento se consigue usando elementos de **estado sólido**, por lo que NO hay movimiento de piezas mecánicas. Esto permite que la conmutación sea muy rápida y consuma poco. Además, los mosfet tienen un tamaño muy pequeño, por lo que se pueden meter millones de ellos en un único chip
 
+Hay dos **tipos de MOSFET**, según los semiconducotres utilizados por su construcción: **Tipo N** y **tipo P**
+
+## MOSFET N
+
 🚧 TODO 🚧  
-* Tipos de MOSFET: Tipo N y tipo P
 
 🚧 TODO 🚧  
 *   (Zero-to-asic)  
