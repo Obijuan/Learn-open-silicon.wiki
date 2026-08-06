@@ -43,6 +43,7 @@ En este borrador voy a ir aprendiendo y profundizando sobre todo esto
 * [La unión PN](#la-uni%C3%B3n-pn)  
   * [Polarización directa](#polarizaci%C3%B3n-directa)  
   * [Polarización inversa](#polarizaci%C3%B3n-inversa)  
+  * [El diodo](#el-diodo)  
 
 # Introducción
 
