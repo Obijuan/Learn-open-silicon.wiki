@@ -517,8 +517,10 @@ Para accionar el pulsador se usa **energía mecánica**, proveniente de nuestro 
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/53-mosfet-pulsador.svg)  
 
+Lo importante es que este comportamiento se consigue usando elementos de **estado sólido**, por lo que NO hay movimiento de piezas mecánicas. Esto permite que la conmutación sea muy rápida y consuma poco. Además, los mosfet tienen un tamaño muy pequeño, por lo que se pueden meter millones de ellos en un único chip
+
 🚧 TODO 🚧  
-* Dibujo esquemático del mosfet
+* Tipos de MOSFET: Tipo N y tipo P
 
 🚧 TODO 🚧  
 *   (Zero-to-asic)  
