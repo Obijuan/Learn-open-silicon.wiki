@@ -513,6 +513,7 @@ En esta figura se muestra la sección del diodo junto al símbolo utilizado para
 * Elementos o capas dentro de un chip...
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
 * [Siliwiz](https://app.siliwiz.com/)  
+* [Mosfet](https://www.zerotoasiccourse.com/terminology/mosfet/)  (Zero-to-asic)  
 
 # Créditos
 
