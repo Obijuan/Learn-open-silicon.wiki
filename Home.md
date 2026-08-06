@@ -496,12 +496,13 @@ Debido a esto la corriente que circula en régimen permanente es 0
 
 ## El diodo
 
-El diodo es el elemento más sencillo que se puede construir con los semiconductores. Basta con unir silicio de tipo P con silicion de tipo N, formando una unión PN. El comportamiento es el descrito anteriormente: la corriente circula cuando se aplica una polarización directa, y no hay corriente cuando la polarización es inversa
+El **diodo** es el elemento más sencillo que se puede construir con los **semiconductores**. Basta con unir silicio de tipo P con silicion de tipo N, formando una **unión PN**. El comportamiento es el descrito anteriormente: la corriente circula cuando se aplica una **polarización directa**, y no hay corriente cuando la **polarización es inversa**
 
+Esta es la pinta que tiene el diodo dentro de un chip: Basta con añadir los contactos metálicos para conectar los semiconductores con el exterior
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/51-diodo.svg)  
 
 🚧 TODO 🚧  
-* Dibujo del diodo
 * El MOSFET
 * Elementos o capas dentro de un chip...
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
