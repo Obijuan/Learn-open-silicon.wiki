@@ -514,7 +514,8 @@ En esta figura se muestra la sección del diodo junto al símbolo utilizado para
 * Elementos o capas dentro de un chip...
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
 * [Siliwiz](https://app.siliwiz.com/)  
-* [Fabricacion chips: Video 1](https://www.youtube.com/watch?v=qCSIGejNT4M)  
+* [Fabricacion chips: Video 1](https://www.youtube.com/watch?v=qCSIGejNT4M)   
+* [Fabricacion chips: Video 2](https://www.youtube.com/watch?v=TrmqZ0hgAXk)  
 
 # Créditos
 
