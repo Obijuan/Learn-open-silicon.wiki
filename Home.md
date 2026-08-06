@@ -506,6 +506,8 @@ En esta figura se muestra la sección del diodo junto al símbolo utilizado para
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/52-diodo-simbolo.svg)  
 
+# El transistor MOSFET
+
 🚧 TODO 🚧  
 * El MOSFET
 * Elementos o capas dentro de un chip...
