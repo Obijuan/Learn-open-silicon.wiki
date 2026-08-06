@@ -516,6 +516,7 @@ En esta figura se muestra la sección del diodo junto al símbolo utilizado para
 * [Siliwiz](https://app.siliwiz.com/)  
 * [Fabricacion chips: Video 1](https://www.youtube.com/watch?v=qCSIGejNT4M)   
 * [Fabricacion chips: Video 2](https://www.youtube.com/watch?v=TrmqZ0hgAXk)  
+* [Fabricacion chips: Video 3](https://www.youtube.com/watch?v=s1MCi7FliVY)  
 
 # Créditos
 
