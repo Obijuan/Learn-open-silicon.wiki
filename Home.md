@@ -511,9 +511,12 @@ En esta figura se muestra la sección del diodo junto al símbolo utilizado para
 
 El transistor [MOSFET](https://www.zerotoasiccourse.com/terminology/mosfet/) es la base de todos los chips actuales. Es un elemento que se controla mediante **tensión**, y nos permite que la corriente circule o no entre dos puntos. El funcionamiento es exactamente igual que el de un **pulsador mecánico**. Cuando NO está apretado, los dos cables están desconectados eléctricamente uno de otro
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/52-pulsador.svg)  
+
+Para accionar el pulsador se usa **energía mecánica**, proveniente de nuestro dedo. Sin embargo, en los MOSFETs se consigue este mismo efecto pero usando una **tensión** de control externa. Por ejemplo 5v. Si se aplican 5v, el mosfet conduce (es similar al pulsador apretado), pero si se aplican 0v deja de conducir (pulsador liberado)
+
 🚧 TODO 🚧  
-* Dibujo pulsador mecánico en abierto
-* Dibujo pulsador mecánico en cerrado
+* Dibujo esquemático del mosfet
 
 🚧 TODO 🚧  
 *   (Zero-to-asic)  
