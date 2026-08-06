@@ -493,9 +493,10 @@ Si ahora aplicamos tensión negativa al silicio tipo P y positiva al tipo N, lo 
 
 Debido a esto la corriente que circula en régimen permanente es 0
 
+## El diodo
+
 🚧 TODO 🚧  
 
-* El diodo
 * El MOSFET
 * Elementos o capas dentro de un chip...
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
