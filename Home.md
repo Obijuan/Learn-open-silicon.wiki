@@ -498,8 +498,11 @@ Debido a esto la corriente que circula en régimen permanente es 0
 * El diodo
 * El MOSFET
 * Elementos o capas dentro de un chip...
-
+* [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
+* [Siliwiz](https://app.siliwiz.com/)  
 
 # Créditos
 
 * Imagen [IBM en átomos](https://en.wikipedia.org/wiki/IBM_%28atoms%29) By IBM Almaden Research Center - https://web.archive.org/web/20210510184405/https://foresight.org/UTF/Unbound_LBW/chapt_4.html, Fair use, https://en.wikipedia.org/w/index.php?curid=36514818
+
+
