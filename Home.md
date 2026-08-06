@@ -510,7 +510,6 @@ En esta figura se muestra la sección del diodo junto al símbolo utilizado para
 # El transistor MOSFET
 
 🚧 TODO 🚧  
-* El MOSFET
 * Elementos o capas dentro de un chip...
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
 * [Siliwiz](https://app.siliwiz.com/)  
