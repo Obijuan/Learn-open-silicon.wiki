@@ -502,6 +502,10 @@ Esta es la pinta que tiene el diodo dentro de un chip: Basta con añadir los con
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/51-diodo.svg)  
 
+En esta figura se muestra la sección del diodo junto al símbolo utilizado para representarlo en los esquemas
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/52-diodo-simbolo.svg)  
+
 🚧 TODO 🚧  
 * El MOSFET
 * Elementos o capas dentro de un chip...
