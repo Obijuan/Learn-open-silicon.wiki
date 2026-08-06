@@ -509,14 +509,14 @@ En esta figura se muestra la sección del diodo junto al símbolo utilizado para
 
 # El transistor MOSFET
 
-El transistor MOSFET es la base de todos los chips actuales. Es un elemento que se controla mediante **tensión**, y nos permite que la corriente circule o no entre dos puntos. El funcionamiento is exactamente igual que el de un **pulsador mecánico**. Cuando NO está apretado, los dos cables están desconectados eléctricamente uno de otro
+El transistor [MOSFET](https://www.zerotoasiccourse.com/terminology/mosfet/) es la base de todos los chips actuales. Es un elemento que se controla mediante **tensión**, y nos permite que la corriente circule o no entre dos puntos. El funcionamiento es exactamente igual que el de un **pulsador mecánico**. Cuando NO está apretado, los dos cables están desconectados eléctricamente uno de otro
 
 🚧 TODO 🚧  
 * Dibujo pulsador mecánico en abierto
 * Dibujo pulsador mecánico en cerrado
 
 🚧 TODO 🚧  
-* [Mosfet](https://www.zerotoasiccourse.com/terminology/mosfet/)  (Zero-to-asic)  
+*   (Zero-to-asic)  
 * Elementos o capas dentro de un chip...
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
 * [Siliwiz](https://app.siliwiz.com/)  
