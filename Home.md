@@ -515,6 +515,8 @@ El transistor [MOSFET](https://www.zerotoasiccourse.com/terminology/mosfet/) es 
 
 Para accionar el pulsador se usa **energía mecánica**, proveniente de nuestro dedo. Sin embargo, en los MOSFETs se consigue este mismo efecto pero usando una **tensión** de control externa. Por ejemplo 5v. Si se aplican 5v, el mosfet conduce (es similar al pulsador apretado), pero si se aplican 0v deja de conducir (pulsador liberado)
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/53-mosfet-pulsador.svg)  
+
 🚧 TODO 🚧  
 * Dibujo esquemático del mosfet
 
