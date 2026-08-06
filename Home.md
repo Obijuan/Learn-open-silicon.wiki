@@ -524,12 +524,10 @@ Hay dos **tipos de MOSFET**, según los semiconducotres utilizados por su constr
 
 ## MOSFET N
 
-
+🚧 TODO 🚧  
+* Funciona con logica positiva: Cuando 5v, conduce. Con 0v NO conduce
 
 🚧 TODO 🚧  
-
-🚧 TODO 🚧  
-*   (Zero-to-asic)  
 * Elementos o capas dentro de un chip...
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
 * [Siliwiz](https://app.siliwiz.com/)  
