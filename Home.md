@@ -541,6 +541,8 @@ Así, el mosfet N es un dispositivo que tiene **4 contactos**: Fuente, puerta, d
 
 ### Funcionamiento
 
+Vamos a comprender el funcionamiento interno del MOSFET N, como interruptor. Partimos de un mosfet al que hemos conectado la fuente a 0 voltios (gnd), y el drenador a una tensión de 5v (vdd). Por la puerta introducimos 0v. Sabemos que en esta situación el mosfet no conduce y por tanto la corriente que lo atraviesa es 0 (I=0)
+
 🚧 TODO 🚧  
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/56-mosfet-n-funcionamiento.svg)  
