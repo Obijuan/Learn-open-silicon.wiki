@@ -524,8 +524,22 @@ Hay dos **tipos de MOSFET**, según los semiconducotres utilizados por su constr
 
 ## MOSFET N
 
+Los mosfet N son los típicos, y más abundantes. Funcionan con **lógica positiva**. Esto es, cuando reciben una tensión positiva (5v ó 3.3v por ejemplo), conducen, y cuando la tensión es 0 NO conducen. La estructura que tienen se muestra en la siguiente figura
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/54-mosfet-n.svg)  
+
+Se parte de un sustrato de tipo P (Silicio tipo P), que recibe el nombre del **cuerpo** (body). Sobre ese cuerpo se añaden dos zonas de silicio tipo N, mediante el proceso químico de difusión. Sobre la parte superior central del cuerpo se sitúa una capa de **óxido** de silicio y sobre ella una capa de metal conductor. Este contacto recibe el nombre de **puerta** (Gate)
+
+Sobre cada uno de los silicios de tipo N se sitúa un contacto metálico. El de la izquierda recibe el nombre de **fuente** y el de la derecha de **drenador**
+
+Por último, se añade un contacto metálico en cualquier parte del cuerpo, que recibe el nombre de **cuerpo**
+
+Así, el mosfet N es un dispositivo que tiene **4 contados**: Fuente, puerta, drenador y cuerpo. Se representa mediante el siguiente símbolo:
+
+
+
 🚧 TODO 🚧  
-* Funciona con logica positiva: Cuando 5v, conduce. Con 0v NO conduce
+* Dibujo del mosfet N
 
 🚧 TODO 🚧  
 * Elementos o capas dentro de un chip...
