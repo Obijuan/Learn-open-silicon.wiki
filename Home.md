@@ -46,7 +46,7 @@ En este borrador voy a ir aprendiendo y profundizando sobre todo esto
   * [El diodo](#el-diodo)  
 * [El transistor MOSFET](#el-transistor-mosfet)  
   * [MOSFET](#mosfet-n)  
-    * [Funcionamiento](#funcionamimento)  
+    * [Funcionamiento](#funcionamiento)  
 
 # Introducción
 
@@ -539,7 +539,7 @@ Así, el mosfet N es un dispositivo que tiene **4 contactos**: Fuente, puerta, d
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/55-mosfet-n-simbolo.svg)  
 
-### Funcionamimento
+### Funcionamiento
 
 🚧 TODO 🚧  
 
