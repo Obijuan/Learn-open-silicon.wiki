@@ -542,9 +542,14 @@ Así, el mosfet N es un dispositivo que tiene **4 contactos**: Fuente, puerta, d
 ### Funcionamimento
 
 🚧 TODO 🚧  
-* Mosfet tipo P
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/56-mosfet-n-funcionamiento.svg)  
+
+
+
 
 🚧 TODO 🚧  
+* Mosfet tipo P
 * Elementos o capas dentro de un chip...
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
 * [Siliwiz](https://app.siliwiz.com/)  
