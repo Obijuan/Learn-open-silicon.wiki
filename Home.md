@@ -45,8 +45,9 @@ En este borrador voy a ir aprendiendo y profundizando sobre todo esto
   * [Polarización inversa](#polarizaci%C3%B3n-inversa)  
   * [El diodo](#el-diodo)  
 * [El transistor MOSFET](#el-transistor-mosfet)  
-  * [MOSFET](#mosfet-n)  
+  * [MOSFET N](#mosfet-n)  
     * [Funcionamiento](#funcionamiento)  
+  * [MOSFET P](#mosfet-p)  
 
 # Introducción
 
