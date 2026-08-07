@@ -536,10 +536,12 @@ Por último, se añade un contacto metálico en cualquier parte del cuerpo, que 
 
 Así, el mosfet N es un dispositivo que tiene **4 contactos**: Fuente, puerta, drenador y cuerpo. Sin embargo, la fuente y el cuerpo se ponen a la misma tensión (los contactos se usen) por lo que en realidad el mosfet sólo tiene 3 contactos. Se representa mediante el siguiente símbolo:
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/55-mosfet-n-simbolo.svg)  
 
+### Funcionamimento
 
 🚧 TODO 🚧  
-* Dibujo del mosfet N
+* Mosfet tipo P
 
 🚧 TODO 🚧  
 * Elementos o capas dentro de un chip...
