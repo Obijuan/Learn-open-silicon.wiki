@@ -46,6 +46,7 @@ En este borrador voy a ir aprendiendo y profundizando sobre todo esto
   * [El diodo](#el-diodo)  
 * [El transistor MOSFET](#el-transistor-mosfet)  
   * [MOSFET](#mosfet-n)  
+    * [Funcionamiento](#funcionamimento)  
 
 # Introducción
 
