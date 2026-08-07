@@ -534,7 +534,7 @@ Sobre cada uno de los silicios de tipo N se sitúa un contacto metálico. El de 
 
 Por último, se añade un contacto metálico en cualquier parte del cuerpo, que recibe el nombre de **cuerpo**
 
-Así, el mosfet N es un dispositivo que tiene **4 contados**: Fuente, puerta, drenador y cuerpo. Se representa mediante el siguiente símbolo:
+Así, el mosfet N es un dispositivo que tiene **4 contactos**: Fuente, puerta, drenador y cuerpo. Sin embargo, la fuente y el cuerpo se ponen a la misma tensión (los contactos se usen) por lo que en realidad el mosfet sólo tiene 3 contactos. Se representa mediante el siguiente símbolo:
 
 
 
