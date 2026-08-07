@@ -524,7 +524,7 @@ Hay dos **tipos de MOSFET**, según los semiconducotres utilizados por su constr
 
 ## MOSFET N
 
-Los mosfet N son los típicos, y más abundantes. Funcionan con **lógica positiva**. Esto es, cuando reciben una tensión positiva (5v ó 3.3v por ejemplo), conducen, y cuando la tensión es 0 NO conducen. La estructura que tienen se muestra en la siguiente figura
+Los mosfet N son los típicos, y más abundantes. Funcionan con **lógica positiva**. Esto es, cuando reciben una tensión positiva (5v ó 3.3v por ejemplo), conducen, y cuando la tensión es 0 NO conducen. La sección de un mosfet se muestra en la siguiente figura, donde se pueden apreciar todos sus elementos
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/54-mosfet-n.svg)  
 
