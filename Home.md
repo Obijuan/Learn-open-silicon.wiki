@@ -549,8 +549,13 @@ Por vss entran 0v, que llegan al silicio tipo N. El cuerpo está también a 0v. 
 
 La unión PN entre el cuerpo y el drenador tiene polarización inversa, y por tanto NO hay corriente. Es decir, que por el drenador no circula tampoco ninguna corriente. Todo está en calma. Nada conduce. El mosfet está cerrado
 
+Ahora introducimos 5v por la puerta. Aparece un campo eléctrico desde el óxido de silicio hacia la zona P, que hace que los huecos se separen del óxido y vayan hacia el interior. Por el contrario, los electrones se mueven hacia el óxido. Aparece lo que se llama un **canal N** en el que hay electrones libres que se pueden desplazar entre la fuente y el drenador. El mosfet está abierto y conduciendo corriente
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/57-mosfet-n-funcionamiento-open.svg)  
+
+## MOSFET P
+
 🚧 TODO 🚧  
-* Dibujo del mosfet conduciendo
 
 🚧 TODO 🚧  
 * Mosfet tipo P
