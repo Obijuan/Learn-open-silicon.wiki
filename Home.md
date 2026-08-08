@@ -608,7 +608,9 @@ Cuando entran 0v por **IN**, el MOSFET inferior NO conduce, pero el superior sí
 
 Vamos a verlo gráficamente usando el modelo mecánico con pulsadores. En este modelo un bit a 1 se representa con un dedo que ejerce fuerza de presión, y un 0 cuando el dedo no la ejerce
 
+Partimos de esta imagen, donde el dedo NO ejerce presión (0). Hay un mecanismo de balancín que mediante el muelle superior hace que el pulsador **P1** esté **APRETADO**, y que el **P2** esté **LIBERADO**, haciendo que por la salida salga un **1**
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/64-puerta-not-botones.svg)
 
 🚧 TODO 🚧  
 * Dibujo inversor con pulsadores y mecanismos
