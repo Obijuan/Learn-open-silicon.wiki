@@ -581,6 +581,8 @@ Ahora introducimos 0v por la puerta. Aparece un campo eléctrico desde la zona P
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/61-mosfet-P-funcionamiento-open.svg)  
 
+# Puerta NOT
+
 🚧 TODO 🚧  
 * Elementos o capas dentro de un chip...
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
