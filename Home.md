@@ -614,4 +614,6 @@ En este nivel nos centramos sólo en la parte digital. No hay corrientes ni tens
 
 * Imagen [IBM en átomos](https://en.wikipedia.org/wiki/IBM_%28atoms%29) By IBM Almaden Research Center - https://web.archive.org/web/20210510184405/https://foresight.org/UTF/Unbound_LBW/chapt_4.html, Fair use, https://en.wikipedia.org/w/index.php?curid=36514818
 
+# Enlaces
+* [Icestudio Digital](https://github.com/Obijuan/Icestudio-Digital/wiki): Circuitos digitales desde los principios más fundamentales, con aplicación a la herramienta Icestudio
 
