@@ -584,6 +584,13 @@ Ahora introducimos 0v por la puerta. Aparece un campo eléctrico desde la zona P
 
 # Puerta NOT
 
+Vamos a entender cómo se implementa una puerta NOT directamente en Silicio, explicando cada uno de los niveles de abstracción implicados
+
+## Nivel de electrónica digital
+
+🚧 TODO 🚧  
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/62-inversor-cmos.svg)  
+
 🚧 TODO 🚧  
 * Elementos o capas dentro de un chip...
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
