@@ -52,6 +52,7 @@ En este borrador voy a ir aprendiendo y profundizando sobre todo esto
 * [Puerta NOT](#puerta-not)  
   * [Nivel de electrónica digital](#nivel-de-electr%C3%B3nica-digital)  
   * [Nivel de transistores](#nivel-de-transistores)  
+  * [Nivel de semiconductores](#nivel-de-semiconductores)  
 
 # Introducción
 
