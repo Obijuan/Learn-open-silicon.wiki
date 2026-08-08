@@ -573,9 +573,11 @@ Vamos a comprender el funcionamiento interno del MOSFET P, como interruptor. Par
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/60-mosfet-P-funcionamiento.svg)  
 
-🚧 TODO 🚧  
+El cuerpo y la fuente están a 5v, por lo que su unión PN no conduce, al estar a la misma tensión. No hay desplazamiento medio de las cargas y por tanto NO hay corriente
 
-Por vss entran 0v, que llegan al silicio tipo N. El cuerpo está también a 0v. La unión NP entre la fuente y el cuerpo no conduce ya que ambos están a la misma tensión (0v). No hay desplazamiento medio de las cargas, y por tanto NO hay corriente
+
+
+🚧 TODO 🚧  
 
 La unión PN entre el cuerpo y el drenador tiene polarización inversa, y por tanto NO hay corriente. Es decir, que por el drenador no circula tampoco ninguna corriente. Todo está en calma. Nada conduce. El mosfet está cerrado
 
