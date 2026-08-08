@@ -589,7 +589,11 @@ Vamos a entender cómo se implementa una puerta NOT directamente en Silicio, exp
 
 ## Nivel de electrónica digital
 
+
+
 🚧 TODO 🚧  
+* [ax-not](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90not)  
+* Nivel de transitor
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/62-inversor-cmos.svg)  
 
 🚧 TODO 🚧  
