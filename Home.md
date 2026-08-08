@@ -50,6 +50,7 @@ En este borrador voy a ir aprendiendo y profundizando sobre todo esto
   * [MOSFET P](#mosfet-p)  
     * [Funcionamiento](#funcionamiento-1)  
 * [Puerta NOT](#puerta-not)  
+  * [Nivel de electrónica digital](#nivel-de-electr%C3%B3nica-digital)  
 
 # Introducción
 
