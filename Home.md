@@ -604,7 +604,14 @@ La puerta NOT se implementa mediante 2 transistores MOSFET, uno de tipo N y otro
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/62-inversor-cmos.svg)  
 
+Cuando entran 0v por **IN**, el MOSFET inferior NO conduce, pero el superior sí, por lo que la tensión que sale por **OUT** es 5v (la inversa de 0v). Por el contrario, si metemos 5v por **IN**, el mosfet inferior SÍ CONDUCE y el superior NO, sacando un valor de 0v por **OUT**
+
+Vamos a verlo gráficamente usando el modelo mecánico con pulsadores. En este modelo un bit a 1 se representa con un dedo que ejerce fuerza de presión, y un 0 cuando el dedo no la ejerce
+
+
+
 🚧 TODO 🚧  
+* Dibujo inversor con pulsadores y mecanismos
 
 
 🚧 TODO 🚧  
