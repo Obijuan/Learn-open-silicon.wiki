@@ -562,6 +562,10 @@ Los mosfet P funcionan con **lógica negativa**. Esto es, cuando reciben una ten
 
 Se parte de un sustrato tipo P al que se le añade una zona de difusión de tipo N. Dentro de ella se añaden dos zonas de difusión tipo P. Sobre la zona N se coloca el òxido y sobre esta el contacto metálico de la puerta
 
+Este es el símbolo del MOSFET P:
+
+
+
 🚧 TODO 🚧  
 
 🚧 TODO 🚧  
