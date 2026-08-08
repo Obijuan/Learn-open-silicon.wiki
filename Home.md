@@ -612,8 +612,13 @@ Partimos de esta imagen, donde el dedo NO ejerce presión (0). Hay un mecanismo 
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/64-puerta-not-botones.svg)
 
+Ahora el dedo ejerce presión (1). El pulsador inferior se aprieta, y por el balancín, el botón superior se libera. Lo que sale por la salida ahora es un 0
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/65-puerta-not-botones.svg)  
+
+## Nivel de semiconductores
+
 🚧 TODO 🚧  
-* Dibujo inversor con pulsadores y mecanismos
 
 
 🚧 TODO 🚧  
