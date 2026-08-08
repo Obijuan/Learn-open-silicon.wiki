@@ -564,7 +564,9 @@ Se parte de un sustrato tipo P al que se le añade una zona de difusión de tipo
 
 Este es el símbolo del MOSFET P:
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/59-mosfet-P.svg)  
 
+### Funcionamiento
 
 🚧 TODO 🚧  
 
