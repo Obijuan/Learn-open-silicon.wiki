@@ -48,6 +48,7 @@ En este borrador voy a ir aprendiendo y profundizando sobre todo esto
   * [MOSFET N](#mosfet-n)  
     * [Funcionamiento](#funcionamiento)  
   * [MOSFET P](#mosfet-p)  
+    * [Funcionamiento](#funcionamiento-1)  
 
 # Introducción
 
