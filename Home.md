@@ -49,6 +49,7 @@ En este borrador voy a ir aprendiendo y profundizando sobre todo esto
     * [Funcionamiento](#funcionamiento)  
   * [MOSFET P](#mosfet-p)  
     * [Funcionamiento](#funcionamiento-1)  
+* [Puerta NOT](#puerta-not)  
 
 # Introducción
 
