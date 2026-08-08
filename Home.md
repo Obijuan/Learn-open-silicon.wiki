@@ -589,8 +589,13 @@ Vamos a entender cómo se implementa una puerta NOT directamente en Silicio, exp
 
 ## Nivel de electrónica digital
 
-La **puerta NOT** es uno de los elementos primitivos del nivel de electrónica digital. A este nivel se representa mediante un símbolo (un triángulo con un círculo y dos rectas que simbolizan la entrada y la salida)
+La **puerta NOT** es uno de los **elementos primitivos** del **nivel de electrónica digital**. A este nivel se representa mediante un símbolo (un triángulo con un círculo y dos rectas que simbolizan la entrada y la salida)
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/63-puerta-not-digital.svg)  
+
+Esta puerta tiene una entrada y una salida. Se puede encontrar más información en el circuito [ax-not](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90not)
+
+En este nivel nos centramos sólo en la parte digital. No hay corrientes ni tensiones, sólo bits que valen **0** ó **1**. Se hace abstracción de la tensión de alimentación, así como de todos los detalles de implementación
 
 🚧 TODO 🚧  
 * [ax-not](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90not)  
