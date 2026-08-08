@@ -575,11 +575,11 @@ Vamos a comprender el funcionamiento interno del MOSFET P, como interruptor. Par
 
 El cuerpo y la fuente están a 5v, por lo que su unión PN no conduce, al estar a la misma tensión. No hay desplazamiento medio de las cargas y por tanto NO hay corriente
 
-
+La unión NP entre puerta y drenador está polarizada en inversa, por lo que no hay corriente. Por el drenador no circula tampoco ninguna corriente. Todo está en calma. Nada conduce. El mosfet está cerrado
 
 🚧 TODO 🚧  
 
-La unión PN entre el cuerpo y el drenador tiene polarización inversa, y por tanto NO hay corriente. Es decir, que por el drenador no circula tampoco ninguna corriente. Todo está en calma. Nada conduce. El mosfet está cerrado
+Ahora introducimos 5v por la puerta. Aparece un campo eléctrico desde el óxido de silicio hacia la zona P, que hace que los huecos se separen del óxido y vayan hacia el interior. Por el contrario, los electrones se mueven hacia el óxido. Aparece lo que se llama un **canal N** en el que hay electrones libres que se pueden desplazar entre la fuente y el drenador. El mosfet está abierto y conduciendo corriente
 
 🚧 TODO 🚧  
 * Elementos o capas dentro de un chip...
