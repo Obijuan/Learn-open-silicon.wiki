@@ -589,7 +589,7 @@ Vamos a entender cómo se implementa una puerta NOT directamente en Silicio, exp
 
 ## Nivel de electrónica digital
 
-
+La **puerta NOT** es uno de los elementos primitivos del nivel de electrónica digital. A este nivel se representa mediante un símbolo (un triángulo con un círculo y dos rectas que simbolizan la entrada y la salida)
 
 
 🚧 TODO 🚧  
