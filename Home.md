@@ -569,7 +569,15 @@ Este es el símbolo del MOSFET P:
 
 ### Funcionamiento
 
+Vamos a comprender el funcionamiento interno del MOSFET P, como interruptor. Partimos de un mosfet al que hemos conectado la fuente a 5v voltios (vdd), y el drenador a una tensión de 0v (vss). Por la puerta introducimos 5v. Sabemos que en esta situación el mosfet no conduce y por tanto la corriente que lo atraviesa es 0 (I=0)
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/60-mosfet-P-funcionamiento.svg)  
+
 🚧 TODO 🚧  
+
+Por vss entran 0v, que llegan al silicio tipo N. El cuerpo está también a 0v. La unión NP entre la fuente y el cuerpo no conduce ya que ambos están a la misma tensión (0v). No hay desplazamiento medio de las cargas, y por tanto NO hay corriente
+
+La unión PN entre el cuerpo y el drenador tiene polarización inversa, y por tanto NO hay corriente. Es decir, que por el drenador no circula tampoco ninguna corriente. Todo está en calma. Nada conduce. El mosfet está cerrado
 
 🚧 TODO 🚧  
 * Elementos o capas dentro de un chip...
