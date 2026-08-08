@@ -577,9 +577,7 @@ El cuerpo y la fuente están a 5v, por lo que su unión PN no conduce, al estar 
 
 La unión NP entre puerta y drenador está polarizada en inversa, por lo que no hay corriente. Por el drenador no circula tampoco ninguna corriente. Todo está en calma. Nada conduce. El mosfet está cerrado
 
-🚧 TODO 🚧  
-
-Ahora introducimos 5v por la puerta. Aparece un campo eléctrico desde el óxido de silicio hacia la zona P, que hace que los huecos se separen del óxido y vayan hacia el interior. Por el contrario, los electrones se mueven hacia el óxido. Aparece lo que se llama un **canal N** en el que hay electrones libres que se pueden desplazar entre la fuente y el drenador. El mosfet está abierto y conduciendo corriente
+Ahora introducimos 0v por la puerta. Aparece un campo eléctrico desde la zona P hacia el óxido de silicio, que hace que los huecos se acerquen hacia el óxido. Por el contrario, los electrones se mueven hacia la zona p. Aparece lo que se llama un **canal P** en el que hay huecos libres que se pueden desplazar entre la fuente y el drenador. El mosfet está abierto y conduciendo corriente
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/61-mosfet-P-funcionamiento-open.svg)  
 
