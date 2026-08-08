@@ -597,10 +597,14 @@ Esta puerta tiene una entrada y una salida. Se puede encontrar más información
 
 En este nivel nos centramos sólo en la parte digital. No hay corrientes ni tensiones, sólo bits que valen **0** ó **1**. Se hace abstracción de la tensión de alimentación, así como de todos los detalles de implementación
 
-🚧 TODO 🚧  
-* [ax-not](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90not)  
-* Nivel de transitor
+## Nivel de transistores
+
+La puerta NOT se implementa mediante 2 transistores MOSFET, uno de tipo N y otro de tipo P. A este nivel además de los pines de datos de la puerta (IN y OUT), tenemos las alimentaciones (VDD, VSS) y los cables de conexión entre los transistores
+
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/62-inversor-cmos.svg)  
+
+🚧 TODO 🚧  
+
 
 🚧 TODO 🚧  
 * Elementos o capas dentro de un chip...
