@@ -556,10 +556,13 @@ Ahora introducimos 5v por la puerta. Aparece un campo eléctrico desde el óxido
 
 ## MOSFET P
 
+Los mosfet P funcionan con **lógica negativa**. Esto es, cuando reciben una tensión positiva (5v ó 3.3v por ejemplo), NO conducen, y cuando la tensión es 0 sí conducen. La sección de un mosfet se muestra en la siguiente figura, donde se pueden apreciar todos sus elementos
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/58-mosfet-P.svg)  
+
 🚧 TODO 🚧  
 
 🚧 TODO 🚧  
-* Mosfet tipo P
 * Elementos o capas dentro de un chip...
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
 * [Siliwiz](https://app.siliwiz.com/)  
