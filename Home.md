@@ -668,11 +668,17 @@ Una de las herramientas más potentes que tenemos en Ciencia e Ingeniería es **
 
 Los procesadores actuales contienen **decenas de miles de millones** de transistores, con sus cables de conexión. Es de una complejidad inabordable para cualquier humano
 
-Gracias a la **abstracción** creamos elementos ficticios ....
+Gracias a la **abstracción** creamos **modelos simplificados** que permiten al diseñador centrarse sólo en los conceptos de interés, ignorando el resto de detalles
+
+Vamos a verlo con el ejemplo de **la puerta NOT**. Tenemos 3 niveles diferentes: **semiconductores**, **transistores** y **Electrónica digital**. 
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/76-not-abstraccion.svg)  
+
+La puerta NOT "verdadera", la que se construye físicamente en el chip, está formada por la unión de diferentes materiales: silicio p, silicio n, metal conductor, polisilicio, óxido de silicio... Para su construcción necesitamos detalles como el tamaño de las diferentes zonas, qué hay que colocar en cada capa, etc 
 
 🚧 TODO 🚧  
 
-![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/76-not-abstraccion.svg)  
+
 
 🚧 TODO 🚧  
 
