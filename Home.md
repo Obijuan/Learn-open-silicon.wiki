@@ -637,6 +637,10 @@ Estas son las **zonas N**, que contienen **silicio tipo N**. Las dos zonas N má
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/69-not-fabricacion3-zonas-n.svg)  
 
+Dentro de la zona N grande se introducen 2 **zonas P** (Silicio tipo P) para construir el MOSFET P, y una zona para facilitar el conexionado de esta zona con la tensión positiva (vdd), que se denomina **p-tap**. Esta zona es de tipo N altamente dopada
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/70-not-fabricacion4-zonas-p.svg)  
+
 🚧 TODO 🚧  
 * Elementos o capas dentro de un chip...
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
