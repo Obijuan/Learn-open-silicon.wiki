@@ -643,7 +643,7 @@ Dentro de la zona N grande se introducen 2 **zonas P** (Silicio tipo P) para con
 
 Con esto se finaliza la **primera capa**, que es la que contiene **los materiales semiconductores**. En ella se encuentran nuestros dos MOSFET, de tipo P y N para la construcción de la puerta NOT
 
-
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/71-not-fabricacion5-capa1.svg)  
 
 🚧 TODO 🚧  
 * Elementos o capas dentro de un chip...
