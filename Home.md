@@ -649,6 +649,10 @@ En la siguiente capa se coloca el **óxido de silicio**, para la construcción d
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/72-not-fabricacion6-oxido.svg)  
 
+Sobre la capa de óxido se sitúan una de **polisilicio** para unir las puertas de los mosfet. El polisilicio es aislante, pero se coloca una variante dopada que es muy conductora
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/73-not-fabricacion7-puertas.svg)  
+
 🚧 TODO 🚧  
 * Elementos o capas dentro de un chip...
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
