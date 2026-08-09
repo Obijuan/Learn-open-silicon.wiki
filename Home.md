@@ -645,6 +645,10 @@ Con esto se finaliza la **primera capa**, que es la que contiene **los materiale
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/71-not-fabricacion5-capa1.svg)  
 
+En la siguiente capa se coloca el **óxido de silicio**, para la construcción de los mosfet. En la figura sólo se muestra el óxido utilizado para los mosfet, pero en realidad está por toda la superficie (salvo por las zonas donde se realizan los contactos)
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/72-not-fabricacion6-oxido.svg)  
+
 🚧 TODO 🚧  
 * Elementos o capas dentro de un chip...
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
