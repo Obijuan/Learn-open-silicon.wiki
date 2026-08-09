@@ -653,6 +653,8 @@ Sobre la capa de óxido se sitúan una de **polisilicio** para unir las puertas 
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/73-not-fabricacion7-puertas.svg)  
 
+La última parte son las **conexiones** eléctricas entre todos los elementos. Esto se hace en una nueva capa donde se sitúa el material conductor. Para conectar las capas inferiores con esta capa de metales se utilizan **vías**, que son conductores situados *en vertical*
+
 🚧 TODO 🚧  
 * Elementos o capas dentro de un chip...
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
