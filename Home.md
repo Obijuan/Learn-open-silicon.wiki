@@ -664,6 +664,10 @@ La **capa superior** es la de los metales conductores, que unen todas las partes
 
 ## La potencia de la abstracción
 
+Una de las herramientas más potentes que tenemos en Ciencia e Ingeniería es **la abstracción**. Gracias a ella conseguimos abordar la **complejidad** de los sistemas reales, que de otra manera sería inviable
+
+Los procesadores actuales contienen **decenas de miles de millones** de transistores, con sus cables de conexión. Es de una complejidad inabordable para cualquier humano
+
 🚧 TODO 🚧  
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/76-not-abstraccion.svg)  
 
