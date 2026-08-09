@@ -684,10 +684,10 @@ Esto tiene un efecto muy interesante. Ahora el diseñador puede crear cosas nuev
 
 En el siguiente nivel de abstracción entramos en la **electrónica digital**, donde usamos un modelo mucho más implificado para la puerta NOT. Hacemos abstracción incluso de la tensión eléctrica. El diseñador no tiene que saber nada de tensiones ni corrientes, sólo de bits y cómo cambian al atravesar las diferentes puertas lógicas
 
-
+# Puerta NAND
 
 🚧 TODO 🚧  
-
+* Biestable D
 * Elementos o capas dentro de un chip...
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
 * [Siliwiz](https://app.siliwiz.com/)  
