@@ -619,8 +619,9 @@ Ahora el dedo ejerce presión (1). El pulsador inferior se aprieta, y por el bal
 
 ## Nivel de semiconductores
 
-🚧 TODO 🚧  
+Así es como queda la puerta NOT implementada en la realidad, construida en un chip a partir de capas de materiales
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/66-puerta-not-silicio.svg)  
 
 🚧 TODO 🚧  
 * Elementos o capas dentro de un chip...
