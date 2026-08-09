@@ -687,6 +687,11 @@ En el siguiente nivel de abstracción entramos en la **electrónica digital**, d
 
 # Puerta NAND
 
+🚧 TODO 🚧
+* Dibujo de la puerta NAND
+* Esquema de transistores (cmos) de la puerta NAND
+* Dibujo de la NAND a nivel de semiconductores  
+
 🚧 TODO 🚧  
 * Biestable D
 * Elementos o capas dentro de un chip...
