@@ -627,6 +627,10 @@ En este nivel se encuentran todos los detalles: Tipo de material usados, interco
 
 Para entender esta implementación real de la NOT vamos a ir construyéndola capa a capa, aplicando los conceptos que ya conocemos. En la primera capa se encuentra el **sustrato**, que es silicio tipo P
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/67-not-fabricacion1.svg)  
+
+Sobre este sustrato es donde se sitúan todos los MOSFETs. Lo primero que añadimos es una **zona de contacto** para su posterior conexión a la tensión de referencia **vss** (gnd). Es una zona p altamente dopada que facilita la conexión hacia el exterior
+
 🚧 TODO 🚧  
 * Elementos o capas dentro de un chip...
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
