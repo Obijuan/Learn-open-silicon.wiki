@@ -623,6 +623,8 @@ Así es como queda la puerta NOT implementada en la realidad, construida en un c
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/66-puerta-not-silicio.svg)  
 
+En este nivel se encuentran todos los detalles: Tipo de material usados, interconexiones entre capas, cableado, disposicion física de los mosfet, tamaño...
+
 🚧 TODO 🚧  
 * Elementos o capas dentro de un chip...
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
