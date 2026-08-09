@@ -633,6 +633,10 @@ Sobre este sustrato es donde se sitúan todos los MOSFETs. Lo primero que añadi
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/68-not-fabricacion2-p-tap.svg)  
 
+Estas son las **zonas N**, que contienen **silicio tipo N**. Las dos zonas N más pequeñas conforman un MOSFET N. La zona N grande se utiliza para insertar un MOSFET P
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/69-not-fabricacion3-zonas-n.svg)  
+
 🚧 TODO 🚧  
 * Elementos o capas dentro de un chip...
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
