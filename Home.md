@@ -661,6 +661,8 @@ La **capa superior** es la de los metales conductores, que unen todas las partes
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/75-not-fabricacion9-metal.svg)  
 
+## La potencia de la abstracción
+
 🚧 TODO 🚧  
 * Elementos o capas dentro de un chip...
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
