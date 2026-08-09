@@ -629,7 +629,9 @@ Para entender esta implementación real de la NOT vamos a ir construyéndola cap
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/67-not-fabricacion1.svg)  
 
-Sobre este sustrato es donde se sitúan todos los MOSFETs. Lo primero que añadimos es una **zona de contacto** para su posterior conexión a la tensión de referencia **vss** (gnd). Es una zona p altamente dopada que facilita la conexión hacia el exterior
+Sobre este sustrato es donde se sitúan todos los MOSFETs. Lo primero que añadimos es una **zona de contacto** para su posterior conexión a la tensión de referencia **vss** (gnd). Es una **zona p** altamente dopada que facilita la conexión hacia el exterior. En inglés se denomina **p-tap**
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/68-not-fabricacion2-p-tap.svg)  
 
 🚧 TODO 🚧  
 * Elementos o capas dentro de un chip...
