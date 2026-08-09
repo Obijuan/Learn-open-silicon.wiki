@@ -676,6 +676,14 @@ Vamos a verlo con el ejemplo de **la puerta NOT**. Tenemos 3 niveles diferentes:
 
 La puerta NOT "verdadera", la que se construye físicamente en el chip, está formada por la unión de diferentes materiales: silicio p, silicio n, metal conductor, polisilicio, óxido de silicio... Para su construcción necesitamos detalles como el tamaño de las diferentes zonas, qué hay que colocar en cada capa, etc 
 
+Aplicando la **abstracción** creamos un símbolo gráfico nuevo para representar al **transistor**. Pero a este nivel sólo nos interesa su funcionamiento en abstracto, sin todos los detalles. No necesitamos saber nada de silicio tipo p o n. Sólo cómo se comporta a nivel eléctrico. Nos abstraemos de todos los detalles de fabricación
+
+El diseñador electrónico, a este nivel, crea diseños usando este nuevo símbolo, e indicando cómo están unidos entre ellos y cómo se aplican las diferentes tensiones. Estamos al nivel de **transistores**
+
+🚧 TODO 🚧  
+
+Esto tiene un efecto muy interesante (TODO: Nos independizamos del tamaño y de la tecnología para su fabricación)
+
 🚧 TODO 🚧  
 
 
