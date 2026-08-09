@@ -625,6 +625,8 @@ Así es como queda la puerta NOT implementada en la realidad, construida en un c
 
 En este nivel se encuentran todos los detalles: Tipo de material usados, interconexiones entre capas, cableado, disposicion física de los mosfet, tamaño...
 
+Para entender esta implementación real de la NOT vamos a ir construyéndola capa a capa, aplicando los conceptos que ya conocemos. En la primera capa se encuentra el **sustrato**, que es silicio tipo P
+
 🚧 TODO 🚧  
 * Elementos o capas dentro de un chip...
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
