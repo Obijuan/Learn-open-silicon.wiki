@@ -659,6 +659,8 @@ La última parte son las **conexiones** eléctricas entre todos los elementos. E
 
 La **capa superior** es la de los metales conductores, que unen todas las partes y que se conectan con el exterior
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/75-not-fabricacion9-metal.svg)  
+
 🚧 TODO 🚧  
 * Elementos o capas dentro de un chip...
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
