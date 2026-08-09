@@ -668,6 +668,8 @@ Una de las herramientas más potentes que tenemos en Ciencia e Ingeniería es **
 
 Los procesadores actuales contienen **decenas de miles de millones** de transistores, con sus cables de conexión. Es de una complejidad inabordable para cualquier humano
 
+Gracias a la **abstracción** creamos elementos ficticios ....
+
 🚧 TODO 🚧  
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/76-not-abstraccion.svg)  
