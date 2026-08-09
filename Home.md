@@ -53,6 +53,7 @@ En este borrador voy a ir aprendiendo y profundizando sobre todo esto
   * [Nivel de electrónica digital](#nivel-de-electr%C3%B3nica-digital)  
   * [Nivel de transistores](#nivel-de-transistores)  
   * [Nivel de semiconductores](#nivel-de-semiconductores)  
+  * [La potencia de la abstracción](#la-potencia-de-la-abstracci%C3%B3n)  
 
 # Introducción
 
