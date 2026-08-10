@@ -696,8 +696,9 @@ La puerta NAND tiene 2 entradas y una salida. A nivel lógico es una puerta AND 
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/77-puerta-nand-digital.svg)  
 
+## Nivel de transistores
+
 🚧 TODO 🚧
-* Dibujo de la puerta NAND
 * Esquema de transistores (cmos) de la puerta NAND
 * Dibujo de la NAND a nivel de semiconductores  
 
