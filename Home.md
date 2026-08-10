@@ -715,6 +715,8 @@ Si apretamos las dos varillas (INA y INB), los dos pulsadores superiores `A0` y 
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/81-puerta-nand-botones.svg)  
 
+## Nivel de semiconductores
+
 🚧 TODO 🚧
 * Dibujo de la NAND a nivel de semiconductores  
 
