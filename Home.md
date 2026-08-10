@@ -692,6 +692,10 @@ La **puerta NAND** es muy importante porque a partir de ella se pueden implement
 
 ## Nivel de electrónica digital
 
+La puerta NAND tiene 2 entradas y una salida. A nivel lógico es una puerta AND conectada en serie con una puerta NOT
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/77-puerta-nand-digital.svg)  
+
 🚧 TODO 🚧
 * Dibujo de la puerta NAND
 * Esquema de transistores (cmos) de la puerta NAND
