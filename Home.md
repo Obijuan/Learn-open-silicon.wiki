@@ -707,7 +707,9 @@ Para entender el funcionamiento vamos a utilizar el modelo de **pulsadores**, po
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/79-puerta-nand-botones.svg)  
 
-Si apretamos solo una de las dos varillas (por ejemplo INA)...
+Si apretamos solo una de las dos varillas (por ejemplo INA), el pulsador `A0` se abre y el `A1` se cierra. Pero esto NO tiene efecto porque `B1` sigue abierto y `B0` cerrado, por lo que en la salida se obtiene un `1`
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/80-puerta-nand-botones.svg)  
 
 🚧 TODO 🚧
 * Dibujo transistores cuando INA e INB son 0
