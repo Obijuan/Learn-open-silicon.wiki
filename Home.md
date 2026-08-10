@@ -687,6 +687,10 @@ En el siguiente nivel de abstracción entramos en la **electrónica digital**, d
 
 # Puerta NAND
 
+La **puerta NAND** es muy importante porque a partir de ella se pueden implementar todas las demás. Vamos a estudiarla en los tres niveles que ya conocemos
+
+## Nivel de electrónica digital
+
 🚧 TODO 🚧
 * Dibujo de la puerta NAND
 * Esquema de transistores (cmos) de la puerta NAND
