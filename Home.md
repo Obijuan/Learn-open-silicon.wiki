@@ -703,8 +703,10 @@ La puerta NAND se implementa con **4** transistores, 2 de tipo P y 2 de tipo N. 
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/78-puerta-nand-cmos.svg)  
 
+Para entender el funcionamiento vamos a utilizar el modelo de **pulsadores**, por su simplicidad. Empezamos por el caso de reposo, en el que ambas entradas están a `0`. En este estado ambos transistores P (los superiores) conducen, y generan un `1` por la salida `OUT`. Por el contrario los MOSFETS N están abiertos, y no conducen
+
 🚧 TODO 🚧
-* Esquema de transistores (cmos) de la puerta NAND
+* Dibujo transistores cuando INA e INB son 0
 * Dibujo de la NAND a nivel de semiconductores  
 
 🚧 TODO 🚧  
