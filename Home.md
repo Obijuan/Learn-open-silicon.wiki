@@ -705,6 +705,10 @@ La puerta NAND se implementa con **4** transistores, 2 de tipo P y 2 de tipo N. 
 
 Para entender el funcionamiento vamos a utilizar el modelo de **pulsadores**, por su simplicidad. Empezamos por el caso de reposo, en el que ambas entradas están a `0`. En este estado ambos transistores P (los superiores) conducen, y generan un `1` por la salida `OUT`. Por el contrario los MOSFETS N están abiertos, y no conducen
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/79-puerta-nand-botones.svg)  
+
+Si apretamos solo una de las dos varillas (por ejemplo INA)...
+
 🚧 TODO 🚧
 * Dibujo transistores cuando INA e INB son 0
 * Dibujo de la NAND a nivel de semiconductores  
