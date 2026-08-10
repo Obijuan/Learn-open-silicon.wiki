@@ -711,8 +711,11 @@ Si apretamos solo una de las dos varillas (por ejemplo INA), el pulsador `A0` se
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/80-puerta-nand-botones.svg)  
 
+Si apretamos las dos varillas (INA y INB), los dos pulsadores superiores `A0` y `B0` están desconectados, y los dos inferiores `A1` y `B1` conectados. Por la salida sale un `0`
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/81-puerta-nand-botones.svg)  
+
 🚧 TODO 🚧
-* Dibujo transistores cuando INA e INB son 0
 * Dibujo de la NAND a nivel de semiconductores  
 
 🚧 TODO 🚧  
