@@ -699,6 +699,10 @@ La puerta NAND tiene 2 entradas y una salida. A nivel lógico es una puerta AND 
 
 ## Nivel de transistores
 
+La puerta NAND se implementa con **4** transistores, 2 de tipo P y 2 de tipo N. La idea es que en cada momento hay dos transistores que están en estados opuestos: uno conduce y otro no. Los tipo P generan salida a **1**, y los tipo N a **0**. La clave de la puerta NAND son los dos transistores N en serie. Sólo si ambos están activados, se genera un **0** a la salida
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/78-puerta-nand-cmos.svg)  
+
 🚧 TODO 🚧
 * Esquema de transistores (cmos) de la puerta NAND
 * Dibujo de la NAND a nivel de semiconductores  
