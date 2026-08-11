@@ -748,10 +748,15 @@ En la siguiente capa está la señal `OUT`
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/88-puerta-nand-silicio-metal2.svg)  
 
+# Biestable D
 
+El **Biestable D** es uno de los **elementos primitivos** de la electrónica digital, y el que da lugar a la creación de los **circuitos secuenciales**. Este biestable se presenta en el circuito [ax-sysdff](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90sysdff) del proyecto [Icestudio-Digital](https://github.com/Obijuan/Icestudio-Digital/wiki)  
+
+A pesar de ser un elemento primitivo a nivel de electrónica digital, hay muchos conceptos e ideas involucrados en su creación. En esta sección veremos cómo se crea desde 0, a partir de materiales semiconductores
+
+## Nivel de electrónica digital 
 
 🚧 TODO 🚧  
-* Biestable D
 * Elementos o capas dentro de un chip...
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
 * [Siliwiz](https://app.siliwiz.com/)  
