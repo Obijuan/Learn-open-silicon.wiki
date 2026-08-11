@@ -769,6 +769,22 @@ Aunque es el elemento mínimo de memoria a nivel de electrónica digital, se nec
 
 La manera de almacenar un bit en silicio es mediante **2 inversores conectados en anillos**, es decir, formando un oscilador. Esta es la pinta que tiene:
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/90-biestable-D-oscilador.svg)  
+
+Este circuito puede estar en **dos estados estables** diferentes. Imaginemos que en el punto A tenemos el bit 0. Entonces en el punto B tendremos 1, que se convierte de nuevo en 0 y se realimenta de nuevo al primer inversor. A la salida se tiene el valor 0 estable
+
+Pero también es estable lo contrario: Si en A tenemos 1, en B tenemos 0 y por la salida sale un 1 estable. Es decir, que es un circuito que puede tener 2 valores estables diferentes: 0 ó 1
+
+¿Cómo introducimos un valor inicial en este anillo?. Conceptualmente lo vemos introduciendo un interruptor de 2 posiciones. Cuando se pone en la posición 1 se introduce el valor externo `D`, que sale por la salida. 
+
+🚧 TODO 🚧  
+* Dibujo...
+
+
+Si ahora cambiamos a la posición 2, se conecta la realimentación y este bit queda "atrapado" en el anillo, dando vueltas hasta que se vuelva a cambiar el interruptor
+
+
+
 🚧 TODO 🚧  
 * Elementos o capas dentro de un chip...
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
