@@ -779,7 +779,9 @@ Pero también es estable lo contrario: Si en A tenemos 1, en B tenemos 0 y por l
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/91-biestable-D-oscilador.svg)  
 
-Si ahora cambiamos a la posición 2, se conecta la realimentación y este bit queda "atrapado" en el anillo, dando vueltas hasta que se vuelva a cambiar el interruptor
+Si ahora cambiamos a la **posición 2**, se conecta la realimentación y este bit queda "atrapado" en el anillo, dando vueltas. Cualquier nuevo valor que haya por la entrada NO se mete en el anillo, hasta que se vuelva a cambiar el interruptor
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/92-biestable-D-oscilador.svg)  
 
 
 
