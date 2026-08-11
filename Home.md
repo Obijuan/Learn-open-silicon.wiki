@@ -766,3 +766,6 @@ En la siguiente capa está la señal `OUT`
 # Enlaces
 * [Icestudio Digital](https://github.com/Obijuan/Icestudio-Digital/wiki): Circuitos digitales desde los principios más fundamentales, con aplicación a la herramienta Icestudio
 
+🚧 TODO 🚧  
+* https://github.com/google/skywater-pdk
+* https://github.com/Democrito/latch  
