@@ -718,8 +718,14 @@ Si apretamos las dos varillas (INA y INB), los dos pulsadores superiores `A0` y 
 
 ## Nivel de semiconductores
 
+Esta es la implementación del chip a nivel de semiconductores
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/82-puerta-nand-silicio.svg)  
+
+Vamos a ir viendo el chip capa por capa. En la primera capa está el sustrato de silicio (p) con todos los mosfets (2 de tipo p y 2 de tipo n), así como las zonas altamente dopadas para la conexión a `vdd` y `vss`
+
 🚧 TODO 🚧
-* Dibujo de la NAND a nivel de semiconductores  
+* Dibujo capa silicio 
 
 🚧 TODO 🚧  
 * Biestable D
