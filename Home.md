@@ -60,6 +60,7 @@ En este borrador voy a ir aprendiendo y profundizando sobre todo esto
   * [Nivel de semiconductores](#nivel-de-semiconductores-1)  
 * [Biestable D](#biestable-d)  
   * [Nivel de electrónica digital](#nivel-de-electr%C3%B3nica-digital-2)  
+  * [Oscilador: Almacenamiento de un bit](#oscilador-almacenamiento-de-un-bit)  
 
 # Introducción
 
