@@ -775,7 +775,9 @@ Este circuito puede estar en **dos estados estables** diferentes. Imaginemos que
 
 Pero también es estable lo contrario: Si en A tenemos 1, en B tenemos 0 y por la salida sale un 1 estable. Es decir, que es un circuito que puede tener 2 valores estables diferentes: 0 ó 1
 
-¿Cómo introducimos un valor inicial en este anillo?. Conceptualmente lo vemos introduciendo un interruptor de 2 posiciones. Cuando se pone en la posición 1 se introduce el valor externo `D`, que sale por la salida. 
+¿Cómo introducimos un valor inicial en este anillo?. Conceptualmente lo vemos introduciendo **un interruptor de 2 posiciones**. Cuando se pone en la **posición 1** se introduce el valor externo `D`, que sale por la salida. 
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/91-biestable-D-oscilador.svg)  
 
 🚧 TODO 🚧  
 * Dibujo...
