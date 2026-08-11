@@ -58,6 +58,7 @@ En este borrador voy a ir aprendiendo y profundizando sobre todo esto
   * [Nivel de electrónica digital](#nivel-de-electr%C3%B3nica-digital-1)  
   * [Nivel de transistores](#nivel-de-transistores-1)  
   * [Nivel de semiconductores](#nivel-de-semiconductores-1)  
+* [Biestable D](#biestable-d)  
 
 # Introducción
 
