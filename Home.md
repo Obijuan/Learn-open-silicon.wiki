@@ -736,6 +736,10 @@ En la siguiente capa está el **polisilicio** de interconexión entre las 4 puer
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/85-puerta-nand-silicio-gates.svg)  
 
+La capa de las vías contiene elementos conductores para realizar conexiones verticales con las capas de los cables. Hay 2 capas de metales, a diferentes niveles, por lo que las vías son de diferentes alturas: unas para conectar con la capa **metal-1** y otras para la capa **metal-2**
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/86-puerta-nand-silicio-vias.svg)  
+
 🚧 TODO 🚧
 * Dibujo capa oxido
 
