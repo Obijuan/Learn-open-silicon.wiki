@@ -758,6 +758,14 @@ A pesar de ser un elemento primitivo a nivel de electrónica digital, hay muchos
 
 ## Nivel de electrónica digital 
 
+El Biestable D es el elemento que almacena un bit durante un ciclo. Transcurrido este ciclo se almacena el siguiente valor que llegue
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/89-biestable-D-digital.svg)  
+
+Aunque es el elemento mínimo de memoria a nivel de electrónica digital, se necesitamos muchos elementos de los niveles inferiores para su implementación. Vamos verlos poco a poco
+
+## TODO
+
 🚧 TODO 🚧  
 * Elementos o capas dentro de un chip...
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
