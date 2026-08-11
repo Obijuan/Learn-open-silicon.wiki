@@ -724,8 +724,12 @@ Esta es la implementación del chip a nivel de semiconductores
 
 Vamos a ir viendo el chip capa por capa. En la primera capa está el sustrato de silicio (p) con todos los mosfets (2 de tipo p y 2 de tipo n), así como las zonas altamente dopadas para la conexión a `vdd` y `vss`
 
+En la primera capa se encuentran todos los materiales semiconductores: silicios tipo p y n
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/83-puerta-nand-silicio-capa0.svg)  
+
 🚧 TODO 🚧
-* Dibujo capa silicio 
+* Dibujo capa oxido
 
 🚧 TODO 🚧  
 * Biestable D
