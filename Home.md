@@ -732,6 +732,10 @@ La siguiente es la capa de **óxido de silicio**. Se encuentra en toda la superf
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/84-puerta-nand-silicio-oxido.svg)  
 
+En la siguiente capa está el **polisilicio** de interconexión entre las 4 puertas de los transistores
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/85-puerta-nand-silicio-gates.svg)  
+
 🚧 TODO 🚧
 * Dibujo capa oxido
 
