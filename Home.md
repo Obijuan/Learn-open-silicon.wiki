@@ -728,6 +728,10 @@ En la primera capa se encuentran todos los materiales semiconductores: silicios 
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/83-puerta-nand-silicio-capa0.svg)  
 
+La siguiente es la capa de **óxido de silicio**. Se encuentra en toda la superficie excepto en las zonas que se conectan hacia el exterior a través de las vías. Sin embargo, sólo se muestra en el dibujo las zonas de óxido que están sobre las puertas de los transistores mosfets
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/84-puerta-nand-silicio-oxido.svg)  
+
 🚧 TODO 🚧
 * Dibujo capa oxido
 
