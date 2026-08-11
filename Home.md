@@ -744,8 +744,11 @@ Las conexiones se realizan en dos capas diferentes. En la primera están las se�
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/87-puerta-nand-silicio-metal1.svg)  
 
-🚧 TODO 🚧
-* Dibujo capa oxido
+En la siguiente capa está la señal `OUT`
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/88-puerta-nand-silicio-metal2.svg)  
+
+
 
 🚧 TODO 🚧  
 * Biestable D
