@@ -767,6 +767,8 @@ Aunque es el elemento mínimo de memoria a nivel de electrónica digital, se nec
 
 ## Oscilador: Almacenamiento de un bit
 
+La manera de almacenar un bit en silicio es mediante **2 inversores conectados en anillos**, es decir, formando un oscilador. Esta es la pinta que tiene:
+
 🚧 TODO 🚧  
 * Elementos o capas dentro de un chip...
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
