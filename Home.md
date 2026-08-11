@@ -764,7 +764,7 @@ El Biestable D es el elemento que almacena un bit durante un ciclo. Transcurrido
 
 Aunque es el elemento mínimo de memoria a nivel de electrónica digital, se necesitamos muchos elementos de los niveles inferiores para su implementación. Vamos verlos poco a poco
 
-## TODO
+## Oscilador: Almacenamiento de un bit
 
 🚧 TODO 🚧  
 * Elementos o capas dentro de un chip...
