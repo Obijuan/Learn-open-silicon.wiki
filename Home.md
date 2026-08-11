@@ -740,6 +740,10 @@ La capa de las vías contiene elementos conductores para realizar conexiones ver
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/86-puerta-nand-silicio-vias.svg)  
 
+Las conexiones se realizan en dos capas diferentes. En la primera están las señales `VDD`, `VSS`, `INA` y `INB`
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/87-puerta-nand-silicio-metal1.svg)  
+
 🚧 TODO 🚧
 * Dibujo capa oxido
 
