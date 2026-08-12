@@ -811,6 +811,8 @@ La implementación de esta puerta se realiza colocando dos MOSFETS, uno P y otro
 
 ## Latch
 
+El latch es un componente que recuerda un bit. Tiene dos entradas: una de datos (`D`)
+
 🚧 TODO 🚧  
 * Elementos o capas dentro de un chip...
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
