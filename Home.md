@@ -808,6 +808,8 @@ La implementación de esta puerta se realiza colocando dos MOSFETS, uno P y otro
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/96-puerta-transmision.svg)  
 
+## Latch
+
 🚧 TODO 🚧  
 * Elementos o capas dentro de un chip...
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
