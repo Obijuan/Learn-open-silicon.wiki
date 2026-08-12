@@ -811,7 +811,9 @@ La implementación de esta puerta se realiza colocando dos MOSFETS, uno P y otro
 
 ## Latch
 
-El latch es un componente que recuerda un bit. Tiene dos entradas: una de datos (`D`)
+El latch es un componente que recuerda un bit. Tiene dos entradas: una de datos (`D`) y otra de habilitación (`ENA`). Cuando `ENA` es 0, el latch está cerrado, y la entrada no afecta a la salida. Sale el valor almacenado. Cuando `ENA` es 1, el latch está en modo transparente y todo lo que entra por `D` sale por `Q`. Cuando se deshabilita, queda almacenado el último valor que había por su salida
+
+El latch se implementa a partir del oscilador que hemos visto en el apartado anterior...
 
 🚧 TODO 🚧  
 * Elementos o capas dentro de un chip...
