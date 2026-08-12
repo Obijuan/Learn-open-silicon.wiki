@@ -785,6 +785,9 @@ Si ahora cambiamos a la **posición 2**, se conecta la realimentación y este bi
 
 Con la tecnología CMOS la manera de implementar un switch que permita conectar un cable con alguno de otros dos es mediante **2 pulsadores complementarios**. Así, el esquema anterio queda así:
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/93-biestable-D-oscilador.svg)  
+
+Los **pulsadores complementarios** funcionan a la vez, y siempre en estados contrarios: mientras uno conecta, el otro está abierto, y vice versa. Estos pulsadores se implementan muy fácilmente con tecnología CMOS, como veremos en el siguiente apartado
 
 
 
