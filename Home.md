@@ -811,4 +811,5 @@ En la implementación real las señales se ingresan entre los dos inversores, po
 
 🚧 TODO 🚧  
 * https://github.com/google/skywater-pdk
+* https://www.zerotoasiccourse.com/
 * https://github.com/Democrito/latch  
