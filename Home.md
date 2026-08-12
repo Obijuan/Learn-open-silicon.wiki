@@ -796,8 +796,13 @@ En la implementación real las señales se ingresan entre los dos inversores, po
 
 ## Puerta de transmisión (TG)
 
+La puerta de transmisión es un elemento que funciona como un pulsador, conectando eléctricamente dos cables independientes. Ya habíamos visto cómo un MOSFET funciona también como un pulsador, que sólo permite circular la corriente en una dirección. La puerta de transmisión permite hacerlo en ambas direcciones, por eso funciona exactamente igual que un pulsador
+
+Este componente tiene 3 entradas: Los dos cables `A` y `B` que se conectan, y la señan `ENA` permite activar/desactivar la conexión
+
 
 🚧 TODO 🚧  
+* Dibujo de la puerta de transmisión
 * Elementos o capas dentro de un chip...
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
 * [Siliwiz](https://app.siliwiz.com/)  
