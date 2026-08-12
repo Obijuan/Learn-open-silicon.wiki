@@ -800,6 +800,9 @@ La puerta de transmisión es un elemento que funciona como un pulsador, conectan
 
 Este componente tiene 3 entradas: Los dos cables `A` y `B` que se conectan, y la señan `ENA` permite activar/desactivar la conexión
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/95-puerta-transmision.svg)  
+
+Cuando `ENA=0` el interruptor está en abierto, es decir, en alta impedancia. Cuando `ENA=1` el pulsador está apretado, y la corriente puede circular en ambos sentidos (dependiendo de la tensión aplicada)
 
 🚧 TODO 🚧  
 * Dibujo de la puerta de transmisión
