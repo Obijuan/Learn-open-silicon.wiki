@@ -804,6 +804,10 @@ Este componente tiene 3 entradas: Los dos cables `A` y `B` que se conectan, y la
 
 Cuando `ENA=0` el interruptor está en abierto, es decir, en alta impedancia. Cuando `ENA=1` el pulsador está apretado, y la corriente puede circular en ambos sentidos (dependiendo de la tensión aplicada)
 
+La implementación de esta puerta se realiza colocando dos MOSFETS, uno P y otro N, en paralelo, pero conectando las fuentes con los drenadores
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/96-puerta-transmision.svg)  
+
 🚧 TODO 🚧  
 * Elementos o capas dentro de un chip...
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
