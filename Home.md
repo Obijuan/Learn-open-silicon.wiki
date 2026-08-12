@@ -791,7 +791,7 @@ Los **pulsadores complementarios** funcionan a la vez, y siempre en estados cont
 
 En la implementación real las señales se ingresan entre los dos inversores, por lo que hay que añadir un tercer inversor en la señal de la entrada. Esta configuración permite que la señal de entrada pase por un buffer, y también permite una mejor conexión en cascada entre varios osciladores
 
-
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/94-biestable-D-oscilador.svg)  
 
 
 🚧 TODO 🚧  
