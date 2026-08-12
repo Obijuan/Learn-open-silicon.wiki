@@ -62,6 +62,7 @@ En este borrador voy a ir aprendiendo y profundizando sobre todo esto
   * [Nivel de electrónica digital](#nivel-de-electr%C3%B3nica-digital-2)  
   * [Oscilador: Almacenamiento de un bit](#oscilador-almacenamiento-de-un-bit)  
   * [Puerta de transmisión](#puerta-de-transmisi%C3%B3n-tg)  
+  * [Latch](#latch)  
 
 # Introducción
 
