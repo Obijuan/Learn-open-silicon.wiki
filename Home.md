@@ -805,7 +805,6 @@ Este componente tiene 3 entradas: Los dos cables `A` y `B` que se conectan, y la
 Cuando `ENA=0` el interruptor está en abierto, es decir, en alta impedancia. Cuando `ENA=1` el pulsador está apretado, y la corriente puede circular en ambos sentidos (dependiendo de la tensión aplicada)
 
 🚧 TODO 🚧  
-* Dibujo de la puerta de transmisión
 * Elementos o capas dentro de un chip...
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
 * [Siliwiz](https://app.siliwiz.com/)  
