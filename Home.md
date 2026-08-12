@@ -793,6 +793,8 @@ En la implementación real las señales se ingresan entre los dos inversores, po
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/94-biestable-D-oscilador.svg)  
 
+## Puerta de transmisión (TG)
+
 
 🚧 TODO 🚧  
 * Elementos o capas dentro de un chip...
