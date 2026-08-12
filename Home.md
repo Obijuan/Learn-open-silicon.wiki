@@ -789,7 +789,7 @@ Con la tecnología CMOS la manera de implementar un switch que permita conectar 
 
 Los **pulsadores complementarios** funcionan a la vez, y siempre en estados contrarios: mientras uno conecta, el otro está abierto, y vice versa. Estos pulsadores se implementan muy fácilmente con tecnología CMOS, como veremos en el siguiente apartado
 
-En la implementación real las señales se ingresan entre los dos inversores, por lo que hay que añadir un tercer inversor en la señal de la entrada. Esta configuración permite que la señal de entrada pase por un buffer, y también permite la conexión una mejor conexión en cascada entre varios osciladores
+En la implementación real las señales se ingresan entre los dos inversores, por lo que hay que añadir un tercer inversor en la señal de la entrada. Esta configuración permite que la señal de entrada pase por un buffer, y también permite una mejor conexión en cascada entre varios osciladores
 
 
 
