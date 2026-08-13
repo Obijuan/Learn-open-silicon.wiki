@@ -840,6 +840,10 @@ El latch lo representamos como un bloque con las entradas correspondientes
 
 El biestable D captura el dato de entrada **en flanco de subida**. Este comportamiento se logra conectando en cascada dos Latches, denominados **maestro** y **esclavo**
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/102-biestable-D.svg)  
+
+Mediante este mecanismos, el biestable D sólo captura un valor en un instante muy estrecho. Y esta es la clave de los sistemas síncronos
+
 🚧 TODO 🚧  
 * Elementos o capas dentro de un chip...
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
