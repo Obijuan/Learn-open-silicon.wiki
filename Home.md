@@ -829,9 +829,13 @@ Y estos son los dos circuitos equivalentes con los diferentes valores de la señ
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/100-latch.svg)  
 
+Esta implementación nos sirve para contar el número total de transistores que necesitamos. Cada inversor usa 2 mosfet. Cada puerta de transmisión otros dos. En total hay 2 puertas de transmisión (4 transistores) y 4 inversores (8 transistores). En **total** se necesitan **12** MOSFETS
+
 El latch lo representamos como un bloque con las entradas correspondientes
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/101-latch.svg)  
+
+## Implementación del biestable D
 
 🚧 TODO 🚧  
 * Elementos o capas dentro de un chip...
