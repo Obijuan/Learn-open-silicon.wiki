@@ -117,7 +117,14 @@ Downloading sky130_sram_macros.tar.zst… ━━━━━━━━━━━━�
 Version 026824c7969ce6f4fc9678e6ca04b0a06a596c4b enabled for the sky130 PDK.
 (asic) obijuan@JANEL:~$
 ```
+Ahora ya sí que aparece que tengo uno instalado:
 
+```
+(asic) obijuan@JANEL:~$ ciel ls --pdk-family sky130
+In /home/obijuan/.ciel/ciel/sky130/versions:
+└── 026824c7969ce6f4fc9678e6ca04b0a06a596c4b (2026.08.04) (enabled)
+(asic) obijuan@JANEL:~$
+```
 
 
 
