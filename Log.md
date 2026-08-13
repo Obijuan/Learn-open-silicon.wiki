@@ -18,4 +18,18 @@ Aparece esto:
 
 Son dos ventanas independientes, que las he puesto una encima de otra en el pantallazo
 
+Escribo estos comandos:
+
+```
+box 0 0 20 10
+paint ndiff
+```
+
+El primer comando se lo traga, pero con el segundo optengo este mensaje de error: `Unrecognized layer: ndiff ...`
+Parece que el problema está que hay que arrancar magico de esta forma, indicando que se quiere usar la tecnología sky130A:
+
+```
+./Magic-8.3.681.20260807.4432d7ec-x86_64-EL10.AppImage -T sky130A test.mag
+```
+
 
