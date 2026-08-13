@@ -32,10 +32,14 @@ Parece que el problema está que hay que arrancar magico de esta forma, indicand
 ./Magic-8.3.681.20260807.4432d7ec-x86_64-EL10.AppImage -T sky130A test.mag
 ```
 
-El mensaje de error que se obteiene ahora es:
+El mensaje de error que se obtiene ahora es:
 
 ```
 Could not find file 'sky130A.tech' in any of these directories: [...]
 ```
 
-OK.. tengo que instalar algo más...
+OK.. tengo que instalar algo más... Parece que hay que instalar el open-pdk: https://github.com/fossi-foundation/open-pdks
+
+Para instalarlo hay que compilar cosas... Estoy leyendo la información de su web: https://opencircuitdesign.com/open_pdks/
+Mencionan que hay un gestor de paquetes, ciel para hacer más fácil su instalación. Este es su repositorio: https://github.com/fossi-foundation/ciel
+
