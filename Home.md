@@ -809,6 +809,8 @@ La implementación de esta puerta se realiza colocando dos MOSFETS, uno P y otro
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/96-puerta-transmision.svg)  
 
+Este es el símbolo utilizado para representar a la puerta de transmisión. Tiene 4 entradas. De ellas 3 son independientes: `A`, `B` y `ENA`. Pero hay una cuarta, que es $\overline{\text{ENA}}$. Es la complementaria a `ENA`. Es decir, que hay que añadir un inversor de manera externa para generar la señal complementaria. Esta puerta NOT NO se incluye dentro de la puerta de transmisión para ahorrar recursos y que varias de estas puertas compartan la misma NOT
+
 ## Latch
 
 El latch es un componente que recuerda un bit. Tiene dos entradas: una de datos (`D`) y otra de habilitación (`ENA`). Cuando `ENA` es 0, el latch está cerrado, y la entrada no afecta a la salida. Sale el valor almacenado. Cuando `ENA` es 1, el latch está en modo transparente y todo lo que entra por `D` sale por `Q`. Cuando se deshabilita, queda almacenado el último valor que había por su salida
