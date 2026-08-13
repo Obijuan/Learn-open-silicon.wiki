@@ -43,3 +43,44 @@ OK.. tengo que instalar algo más... Parece que hay que instalar el open-pdk: ht
 Para instalarlo hay que compilar cosas... Estoy leyendo la información de su web: https://opencircuitdesign.com/open_pdks/
 Mencionan que hay un gestor de paquetes, ciel para hacer más fácil su instalación. Este es su repositorio: https://github.com/fossi-foundation/ciel
 
+Para instalar las herramientas necesarias voy a crear el entorno virtual de python **asic**:
+
+```bash
+obijuan@JANEL:~$ python -m venv $HOME/venv/asic
+```
+
+Entramos en el entorno virtual:
+
+```bash
+obijuan@JANEL:~$ . $HOME/venv/asic/bin/activate
+(asic) obijuan@JANEL:~$
+```
+
+Instalamos ciel siguiendo las instrucciones:
+
+```bash
+(asic) obijuan@JANEL:~$ python3 -m pip install ciel
+```
+
+Se instala correctamente. Lo comprobamos:
+
+```bash
+(asic) obijuan@JANEL:~$ ciel --version
+Ciel v2.6.1 ©2022-2025 Efabless Corporation and Contributors
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this program except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+(asic) obijuan@JANEL:~$
+```
+
+
+
