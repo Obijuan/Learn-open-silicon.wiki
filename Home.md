@@ -821,6 +821,12 @@ El latch se implementa a partir del oscilador que hemos visto en el apartado ant
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/98-latch.svg)  
 
+Los pulsadores complementarios se implementan mediante dos **puertas de transmisión** complementarias. Este es el esquema final del latch:
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/99-latch.svg)  
+
+
+
 🚧 TODO 🚧  
 * Elementos o capas dentro de un chip...
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
