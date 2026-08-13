@@ -14,5 +14,8 @@ La copio al directorio `Bin` y la ejecuto
 
 Aparece esto:
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-13_02-magic.png)  
+
+Son dos ventanas independientes, que las he puesto una encima de otra en el pantallazo
 
 
