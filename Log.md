@@ -82,5 +82,17 @@ limitations under the License.
 (asic) obijuan@JANEL:~$
 ```
 
+Vamos a comprobar todos los pdks precompilados listos para instalar:
+
+```bash
+(asic) obijuan@JANEL:~$ ciel ls-remote --pdk-family sky130
+Pre-built sky130 PDK versions
+├── 026824c7969ce6f4fc9678e6ca04b0a06a596c4b (2026.08.04)
+├── f6eeac7dad085ffcc829ccfd721f7b4ce39edcf7 (2026.07.14)
+├── d658698bd8bcf4e05fc7b5991a701247ba0d744c (2026.07.04)
+[...]
+```
+
+
 
 
