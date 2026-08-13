@@ -93,6 +93,16 @@ Pre-built sky130 PDK versions
 [...]
 ```
 
+Comprobamos los que están instalados:
+
+```bash
+(asic) obijuan@JANEL:~$ ciel ls --pdk-family sky130
+No PDKs installed.
+(asic) obijuan@JANEL:~$
+```
+
+Ninguno. Vamos a instalar el último (2026.08.04)
+
 
 
 
