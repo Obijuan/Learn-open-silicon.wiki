@@ -825,7 +825,7 @@ Los pulsadores complementarios se implementan mediante dos **puertas de transmis
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/99-latch.svg)  
 
-
+Y estos son los dos circuitos equivalentes con los diferentes valores de la señal `ENA`
 
 🚧 TODO 🚧  
 * Elementos o capas dentro de un chip...
