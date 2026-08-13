@@ -119,12 +119,19 @@ Version 026824c7969ce6f4fc9678e6ca04b0a06a596c4b enabled for the sky130 PDK.
 ```
 Ahora ya sí que aparece que tengo uno instalado:
 
-```
+```bash
 (asic) obijuan@JANEL:~$ ciel ls --pdk-family sky130
 In /home/obijuan/.ciel/ciel/sky130/versions:
 └── 026824c7969ce6f4fc9678e6ca04b0a06a596c4b (2026.08.04) (enabled)
 (asic) obijuan@JANEL:~$
 ```
 
+Ahora ya sí que está el fichero `sky130A.tech` en el directorio `~/.ciel/sky130A/libs.tech/magic`
 
-
+```bash
+obijuan@JANEL:~/.ciel/sky130A/libs.tech/magic$ ls
+bump_bond_generator  generate_fill.py     sky130A-BindKeys  sky130A.tcl
+check_antenna.py     run_standard_drc.py  sky130A-GDS.tech  sky130A.tech
+check_density.py     seal_ring_generator  sky130A.magicrc
+obijuan@JANEL:~/.ciel/sky130A/libs.tech/magic$
+```
