@@ -817,7 +817,9 @@ Este es el símbolo utilizado para representar a la puerta de transmisión. Tien
 
 El latch es un componente que recuerda un bit. Tiene dos entradas: una de datos (`D`) y otra de habilitación (`ENA`). Cuando `ENA` es 0, el latch está cerrado, y la entrada no afecta a la salida. Sale el valor almacenado. Cuando `ENA` es 1, el latch está en modo transparente y todo lo que entra por `D` sale por `Q`. Cuando se deshabilita, queda almacenado el último valor que había por su salida
 
-El latch se implementa a partir del oscilador que hemos visto en el apartado anterior...
+El latch se implementa a partir del oscilador que hemos visto en el apartado anterior, utilizando la señal `ENA` para controlar los dos pulsadores complementarios. Este es el esquema lógico:
+
+
 
 🚧 TODO 🚧  
 * Elementos o capas dentro de un chip...
