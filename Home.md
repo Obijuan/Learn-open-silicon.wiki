@@ -819,7 +819,7 @@ El latch es un componente que recuerda un bit. Tiene dos entradas: una de datos 
 
 El latch se implementa a partir del oscilador que hemos visto en el apartado anterior, utilizando la señal `ENA` para controlar los dos pulsadores complementarios. Este es el esquema lógico:
 
-
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/98-latch.svg)  
 
 🚧 TODO 🚧  
 * Elementos o capas dentro de un chip...
