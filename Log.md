@@ -338,3 +338,6 @@ Para hacer zoom pulsamos en la tecla `z`. Vemos como la caja se ve más grande
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-15_05-magic-tutorial-zoom-in.png)  
 
+Para alejar el zoom (zoom out) pulsamos `shift-z`
+
+
