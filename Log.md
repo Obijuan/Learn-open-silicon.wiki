@@ -340,4 +340,6 @@ Para hacer zoom pulsamos en la tecla `z`. Vemos como la caja se ve más grande
 
 Para alejar el zoom (zoom out) pulsamos `shift-z`
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-15_06-magic-tutorial-zoom-out.png)  
 
+Podemos **centrar** la caja con la tecla `ctrl-z`
