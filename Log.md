@@ -441,4 +441,11 @@ Ahora se ven todas las cuadrículas nuevas. Por la parte superior hay 2 que indi
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_20-magic-tutorial-zona-n-layers.png)  
  
+#### Viendo los errores drc
+
+Para ver los errores pinchamos en **Options/DRC Manager**
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_21-magic-tutorial-zona-n-drc-manager.png)  
+
+Se nos abre una ventana nueva, donde nos indica la regla que se está violando
 
