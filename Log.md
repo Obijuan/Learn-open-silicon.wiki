@@ -427,7 +427,13 @@ Para dibujar una **zona N** en la caja actual, ejecutamos este comando: `paint n
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_18-magic-tutorial-zona-n-min2.png)  
 
-En la ventana del diseño vemos que la caja se pone de color verde
+En la ventana del diseño vemos que la caja se pone de color verde, y en los cuadrados del grid superior y derecho aparece un patrón de puntitulos
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_18-magic-tutorial-zona-n-min3.png)  
+
+También observamos que el **DRC FALLA**: Hay 2 errores. Esto es debido a que NO se puede construir una zona N tan pequeña, sino que hay unas dimensiones mínima. Pero vamos a investigar sobre esto
+
+Para ver el diseño completo, pinchamos en **windows/full view** o bien apretamos la tecla `v`
+
+
 
