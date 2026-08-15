@@ -360,6 +360,8 @@ Se activa automáticamente, y veremos la cuadrícula:
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-15_10-magic-tutorial-grid.png)  
 
+Si echamos el zoom hacia atrás vemos más cuadrículas
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-15_11-magic-tutorial-origen.png)  
 
 
