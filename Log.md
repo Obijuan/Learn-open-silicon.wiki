@@ -387,4 +387,8 @@ Este diseño lo vamos a guardar en el fichero `mosfet-n.mag`. Para ello pinchamo
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_14-magic-tutorial-save-as.png)  
 
+Se nos abre una ventana de diálogo donde escribimos el nombre del diseño. Como vamos a construir un **mosfet N** lo llamaremos `mosfet-n`. Una vez escrito pinchamos en **ok**
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_15-magic-tutorial-save-as2.png)  
+
 
