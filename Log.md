@@ -505,4 +505,8 @@ Se sitúa la caja actual con su esquina inferior izquierda en la cuadrícula ind
 
 Apretamos el **botón derecho** y aparece la nueva caja
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_29-magic-tutorial-poly.png)  
+
+Escribimos `paint polysilicon` para convertirla en la zona de polisilicio
+
 
