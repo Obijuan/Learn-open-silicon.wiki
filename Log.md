@@ -511,4 +511,9 @@ Escribimos `paint polysilicon` para convertirla en la zona de polisilicio
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_30-magic-tutorial-poly2.png)  
 
-En la pantalla gráfica vemos el polisilicio. La zona de intersección con la zona N...
+En la pantalla gráfica vemos el polisilicio. Obsservamos que NO HAY ERRORES DE DRC
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_31-magic-tutorial-poly3.png)  
+
+
+ La zona de intersección con la zona N...
