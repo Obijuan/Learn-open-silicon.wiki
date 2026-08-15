@@ -391,4 +391,9 @@ Se nos abre una ventana de diálogo donde escribimos el nombre del diseño. Como
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_15-magic-tutorial-save-as2.png)  
 
+Vemos en la parte superior cómo ha cambiado el nombre a **mosfet-n**. 
 
+
+
+
+También se nos ha generado el fichero `mosfet-n.mag` en el directorio de trabajo
