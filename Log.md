@@ -413,4 +413,5 @@ timestamp 0
 
 ### Nuestro primer MOSFET-N
 
+Vamos a crear nuestro primero MOSFET-N. Se hace dibujando 2 rectángulos: uno para marcar las zonas N, y otro para la puerta. A partir de estos dos rectángulos, magic calcula los parámetros necesarios para la fabricación del mosfet
 
