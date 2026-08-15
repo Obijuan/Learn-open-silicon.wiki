@@ -483,4 +483,17 @@ Hemos dibujado la **zona N mínima**
 
 Cuando creamos un mosfet N, la zona N tiene que ser más grande, para cumplir con todas las reglas de diseño. Su tamaño tiene que ser al menos de 0.650um x 0.450um. Así que la vamos a crear desde 0
 
+Partimos del estado anterior, donde la caja rodea toda la zona N. Ejecutamos el comando `erase` y la zona desaparece, pero la caja sigue estando
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_26-magic-tutorial-zona-n-erase.png)  
+
+Ahora vamos a poner una zona N de 0.65 x 0.45 (um) en el origien. Utilizamos el comando `box 0 0 0.65 0.45` seguido de `paint ndiffusion`
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_27-magic-tutorial-zona-n.png)  
+
+#### Polisilicio
+
+Ahora hay que poner la zona de polisilicio que atraviesa la zona N, para generar las 2 zonas N, una a la izquierda y otra a la derecha, y la conexión con la puerta. Para no violar las reglas DRC, el polisilicio debe sobresalir 0.15um por arriba y por abajo
+
+Primero marcamos la casilla donde va a estar la **esquina inferior izquierda** del polisilicio. Esto lo hacemos apretando el **botón izquierdo** del ratón
 
