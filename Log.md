@@ -301,3 +301,9 @@ Con esto se supone que ya tenemos un mosfet n hecho (a falta de los contactos). 
 
 Voy a empezar otra vez desde 0... a ver si consigo ir diseñando sin errores de DRC
 
+```bash
+(asic) obijuan@JANEL:~/Develop/Learn-open-silicon/wiki/Log$ $HOME/Bin/Magic-8.3.681.20260807.4432d7ec-x86_64-EL10.AppImage -rc ~/.ciel/sky130A/libs.tech/magic/sky130A.magicrc test1.mag
+-- # Starting Magic
+```
+
+
