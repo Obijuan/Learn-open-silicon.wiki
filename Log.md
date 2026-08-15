@@ -511,7 +511,7 @@ Escribimos `paint polysilicon` para convertirla en la zona de polisilicio
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_30-magic-tutorial-poly2.png)  
 
-En la pantalla gráfica vemos el polisilicio. Obsservamos que NO HAY ERRORES DE DRC
+En la pantalla gráfica vemos el polisilicio. Obsservamos que NO HAY ERRORES DE DRC. ¡Nuestro primer MOSFET!
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_31-magic-tutorial-poly3.png)  
 
