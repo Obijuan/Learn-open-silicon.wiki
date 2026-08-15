@@ -461,4 +461,7 @@ Vamos a solucionar primero el problema de la anchura. La anchura actual es de 0.
 
 Se dibuja una **nueva caja** que mantiene la izquina inferior izquierda en el mismo sitio que antes, pero sitúa la esquina superior derecha en el nuevo punto (alineado con la cuadrícula)
 
+Ahora pintamos la nueva zona, ejecutando el comando `paint ndiffusion`, igual que antes
+
+
 
