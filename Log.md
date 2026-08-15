@@ -328,4 +328,5 @@ Se nos abre esta pantalla gráfica, donde destacamos algunos elementos:
 
 Una cosa muy importante es que los elementos de diseño dentro del chip siempre son **zonas rectangulares**. Por eso el cursor es un bloque, que puede tener las dimensiones que le demos, pero siempre es **un rectángulo**. No es posible crear otras geometrías diferentes a rectángulos
 
+El bloque cursor lo vamos a nombre como **la caja**
 
