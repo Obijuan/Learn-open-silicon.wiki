@@ -473,6 +473,8 @@ Repetimos el proceso. Con el **botón derecho** seleccionamos el punto de la cua
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_24-magic-tutorial-zona-n-resize3.png)  
 
-Y la convertimos en zona de difusión n
+Y la convertimos en zona de difusión n. Ahora ya sín se cumplen las reglas DRC, y **no hay errores**
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_25-magic-tutorial-zona-n-resize4.png)  
 
+Hemos dibujado la **zona N mínima**
