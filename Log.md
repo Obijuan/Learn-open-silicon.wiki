@@ -511,9 +511,17 @@ Escribimos `paint polysilicon` para convertirla en la zona de polisilicio
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_30-magic-tutorial-poly2.png)  
 
-En la pantalla gráfica vemos el polisilicio. Obsservamos que NO HAY ERRORES DE DRC. ¡Nuestro primer MOSFET!
+En la pantalla gráfica vemos el polisilicio. Observamos que NO HAY ERRORES DE DRC. ¡Nuestro primer MOSFET!
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_31-magic-tutorial-poly3.png)  
+
+En el MOSFET N hay 3 capas:
+
+* **ndifussion**: Las 2 zonas N, que aparecen delimitadas por el polisilicio. Se dibuja una única zona N y magic calcula las dos a partir de la intersección con el polisilicio
+* **polysilicon**: La capa de polisilicio que hemos dibujado. Magic calcula su intersección con la zona N y divide esta capa en dos zonas. Una de polisilio puro, que sobresale por la zona N y la zona de intersección que conforma la siguiente capa (ntransistor)
+* **ntransistor**: Es la capa de intersección entre la zona N y el polisilicio. En la fabricación del chip esta zona se dopa para que haya muchos electrones libres y la puerta del transistor conduzca
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_32-magic-tutorial-mosfet-n.png)  
 
 🚧 TODO 🚧  
 * La zona de intersección con la zona N...
