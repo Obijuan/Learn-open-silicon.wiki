@@ -497,3 +497,6 @@ Ahora hay que poner la zona de polisilicio que atraviesa la zona N, para generar
 
 Primero marcamos la casilla donde va a estar la **esquina inferior izquierda** del polisilicio. Esto lo hacemos apretando el **botón izquierdo** del ratón
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_28-magic-tutorial-zona-n2.png)  
+
+Se sitúa la caja actual con su esquina inferior izquierda en la cuadrícula indicada, ajustada al grid. Ahora posicionamos el ratón en la esquina superior derecha de la zona donde queremos que esté el polisicio
