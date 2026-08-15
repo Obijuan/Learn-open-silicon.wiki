@@ -478,3 +478,9 @@ Y la convertimos en zona de difusión n. Ahora ya sín se cumplen las reglas DRC
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_25-magic-tutorial-zona-n-resize4.png)  
 
 Hemos dibujado la **zona N mínima**
+
+#### Zona N definitiva
+
+Cuando creamos un mosfet N, la zona N tiene que ser más grande, para cumplir con todas las reglas de diseño. Su tamaño tiene que ser al menos de 0.650um x 0.450um. Así que la vamos a crear desde 0
+
+
