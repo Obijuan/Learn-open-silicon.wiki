@@ -463,5 +463,11 @@ Se dibuja una **nueva caja** que mantiene la izquina inferior izquierda en el mi
 
 Ahora pintamos la nueva zona, ejecutando el comando `paint ndiffusion`, igual que antes
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_23-magic-tutorial-zona-n-resize2.png)  
+
+Ahora sólo queda **1 error de DRC**. Se muestra en la capa errors las cuadrículas que deberían ser zonas de difusión n, es decir, hay que ampliar la altura para que sea de al menos 0.150um
+
+#### Ampliando la altura de la Zona N
+
 
 
