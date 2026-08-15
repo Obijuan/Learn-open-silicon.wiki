@@ -2,7 +2,7 @@
 
 Notas y pruebas en sucio sobre las herramientas para diseño de chips (asic)
 
-# Lunes, 13 Agosto de 2026
+# Jueves, 13 Agosto de 2026
 
 Quiero aprender a utilizar la herramienta magic, para el diseño de ASICs. Este es el repositorio de magic: https://github.com/RTimothyEdwards/magic
 
@@ -135,3 +135,5 @@ check_antenna.py     run_standard_drc.py  sky130A-GDS.tech  sky130A.tech
 check_density.py     seal_ring_generator  sky130A.magicrc
 obijuan@JANEL:~/.ciel/sky130A/libs.tech/magic$
 ```
+# Sábado, 15-Agosto-2026
+
