@@ -509,4 +509,6 @@ Apretamos el **botón derecho** y aparece la nueva caja
 
 Escribimos `paint polysilicon` para convertirla en la zona de polisilicio
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_30-magic-tutorial-poly2.png)  
 
+En la pantalla gráfica vemos el polisilicio. La zona de intersección con la zona N...
