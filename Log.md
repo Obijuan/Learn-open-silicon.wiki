@@ -423,5 +423,11 @@ La zona N mínima que podemos dibujar está determinada por el tamaño del grid,
 
 Nos fijamos que se cumples las reglas DRC (básicamente porque NO hay diseñado nada todavía)
 
+Para dibujar una **zona N** en la caja actual, ejecutamos este comando: `paint ndiffusion`. Esto es lo que nos aparece en la consola de magic:
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_18-magic-tutorial-zona-n-min2.png)  
+
+En la ventana del diseño vemos que la caja se pone de color verde
+
 
 
