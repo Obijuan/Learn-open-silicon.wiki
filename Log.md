@@ -419,4 +419,7 @@ Vamos a crear nuestro primero MOSFET-N. Se hace dibujando 2 rectángulos: uno pa
 
 La zona N mínima que podemos dibujar está determinada por el tamaño del grid, que lo hemos fichado en 0.050um x 0.050um (50nm x 50nm). Este es el tamaño que tiene la **caja** actual. Pulsamos `ctrl-z` para verlo centrado y a su mayor tamaño
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_17-magic-tutorial-zona-n-min.png)  
+
+
 
