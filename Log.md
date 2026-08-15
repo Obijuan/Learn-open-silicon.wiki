@@ -421,5 +421,7 @@ La zona N mínima que podemos dibujar está determinada por el tamaño del grid,
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_17-magic-tutorial-zona-n-min.png)  
 
+Nos fijamos que se cumples las reglas DRC (básicamente porque NO hay diseñado nada todavía)
+
 
 
