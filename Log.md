@@ -413,5 +413,10 @@ timestamp 0
 
 ### Nuestro primer MOSFET-N
 
-Vamos a crear nuestro primero MOSFET-N. Se hace dibujando 2 rectángulos: uno para marcar las zonas N, y otro para la puerta. A partir de estos dos rectángulos, magic calcula los parámetros necesarios para la fabricación del mosfet
+Vamos a crear nuestro primero MOSFET-N. Se hace dibujando 2 rectángulos: uno para marcar las **zonas N**, y otro para el **polisilicio** de la **puerta**. A partir de estos dos rectángulos, magic calcula los parámetros necesarios para la fabricación del mosfet
+
+#### Dibujando una zona N mínima
+
+La zona N mínima que podemos dibujar está determinada por el tamaño del grid, que lo hemos fichado en 0.050um x 0.050um (50nm x 50nm). Este es el tamaño que tiene la **caja** actual. Pulsamos `ctrl-z` para verlo centrado y a su mayor tamaño
+
 
