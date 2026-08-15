@@ -213,5 +213,16 @@ $HOME/Bin/Magic-8.3.681.20260807.4432d7ec-x86_64-EL10.AppImage -rc ~/.ciel/sky13
 ```
 Se lanza magic pero acaba muy rápidamente, y no me da tiempo a ver qué ha ocurrido
 
+OK. Ya consigo lanzar magic con este comando. Hay que exportar la variable `PDK_ROOT`:
+
+```bash
+(asic) obijuan@JANEL:~/Develop/Learn-open-silicon/wiki/Log$ export PDK_ROOT=$HOME/.ciel
+$HOME/Bin/Magic-8.3.681.20260807.4432d7ec-x86_64-EL10.AppImage -rc ~/.ciel/sky130A/libs.tech/magic/sky130A.magicrc test.mag
+-- # Starting Magic
+(asic) obijuan@JANEL:~/Develop/Learn-open-silicon/wiki/Log$
+```
+
+Esto es lo que sale ahora:
+
 
 
