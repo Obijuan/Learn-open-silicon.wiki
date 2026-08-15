@@ -264,4 +264,26 @@ Main console display active (Tcl9.0.4 / Tk9.0.4)
 % 
 ```
 
+Ahora es el momento de pintar una capa de difusión n. Ejecutamos estos comandos en la consola:
 
+```
+box 0 0 20 10
+paint ndiff
+```
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-15_02-magic-ndiff.png)  
+
+En la consola de magic vemos esto:
+
+```
+% box 0 0 20 10
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   0.200 x 0.100   ( 0.000,  0.000), ( 0.200,  0.100)  0.020     
+lambda:    20.00 x 10.00   (  0.00,  0.00 ), ( 20.00,  10.00)  200.00    
+internal:     40 x 20      (     0,  0    ), (    40,  20   )  800       
+% paint ndiff
+Loading DRC CIF style
+%
+```
