@@ -439,5 +439,6 @@ Para ver el diseño completo, pinchamos en **windows/full view** o bien apretamo
 
 Ahora se ven todas las cuadrículas nuevas. Por la parte superior hay 2 que indican que hay errores, y por la parte derecha hay otras 2 también de errores. Los patrones de relleno de estas capas se pueden ver en la parte derecha. Ahí vemos las capas `ndifussion` y `errors`
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_20-magic-tutorial-zona-n-layers.png)  
  
 
