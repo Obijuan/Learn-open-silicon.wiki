@@ -469,5 +469,10 @@ Ahora sólo queda **1 error de DRC**. Se muestra en la capa errors las cuadrícu
 
 #### Ampliando la altura de la Zona N
 
+Repetimos el proceso. Con el **botón derecho** seleccionamos el punto de la cuadrícula donde queremos que se sitúe **la esquina superior derecha** de la caja
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_24-magic-tutorial-zona-n-resize3.png)  
+
+Y la convertimos en zona de difusión n
 
 
