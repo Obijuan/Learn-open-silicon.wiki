@@ -385,3 +385,6 @@ Otra forma de obtener el tamaño de la **caja** es escribiendo el comando `box`
 
 Este diseño lo vamos a guardar en el fichero `mosfet-n.mag`. Para ello pinchamos en **cell/save as**
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_14-magic-tutorial-save-as.png)  
+
+
