@@ -523,9 +523,9 @@ En el MOSFET N hay 3 capas:
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_32-magic-tutorial-mosfet-n.png)  
 
+#### Mostrando/ocultando capas
+
 🚧 TODO 🚧  
-* La zona de intersección con la zona N...
-* Explicar las nuevas capas que aparecen
-* Mostrar/oculatar capas
+
 
 
