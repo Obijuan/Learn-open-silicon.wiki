@@ -455,3 +455,10 @@ Lo que significa es que la zona de difusión N tiene unas dimensiones menores qu
 
 #### Ampliando la anchura de la zona N
 
+Vamos a solucionar primero el problema de la anchura. La anchura actual es de 0.050um, pero debe ser al menos de 0.150um. Situamos el puntero del ratón cerca de la zona donde queremos que se sitúe la **esquina superior derecha** de la **nueva caja** y pulsamos el **botón derecho del ratón**
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_23-magic-tutorial-zona-n-resize.png)  
+
+Se dibuja una **nueva caja** que mantiene la izquina inferior izquierda en el mismo sitio que antes, pero sitúa la esquina superior derecha en el nuevo punto (alineado con la cuadrícula)
+
+
