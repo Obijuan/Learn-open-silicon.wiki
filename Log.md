@@ -377,3 +377,5 @@ Si pinchamos en la opción **Windows/Measure box** o apretamos la tecla `b`, nos
 
 Comprobamos que son de 0.05umx0.05um (una celda del grid)
 
+Otra forma de obtener el tamaño de la **caja** es escribiendo el comando `box`
+
