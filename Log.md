@@ -204,3 +204,14 @@ Failed to load technology "sky130A"
 Main console display active (Tcl9.0.4 / Tk9.0.4)
 % 
 ```
+
+Ejecuto este comando, pasándole como argumento el fichero `sky130A.magicrc`
+
+```bash
+$HOME/Bin/Magic-8.3.681.20260807.4432d7ec-x86_64-EL10.AppImage -rc ~/.ciel/sky130A/libs.tech/magic/sky130A.magicrc
+-- # Starting Magic
+```
+Se lanza magic pero acaba muy rápidamente, y no me da tiempo a ver qué ha ocurrido
+
+
+
