@@ -306,4 +306,22 @@ Voy a empezar otra vez desde 0... a ver si consigo ir diseñando sin errores de 
 -- # Starting Magic
 ```
 
+ok... tras trastear con magic ya parece que empiezo a entender un poco el funcionamiento. Voy a hacer un minitutorial, para ir aprendiendo
+
+## Mini-tutorial magic
+
+Arrancamos magic desde cero:
+
+```bash
+(asic) obijuan@JANEL:~/Develop/Learn-open-silicon/wiki/Log$ $HOME/Bin/Magic-8.3.681.20260807.4432d7ec-x86_64-EL10.AppImage -rc ~/.ciel/sky130A/libs.tech/magic/sky130A.magicrc
+-- # Starting Magic
+```
+
+Se nos abre esta pantalla gráfica, donde destacamos algunos elementos:
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-15_04-magic-tutorial-ini.png)  
+
+* **DRC**: Reglas de diseño. Inicialmente no hay diseño, y por eso no se están violando ninguna de las reglas de diseño
+* **Nombre del diseño** actualmente cargado. Por defecto es **UNLOADED**
+* **Tecnología**: Sky130A
 
