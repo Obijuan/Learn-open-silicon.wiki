@@ -393,7 +393,21 @@ Se nos abre una ventana de diálogo donde escribimos el nombre del diseño. Como
 
 Vemos en la parte superior cómo ha cambiado el nombre a **mosfet-n**. 
 
-
-
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_16-magic-tutorial-save-as3.png)   
 
 También se nos ha generado el fichero `mosfet-n.mag` en el directorio de trabajo
+
+```bash
+obijuan@JANEL:~/Develop/Learn-open-silicon/wiki/Log$ ls
+images  mosfet-n.mag
+obijuan@JANEL:~/Develop/Learn-open-silicon/wiki/Log$
+```
+El diseño es un fichero de texto, que podemos ver y editar:
+
+```
+magic
+tech sky130A
+timestamp 0
+<< end >>
+```
+
