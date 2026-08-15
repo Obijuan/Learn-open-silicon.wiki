@@ -379,3 +379,6 @@ Comprobamos que son de 0.05umx0.05um (una celda del grid)
 
 Otra forma de obtener el tamaño de la **caja** es escribiendo el comando `box`
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_13-magic-tutorial-measure2.png)  
+
+
