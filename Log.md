@@ -297,3 +297,4 @@ paint poly
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-15_03-magic-gate.png)  
 
+Con esto se supone que ya tenemos un mosfet n hecho (a falta de los contactos). Vemos que hay 6 errores de DRC...
