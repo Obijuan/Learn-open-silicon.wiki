@@ -137,3 +137,70 @@ obijuan@JANEL:~/.ciel/sky130A/libs.tech/magic$
 ```
 # Sábado, 15-Agosto-2026
 
+Voy a reproducir lo anterior, desde 0, con las herramientas ya instaladas. Partimos del directorio de este log
+
+```bash
+obijuan@JANEL:~/Develop/Learn-open-silicon/wiki/Log$
+```
+
+Entramos en el entorno virtual: `. $HOME/venv/asic/bin/activate`
+
+```bash
+obijuan@JANEL:~/Develop/Learn-open-silicon/wiki/Log$ . $HOME/venv/asic/bin/activate
+(asic) obijuan@JANEL:~/Develop/Learn-open-silicon/wiki/Log$
+```
+
+Comprobamos que ciel sigue accesible:
+
+```bash
+(asic) obijuan@JANEL:~/Develop/Learn-open-silicon/wiki/Log$ ciel --version
+Ciel v2.6.1 ©2022-2025 Efabless Corporation and Contributors
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this program except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+(asic) obijuan@JANEL:~/Develop/Learn-open-silicon/wiki/Log$
+```
+
+Comprobamos que tenemos seleccionado e instalado sky130
+
+```bash
+(asic) obijuan@JANEL:~/Develop/Learn-open-silicon/wiki/Log$ ciel ls --pdk-family sky130
+In /home/obijuan/.ciel/ciel/sky130/versions:
+└── 026824c7969ce6f4fc9678e6ca04b0a06a596c4b (2026.08.04) (enabled)
+(asic) obijuan@JANEL:~/Develop/Learn-open-silicon/wiki/Log$
+```
+
+Lanzamos magic:
+
+```bash
+(asic) obijuan@JANEL:~/Develop/Learn-open-silicon/wiki/Log$ $HOME/Bin/Magic-8.3.681.20260807.4432d7ec-x86_64-EL10.AppImage -T sky130A test.mag
+-- # Starting Magic
+```
+
+En la consola de magic sigue apareciendo este error:
+
+```bash
+loading history file ... 3 events added
+Use openwrapper to create a new GUI-based layout window
+Use closewrapper to remove a new GUI-based layout window
+
+Magic 8.3 revision 681 - Compiled on Sat Aug  8 07:04:03 UTC 2026.
+Starting magic under Tcl interpreter
+Using Tk console window
+Using TrueColor, VisualID 0x21 depth 24
+Could not find file 'sky130A.tech' in any of these directories:
+         . $CAD_ROOT/magic/sys $CAD_ROOT/magic/sys/current
+Failed to load technology "sky130A"
+[...]
+Main console display active (Tcl9.0.4 / Tk9.0.4)
+% 
+```
