@@ -324,4 +324,8 @@ Se nos abre esta pantalla gráfica, donde destacamos algunos elementos:
 * **DRC**: Reglas de diseño. Inicialmente no hay diseño, y por eso no se están violando ninguna de las reglas de diseño
 * **Nombre del diseño** actualmente cargado. Por defecto es **UNLOADED**
 * **Tecnología**: Sky130A
+* **Bloque cursor**: Zona del chip con la zona **activa**, donde afectarán los diferentes comandos que se usen
+
+Una cosa muy importante es que los elementos de diseño dentro del chip siempre son **zonas rectangulares**. Por eso el cursor es un bloque, que puede tener las dimensiones que le demos, pero siempre es **un rectángulo**. No es posible crear otras geometrías diferentes a rectángulos
+
 
