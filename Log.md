@@ -429,5 +429,5 @@ Para dibujar una **zona N** en la caja actual, ejecutamos este comando: `paint n
 
 En la ventana del diseño vemos que la caja se pone de color verde
 
-
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_18-magic-tutorial-zona-n-min3.png)  
 
