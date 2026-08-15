@@ -368,3 +368,12 @@ Hay un punto negro en la esquina inferior izquierda de la caja. Indica donde se 
 Ahora pinchamos en la opción **windows/Snap-to-grid-on** para que la caja esté siempre sobre el grid
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_11-magic-tutorial-snap.png)  
+
+### Midiendo el tamaño de la caja
+
+Si pinchamos en la opción **Windows/Measure box** o apretamos la tecla `b`, nos aparecerán las dimensiones de la **caja actual** en la ventana de texto:
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_12-magic-tutorial-measure.png)  
+
+Comprobamos que son de 0.05umx0.05um (una celda del grid)
+
