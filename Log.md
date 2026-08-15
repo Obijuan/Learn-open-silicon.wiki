@@ -364,6 +364,7 @@ Si echamos el zoom hacia atrás vemos más cuadrículas
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-15_11-magic-tutorial-origen.png)  
 
-Hay un punto negro en la esquina inferior izquierda de la caja. Indica donde se encuentra el origen de coordenadas (0, 0)
+Hay un punto negro en la esquina inferior izquierda de la caja. Indica donde se encuentra el origen de coordenadas (0, 0)  
+Ahora pinchamos en la opción **windows/Snap-to-grid-on** para que la caja esté siempre sobre el grid
 
-
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_11-magic-tutorial-snap.png)  
