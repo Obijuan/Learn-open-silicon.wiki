@@ -356,6 +356,10 @@ Antes de empezar a diseñar vamos configurar el grid. Pinchamos en **windows** y
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-15_09-magic-tutorial-set-grid.png)  
 
+Se activa automáticamente, y veremos la cuadrícula:
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-15_10-magic-tutorial-grid.png)  
+
 
 
 
