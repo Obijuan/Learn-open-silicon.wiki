@@ -287,3 +287,13 @@ internal:     40 x 20      (     0,  0    ), (    40,  20   )  800
 Loading DRC CIF style
 %
 ```
+
+Ahora metemos la capa de polisilicio para hacer el mosfet n:
+
+```
+box 8 -5 12 15
+paint poly
+```
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-15_03-magic-gate.png)  
+
