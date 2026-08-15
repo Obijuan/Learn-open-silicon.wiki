@@ -350,7 +350,7 @@ Todas estas opciones están disponibles también desde el menú **windows**
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-15_08-magic-tutorial-window.png)  
 
-## Configurando el grid
+### Configurando el grid
 
 Antes de empezar a diseñar vamos configurar el grid. Pinchamos en **windows** y luego **Set grid 0.05um**. Con esto establecemos la resolución de la cuadrícula en 0.05µm (50nm)
 
