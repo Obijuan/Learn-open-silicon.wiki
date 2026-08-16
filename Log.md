@@ -525,7 +525,22 @@ En el MOSFET N hay 3 capas:
 
 #### Mostrando/ocultando capas
 
+Todas las capas definidas en la tecnología Sky130A se encuentran en el panel de la derecha, como ya hemos visto. Es posible ocultar las capas visibles, así como volver a mostrarlas. Para **ocultar** hay que pinchar en la capa correspondiente usando **el botón derecho del ratón**
+
+En esta imagen vemos cómo se ha ocultado la capa `ntransistor`. Podemos ver que efectivamente ahora la zona N se ha dividido en 2 zonas N
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_33-magic-tutorial-mosfet-n-layer-off.png)  
+
+Para volver a **visualizar** cualquier capa basta con pinchar en la capa y usar **el botón izquierdo**
+
+
 🚧 TODO 🚧  
+* Contactos metálicos y vías
+* diseño final mosfet-n!
+* Simulacion del transistor!
+* Mostrar transistor en 3D!
+* Formato GDS!
+
 
 
 
