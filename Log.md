@@ -535,6 +535,9 @@ Para volver a **visualizar** cualquier capa basta con pinchar en la capa y usar 
 
 # Domingo, 16 Agosto de 2026
 
+## Mini-tutorial Magic
+
+
 
 
 🚧 TODO 🚧  
