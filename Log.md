@@ -533,6 +533,9 @@ En esta imagen vemos cómo se ha ocultado la capa `ntransistor`. Podemos ver que
 
 Para volver a **visualizar** cualquier capa basta con pinchar en la capa y usar **el botón izquierdo**
 
+# Domingo, 16 Agosto de 2026
+
+
 
 🚧 TODO 🚧  
 * Contactos metálicos y vías
