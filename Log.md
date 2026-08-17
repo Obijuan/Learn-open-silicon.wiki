@@ -549,6 +549,8 @@ Para volver a **visualizar** cualquier capa basta con pinchar en la capa y usar 
 * Mostrar transistor en 3D!
 * Formato GDS!
 
+* Tutorial magic: https://www.youtube.com/watch?v=D32woicgdRk
+
 
 
 
