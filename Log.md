@@ -533,11 +533,15 @@ En esta imagen vemos cómo se ha ocultado la capa `ntransistor`. Podemos ver que
 
 Para volver a **visualizar** cualquier capa basta con pinchar en la capa y usar **el botón izquierdo**
 
-# Domingo, 16 Agosto de 2026
+# Lunes, 17 de Agosto de 2026
 
 ## Mini-tutorial Magic
 
 ### Nuestro primer MOSFET-N
+
+#### Conectando la fuente
+
+Vamos a aprender a realizar conexiones a la fuente y el drenador, que son iguales. Ambos parten de la capa `ndiffusion`
 
 
 
