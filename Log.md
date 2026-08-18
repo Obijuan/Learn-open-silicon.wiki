@@ -573,12 +573,11 @@ Así que vamos a colocar el contacto `ndcontact`. Colocamos la caja como se indi
 
 Pinchamos con **el botón central del ratón** en la capa `ndcontact`. Nos aparece el contacto. En magic todos los contactos tiene una cruz. 
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-18_05-magic-tutorial-mosfet-n-ndcontact2.png)  
 
+Además observamos que aparecen **errores de DRC**. Son debidos a que todavía NO hemos metido la capa **locali**. Nos indican que esta capa no tiene el área mínima requerida (claro, al no estar, tiene área 0), y que tampoco hay un solape entre el contacto y esta área
 
-
-
-Además observamos que aparecen **errores de DRC**
-
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-18_06-magic-tutorial-mosfet-n-ndcontact3.png)  
 
 
 🚧 TODO 🚧  
