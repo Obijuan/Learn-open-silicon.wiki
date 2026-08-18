@@ -583,7 +583,9 @@ Colocamos la caja como se indica en la figura para crear la **capa locali**. Tie
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-18_07-magic-tutorial-mosfet-n-li1.png)  
 
-Nos aparece la **capa locali**
+Nos aparece la **capa locali**. Ahora ya NO hay errores de DRC
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-18_08-magic-tutorial-mosfet-n-li2.png)  
 
 🚧 TODO 🚧  
 * Contactos metálicos y vías
