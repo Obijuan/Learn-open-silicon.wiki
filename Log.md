@@ -569,6 +569,8 @@ Como la fuente es tipo n, tenemos que usar en magic la capa `ndcontact`, que def
 
 Así que vamos a colocar el contacto `ndcontact`. Colocamos la caja como se indica en esta figura. El tamaño mínimo del contacto es de 4x4 cuadros del grid
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-18_04-magic-tutorial-mosfet-n-ndcontact1.png)  
+
 🚧 TODO 🚧  
 * Contactos metálicos y vías
 * diseño final mosfet-n!
