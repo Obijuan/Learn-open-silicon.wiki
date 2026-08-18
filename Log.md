@@ -559,6 +559,16 @@ Este es el **modelo 3D** con las capas que tenemos de partida
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-18_02-magic-tutorial-mosfet-n-source0-3D.svg)  
 
+Las capas de conexionado están a diferentes niveles. Para pasar de una a otra hay que utilizar las vías. La primera capa que hay se denomina `li` en la documentación (local interconection). Su uso es para realizar conexiones locales dentro del diseño actual. Se definen conexiones locales como aquellas que NO salen al exterior. Típicamente son conexiones cortas. A nivel de fabricación se usa un material especial (Nitruro de titanio) que soporta altas temperaturas
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-18_03-magic-tutorial-mosfet-n-li-3D.svg)  
+
+La capa `li` recibe el nombre de `locali` en magic. Para acceder a ella hay que colocar una **vía**. Las vías de conexión a li dependen del material que hay en la capa 0. En nuestro caso el material es tipo N y la vía tiene que ser capaz de conectarse bien a ese material. Por ello a nivel genérico estas vías, las que van del sustrato al bus `li` reciben el nombre genérico de `licon` (Conexiones a li). Pero en la práctica hay que usar tipos diferentes según el material del sustrato
+
+Como la fuente es tipo n, tenemos que usar en magic la capa `ndcontact`, que define un **contacto** entre el sustrato y li. Magic además genera las capas intermedias necesarias para realizar este contacto, pero no necesitamos entrar en tantos detalles
+
+Así que vamos a colocar el contacto `ndcontact`. Colocamos la caja como se indica en esta figura. El tamaño mínimo del contacto es de 4x4 cuadros del grid
+
 🚧 TODO 🚧  
 * Contactos metálicos y vías
 * diseño final mosfet-n!
