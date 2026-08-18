@@ -571,6 +571,10 @@ Así que vamos a colocar el contacto `ndcontact`. Colocamos la caja como se indi
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-18_04-magic-tutorial-mosfet-n-ndcontact1.png)  
 
+Pulsamos en la capa `ndcontact`. Los aparece el contacto. En magic todos los contactos tiene una cruz. Además observamos que aparecen **errores de DRC**
+
+
+
 🚧 TODO 🚧  
 * Contactos metálicos y vías
 * diseño final mosfet-n!
