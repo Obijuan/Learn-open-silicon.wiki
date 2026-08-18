@@ -555,6 +555,8 @@ La cantidad de capas de interconexión y de vías a diferentes niveles depende d
 
 En esta figura se definen todos los parámetros de esta tecnología, así como las diferentes capas. Como hemos visto en magic, la cosa es más compleja, y existen muchas más capas, pero en este tutorial iremos resumiento la información necesaria, para simplificarlo todo
 
+Este es el **modelo 3D** con las capas que tenemos de partida
+
 🚧 TODO 🚧  
 * Contactos metálicos y vías
 * diseño final mosfet-n!
