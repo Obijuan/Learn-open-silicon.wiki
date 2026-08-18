@@ -557,6 +557,8 @@ En esta figura se definen todos los parámetros de esta tecnología, así como l
 
 Este es el **modelo 3D** con las capas que tenemos de partida
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-18_02-magic-tutorial-mosfet-n-source0-3D.svg)  
+
 🚧 TODO 🚧  
 * Contactos metálicos y vías
 * diseño final mosfet-n!
