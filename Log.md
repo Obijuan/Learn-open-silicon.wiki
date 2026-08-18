@@ -581,6 +581,7 @@ Además observamos que aparecen **errores de DRC**. Son debidos a que todavía N
 
 Colocamos la caja como se indica en la figura para crear la **capa locali**. Tiene que tener un tamaño lo suficientemente grande como para contener el `ndcontact` y también la vía que pondremos después para conectar con la capa metal1
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-18_07-magic-tutorial-mosfet-n-li1.png)  
 
 
 🚧 TODO 🚧  
