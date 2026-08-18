@@ -533,7 +533,7 @@ En esta imagen vemos cómo se ha ocultado la capa `ntransistor`. Podemos ver que
 
 Para volver a **visualizar** cualquier capa basta con pinchar en la capa y usar **el botón izquierdo**
 
-# Lunes, 17 de Agosto de 2026
+# Martes, 18 de Agosto de 2026
 
 ## Mini-tutorial Magic
 
