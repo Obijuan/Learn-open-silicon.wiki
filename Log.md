@@ -543,6 +543,9 @@ Para volver a **visualizar** cualquier capa basta con pinchar en la capa y usar 
 
 Vamos a aprender a realizar conexiones a la fuente y el drenador, que son iguales. Ambos parten de la capa `ndiffusion`
 
+El punto de partida es una zona N cruzada por el polisilicio, como en el apartado anterior, pero con la geometría ligeramente cambiada: más espacio en las zonas N para que quepan los contactos nuevos que vamos a añadir
+
+El objetivo es **conectar la zona N de la fuente** con un **contacto metálico**, que es el que sale fuera del chip. Las conexiones están en **capas independientes** a mayor altura que el substrato. Estas capas de conexión están separadas, y son independientes. Por eso hay que añadir **contactos** entre ellas, que reciben el nombre de **vías**
 
 
 
