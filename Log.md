@@ -549,7 +549,11 @@ El punto de partida es una zona N cruzada por el polisilicio, como en el apartad
 
 El objetivo es **conectar la zona N de la fuente** con un **contacto metálico**, que es el que sale fuera del chip. Las conexiones están en **capas independientes** a mayor altura que el substrato. Estas capas de conexión están separadas, y son independientes. Por eso hay que añadir **contactos** entre ellas, que reciben el nombre de **vías**
 
+La cantidad de capas de interconexión y de vías a diferentes niveles depende de la tecnología usada. Para el caso de **sky130**, que es el que estamos utilizando, la información se encuentra en una figura en este enlace de Tinytapeout: [Skywater’s 130 nm](https://tinytapeout.com/siliwiz/resistors/). Reproduzco aquí la figura para tenerla más a mano:
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-18-magic-tutorial-mosfet-n-sky130-map.png)  
+
+En esta figura se definen todos los parámetros de esta tecnología, así como las diferentes capas. Como hemos visto en magic, la cosa es más compleja, y existen muchas más capas, pero en este tutorial iremos resumiento la información necesaria, para simplificarlo todo
 
 🚧 TODO 🚧  
 * Contactos metálicos y vías
