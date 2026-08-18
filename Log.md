@@ -545,6 +545,8 @@ Vamos a aprender a realizar conexiones a la fuente y el drenador, que son iguale
 
 El punto de partida es una zona N cruzada por el polisilicio, como en el apartado anterior, pero con la geometría ligeramente cambiada: más espacio en las zonas N para que quepan los contactos nuevos que vamos a añadir
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-18_01-magic-tutorial-mosfet-n-source0.png)  
+
 El objetivo es **conectar la zona N de la fuente** con un **contacto metálico**, que es el que sale fuera del chip. Las conexiones están en **capas independientes** a mayor altura que el substrato. Estas capas de conexión están separadas, y son independientes. Por eso hay que añadir **contactos** entre ellas, que reciben el nombre de **vías**
 
 
