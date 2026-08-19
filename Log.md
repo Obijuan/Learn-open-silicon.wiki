@@ -671,6 +671,8 @@ La etiqueta cambia a color azul para indicar que es un puerto
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_17-magic-tutorial-mosfet-n-port2.png)  
 
+Ya está la **FUENTE** terminada
+
 🚧 TODO 🚧 
 * Conexion con puerta
 * Conexión con sustrato
