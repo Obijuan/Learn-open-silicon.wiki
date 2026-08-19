@@ -730,6 +730,10 @@ Para conectar el sustrato-p con `locali` hay que utilizar un contacto de tipo `p
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_27-magic-tutorial-mosfet-n-subs-3.png)  
 
+Colocamos la capa `metal1` y la vía `viali`, igual que con la fuente y la puerta
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_28-magic-tutorial-mosfet-n-subs-4.png)  
+
 🚧 TODO 🚧 
 * Conexion con el drenador
 * diseño final mosfet-n!
