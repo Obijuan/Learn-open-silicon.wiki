@@ -663,6 +663,10 @@ Si usamos la tecla `s` para seleccionar todo el nodo completo, también veremos 
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_16-magic-tutorial-mosfet-n-contact4.png)  
 
+El último paso es convertir la etiqueta en un **puerto**. Ejecutamos el comando `port make`
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_17-magic-tutorial-mosfet-n-port.png)  
+
 🚧 TODO 🚧 
 * Ultimo paso: port make
 * Conexion con puerta
