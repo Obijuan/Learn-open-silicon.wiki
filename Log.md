@@ -648,6 +648,7 @@ Al apretar `s` la primera vez se selecciona la parte metálica hasta llegar a `v
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_12-magic-tutorial-mosfet-n-metal1-6.png)  
 
 🚧 TODO 🚧 
+* Desplazando capas
 * Conexion con puerta
 * Conexión con sustrato
 * diseño final mosfet-n!
