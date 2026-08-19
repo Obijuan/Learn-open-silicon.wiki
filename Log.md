@@ -699,7 +699,16 @@ Colocamos la capa `metal1` y desaparecen los errores de DRC
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_23-magic-tutorial-mosfet-n-gate6.png)  
 
+Por útimo ponemos la etiqueta `GATE` y la convertimos a un **puerto** ejecutando los comandos
 
+```
+label GATE
+port make
+```
+
+Utilizamos la tecla `s` para seleccionar toda la puerta, y comprobar que las conexiones son correctas
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_24-magic-tutorial-mosfet-n-gate7.png)  
 
 🚧 TODO 🚧 
 * Conexión con sustrato
