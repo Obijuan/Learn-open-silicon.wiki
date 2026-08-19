@@ -726,6 +726,10 @@ Colocamos la capa `locali`, con un tamaño igual a las aneriores. No aparecen er
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_26-magic-tutorial-mosfet-n-subs-2.png)  
 
+Para conectar el sustrato-p con `locali` hay que utilizar un contacto de tipo `psusbstratepcontact`
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_27-magic-tutorial-mosfet-n-subs-3.png)  
+
 🚧 TODO 🚧 
 * Conexion con el drenador
 * diseño final mosfet-n!
