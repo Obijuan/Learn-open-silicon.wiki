@@ -734,7 +734,21 @@ Colocamos la capa `metal1` y la vía `viali`, igual que con la fuente y la puert
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_28-magic-tutorial-mosfet-n-subs-4.png)  
 
+Por último creamos la etiqueta `VSUBS` y la convertimos en un puerto con los comandos:
+
+```
+label VSUBS
+make port
+```
+
+Comprobamos con la tecla `s` que hay conexión entre todas las capas
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_29-magic-tutorial-mosfet-n-subs-5.png)  
+
+El sustrato P ya lo tenemos accesible desde un contacto metálico
+
 🚧 TODO 🚧 
+* Dibujo 3D de la conexion con el sustrato-p
 * Conexion con el drenador
 * diseño final mosfet-n!
 * Desplazando capas
