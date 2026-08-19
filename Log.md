@@ -597,6 +597,12 @@ Nos aparece la **capa locali**. Ahora ya NO hay errores de DRC
 
 Ya tenemos conectada la capa `locali` con la capa `ndifussion` de nuestra fuente, a través de la vía `ndcontact`. Vamos a verificar que magic detecta que ambas capas están conectadas. Situamos el cursor dentro de la capa `locali`
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_01-magic-tutorial-mosfet-n-li3.png)  
+
+Pulsamos la tecla `s`. Se nos selecciona la parte de `locali` que sobresale la zona N de la fuente
+
+
+
 
 
 Si no hubiésemos conectado la vía `ndcontact` sería capas independiente
