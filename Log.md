@@ -629,6 +629,9 @@ Ahora pinchamos con **el botón central** sobre la capa `metal1`, para crearla
 
 Comprobamos que NO HAY ERRORES DRC. Si ponemos el cursor en la parte saliente de `metal1` (donde NO hay interseccion con `locali`) y apretamos la tecla `s`, veremos que NO SE SELECCIONA ningún rectangulo adicional. Esto significa que `metal1` está AISLADA. Es una capa SIN CONECTAR
 
+Para conectar ambas capas usamos `viali`. Hacemos como siempre. Primero situamos la caja. Le damos unas dimensiones igual que la otra vía, de 4x4 con este grid
+
+
 🚧 TODO 🚧 
 * Conexion entre li y metal1 
 * Conexion con puerta
