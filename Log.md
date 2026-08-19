@@ -722,6 +722,10 @@ El sustrato-p hay que sacarlo también al exterior, para conectarlo a `gnd`. Par
 
 Aparece la capa sin ningún error de DRC
 
+Colocamos la capa `locali`, con un tamaño igual a las aneriores. No aparecen errores de DRC
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_26-magic-tutorial-mosfet-n-subs-2.png)  
+
 🚧 TODO 🚧 
 * Conexion con el drenador
 * diseño final mosfet-n!
