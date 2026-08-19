@@ -667,8 +667,11 @@ El último paso es convertir la etiqueta en un **puerto**. Ejecutamos el comando
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_17-magic-tutorial-mosfet-n-port.png)  
 
+La etiqueta cambia a color azul para indicar que es un puerto
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_17-magic-tutorial-mosfet-n-port2.png)  
+
 🚧 TODO 🚧 
-* Ultimo paso: port make
 * Conexion con puerta
 * Conexión con sustrato
 * diseño final mosfet-n!
