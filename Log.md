@@ -599,13 +599,19 @@ Ya tenemos conectada la capa `locali` con la capa `ndifussion` de nuestra fuente
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_01-magic-tutorial-mosfet-n-li3.png)  
 
-Pulsamos la tecla `s`. Se nos selecciona la parte de `locali` que sobresale la zona N de la fuente
+Pulsamos la tecla `s`. Se nos selecciona la parte de `locali` que llega hasta el comienzo de `ndcontact`
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_02-magic-tutorial-mosfet-n-li4.png)  
 
+Si volvemos a pulsar `s`, se seleccion la capa completa `locali` y la vía `ndcontact`. Es así porque ambas están conectadas
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_03-magic-tutorial-mosfet-n-li5.png)  
 
+Si apretamos `s` una vez más, se selecciona también la zona N de la fuente
 
-Si no hubiésemos conectado la vía `ndcontact` sería capas independiente
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_04-magic-tutorial-mosfet-n-li6.png)  
+
+Se han selecciona todas las zonas que están conectas. Si no hubiésemos conectado la vía `ndcontact` sería capas independiente. Es una forma sencilla de comprobar que nuestro diseño está bien hecho
 
 El siguiente paso es conectar la fuente del transistor a la **capa metálica**, porque la queremos llevar a las patas del chip para realizar pruebas. La siguiente capa de condución es `metal1` y para llegar a ella hay que colocar una **vía** en la capa `locali` que se llama `viali` (en la documentación de skywater la denomina **mcon**). NO ES POSIBLE conectar la fuente directamente a `metal1`, sino que hay que pasar obligatoriamente por `locali`
 
