@@ -617,10 +617,12 @@ El siguiente paso es conectar la fuente del transistor a la **capa metálica**, 
 
 En este dibujo 3D se muestran las dos nuevas capas que necesitamos, `viali` y `metal1`
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_05-magic-tutorial-mosfet-n-metal1-3D.svg)  
 
 🚧 TODO 🚧 
 * Conexion entre li y metal1 
-* Contactos metálicos y vías
+* Conexion con puerta
+* Conexión con sustrato
 * diseño final mosfet-n!
 * Simulacion del transistor!
 * Mostrar transistor en 3D!
