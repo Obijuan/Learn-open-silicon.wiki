@@ -695,6 +695,10 @@ Desaparecen los errores de DRC. Ahora añadimos la vía `viali` para la conexió
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_22-magic-tutorial-mosfet-n-gate5.png)  
 
+Colocamos la capa `metal1` y desaparecen los errores de DRC
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_23-magic-tutorial-mosfet-n-gate6.png)  
+
 
 
 🚧 TODO 🚧 
