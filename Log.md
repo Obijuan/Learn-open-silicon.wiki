@@ -595,6 +595,12 @@ Nos aparece la **capa locali**. Ahora ya NO hay errores de DRC
 
 #### Conectando la fuente
 
+Ya tenemos conectada la capa `locali` con la capa `ndifussion` de nuestra fuente, a través de la vía `ndcontact`. Vamos a verificar que magic detecta que ambas capas están conectadas. Situamos el cursor dentro de la capa `locali`
+
+
+
+Si no hubiésemos conectado la vía `ndcontact` sería capas independiente
+
 El siguiente paso es conectar la fuente del transistor a la **capa metálica**, porque la queremos llevar a las patas del chip para realizar pruebas. La siguiente capa de condución es `metal1` y para llegar a ella hay que colocar una **vía** en la capa `locali` que se llama `viali` (en la documentación de skywater la denomina **mcon**). NO ES POSIBLE conectar la fuente directamente a `metal1`, sino que hay que pasar obligatoriamente por `locali`
 
 En este dibujo 3D se muestran las dos nuevas capas que necesitamos, `viali` y `metal1`
