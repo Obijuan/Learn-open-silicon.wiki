@@ -587,6 +587,16 @@ Nos aparece la **capa locali**. Ahora ya NO hay errores de DRC
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-18_08-magic-tutorial-mosfet-n-li2.png)  
 
+# Miércoles, 19-Agosto-2026
+
+## Mini-tutorial Magic
+
+### Nuestro primer MOSFET-N
+
+#### Conectando la fuente
+
+
+
 🚧 TODO 🚧 
 * Conexion entre li y metal1 
 * Contactos metálicos y vías
