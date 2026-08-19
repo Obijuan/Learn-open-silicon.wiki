@@ -621,6 +621,10 @@ En este dibujo 3D se muestran las dos nuevas capas que necesitamos, `viali` y `m
 
 Vamos a crear ambas capas en magic. Antes hemos empezado colocando primero la vía, y hemos visto cómo aparecián errores de DRC porque una vía debe conectar dos capas. Ahora, para probar, vamos a colocar primero la capa `metal1`. Lo primero es dibujar la caja. Tiene que superposerse con `locali` (para que la vía que coloquemos luego entre en contacto con ambas capas) y extenderse hacia la izquierda
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_06-magic-tutorial-mosfet-n-metal1-1.png)  
+
+Ahora pinchamos con **el botón central** sobre la capa `metal1`, para crearla
+
 🚧 TODO 🚧 
 * Conexion entre li y metal1 
 * Conexion con puerta
