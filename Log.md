@@ -655,7 +655,11 @@ En la **consola** de magic escribimos el comando `label SOURCE`
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_14-magic-tutorial-mosfet-n-contact2.png)  
 
+En el diseño vemos que aparece la etiqueta SOURCE en el punto que teníamos seleccionado
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_15-magic-tutorial-mosfet-n-contact3.png)  
+
+Si usamos la tecla `s` para seleccionar todo el nodo completo, también veremos el nombre de ese nodo: SOURCE
 
 🚧 TODO 🚧 
 * Conexion con puerta
