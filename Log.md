@@ -631,6 +631,7 @@ Comprobamos que NO HAY ERRORES DRC. Si ponemos el cursor en la parte saliente de
 
 Para conectar ambas capas usamos `viali`. Hacemos como siempre. Primero situamos la caja. Le damos unas dimensiones igual que la otra vía, de 4x4 con este grid
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_09-magic-tutorial-mosfet-n-metal1-3.png)  
 
 🚧 TODO 🚧 
 * Conexion entre li y metal1 
