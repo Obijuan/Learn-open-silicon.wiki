@@ -625,6 +625,10 @@ Vamos a crear ambas capas en magic. Antes hemos empezado colocando primero la v�
 
 Ahora pinchamos con **el botón central** sobre la capa `metal1`, para crearla
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_08-magic-tutorial-mosfet-n-metal1-2.png)  
+
+Comprobamos que NO HAY ERRORES DRC. Si ponemos el cursor en la parte saliente de `metal1` (donde NO hay interseccion con `locali`) y apretamos la tecla `s`, veremos que NO SE SELECCIONA ningún rectangulo adicional. Esto significa que `metal1` está AISLADA. Es una capa SIN CONECTAR
+
 🚧 TODO 🚧 
 * Conexion entre li y metal1 
 * Conexion con puerta
