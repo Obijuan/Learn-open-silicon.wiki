@@ -679,6 +679,13 @@ Para conectar la puerta primero temos que agrandar la parte del polysilicio para
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_18-magic-tutorial-mosfet-n-gate1.png)  
 
+Lo siguiente es colocar el contacto, que se denomina `pcontact`. Lo situamos en el interior del polisilicio
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_19-magic-tutorial-mosfet-n-gate2.png)  
+
+Y pulsamos **el botón central** del ratón
+
+
 
 🚧 TODO 🚧 
 * Conexion con puerta
