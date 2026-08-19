@@ -691,6 +691,12 @@ Aparece la vía, pero salen errores de DRC porque todavía NO hemos colocado la 
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_21-magic-tutorial-mosfet-n-gate4.png)  
 
+Desaparecen los errores de DRC. Ahora añadimos la vía `viali` para la conexión con la capa de metal. Salen también errores de DRC porque todavía no tenemos la capa `metal1`
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_22-magic-tutorial-mosfet-n-gate5.png)  
+
+
+
 🚧 TODO 🚧 
 * Conexión con sustrato
 * diseño final mosfet-n!
