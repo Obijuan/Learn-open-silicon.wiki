@@ -685,6 +685,10 @@ Lo siguiente es colocar el contacto, que se denomina `pcontact`. Lo situamos en 
 
 Y pulsamos **el botón central** del ratón
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_20-magic-tutorial-mosfet-n-gate3.png)  
+
+Aparece la vía, pero salen errores de DRC porque todavía NO hemos colocado la capa `locali`. La añadimos a continuación, como ya sabemos
+
 
 
 🚧 TODO 🚧 
