@@ -673,6 +673,12 @@ La etiqueta cambia a color azul para indicar que es un puerto
 
 Ya está la **FUENTE** terminada
 
+#### Conectando la puerta
+
+Para conectar la puerta primero temos que agrandar la parte del polysilicio para que rodee por completo la vía que pondremos más adelante
+
+
+
 🚧 TODO 🚧 
 * Conexion con puerta
 * Conexión con sustrato
