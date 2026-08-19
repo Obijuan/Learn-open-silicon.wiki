@@ -647,6 +647,8 @@ Al apretar `s` la primera vez se selecciona la parte metálica hasta llegar a `v
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_12-magic-tutorial-mosfet-n-metal1-6.png)  
 
+El último paso para finalizar la conexión es **nombrar** el contacto metálico. Lo vamos a denotar como **SOURCE**. Para ello situamos el cursor en el punto de la capa metálica donde queremos colocar el nombre y pulsamos el botón izquierdo y derecho del ratón para obtener **un punto** (es un rectángulo degenerado en un punto)
+
 🚧 TODO 🚧 
 * Desplazando capas
 * Conexion con puerta
