@@ -710,7 +710,10 @@ Utilizamos la tecla `s` para seleccionar toda la puerta, y comprobar que las con
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_24-magic-tutorial-mosfet-n-gate7.png)  
 
+
+
 🚧 TODO 🚧 
+* Dibujo 3D de la puerta
 * Conexión con sustrato
 * diseño final mosfet-n!
 * Desplazando capas
