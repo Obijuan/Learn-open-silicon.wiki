@@ -633,6 +633,8 @@ Para conectar ambas capas usamos `viali`. Hacemos como siempre. Primero situamos
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_09-magic-tutorial-mosfet-n-metal1-3.png)  
 
+Con el **botón central** pinchamos en `viali` para colocar la vía
+
 🚧 TODO 🚧 
 * Conexion entre li y metal1 
 * Conexion con puerta
