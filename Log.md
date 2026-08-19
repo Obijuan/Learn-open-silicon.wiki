@@ -689,10 +689,9 @@ Y pulsamos **el botón central** del ratón
 
 Aparece la vía, pero salen errores de DRC porque todavía NO hemos colocado la capa `locali`. La añadimos a continuación, como ya sabemos
 
-
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_21-magic-tutorial-mosfet-n-gate4.png)  
 
 🚧 TODO 🚧 
-* Conexion con puerta
 * Conexión con sustrato
 * diseño final mosfet-n!
 * Desplazando capas
