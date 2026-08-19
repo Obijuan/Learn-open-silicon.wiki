@@ -710,11 +710,14 @@ Utilizamos la tecla `s` para seleccionar toda la puerta, y comprobar que las con
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_24-magic-tutorial-mosfet-n-gate7.png)  
 
+Así es como queda en 3D lo que llevamos construido
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_25-magic-tutorial-mosfet-n-gate-3D.svg)  
+
+#### Conexión con el sustrato
 
 🚧 TODO 🚧 
-* Dibujo 3D de la puerta
-* Conexión con sustrato
+* Conexion con el drenador
 * diseño final mosfet-n!
 * Desplazando capas
 * Simulacion del transistor!
