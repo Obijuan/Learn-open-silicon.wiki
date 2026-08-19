@@ -716,6 +716,12 @@ Así es como queda en 3D lo que llevamos construido
 
 #### Conexión con el sustrato
 
+El sustrato-p hay que sacarlo también al exterior, para conectarlo a `gnd`. Para su conexión primero hay que crear una zona con extra de portadores p que se denomina `psubstratepdiff`. Primero dibujamos la caja y luego apretamos con el **botón central del ratón** en la capa `psubstratepdiff`
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_26-magic-tutorial-mosfet-n-subs-1.png)  
+
+Aparece la capa sin ningún error de DRC
+
 🚧 TODO 🚧 
 * Conexion con el drenador
 * diseño final mosfet-n!
