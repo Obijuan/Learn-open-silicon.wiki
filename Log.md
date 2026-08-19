@@ -677,6 +677,7 @@ Ya está la **FUENTE** terminada
 
 Para conectar la puerta primero temos que agrandar la parte del polysilicio para que rodee por completo la vía que pondremos más adelante
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_18-magic-tutorial-mosfet-n-gate1.png)  
 
 
 🚧 TODO 🚧 
