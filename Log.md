@@ -661,7 +661,10 @@ En el diseño vemos que aparece la etiqueta SOURCE en el punto que teníamos sel
 
 Si usamos la tecla `s` para seleccionar todo el nodo completo, también veremos el nombre de ese nodo: SOURCE
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_16-magic-tutorial-mosfet-n-contact4.png)  
+
 🚧 TODO 🚧 
+* Ultimo paso: port make
 * Conexion con puerta
 * Conexión con sustrato
 * diseño final mosfet-n!
