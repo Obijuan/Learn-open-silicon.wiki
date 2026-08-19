@@ -635,8 +635,16 @@ Para conectar ambas capas usamos `viali`. Hacemos como siempre. Primero situamos
 
 Con el **botón central** pinchamos en `viali` para colocar la vía
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_10-magic-tutorial-mosfet-n-metal1-4.png)  
+
+Ahora todas las capas están unidas, desde `metal1` (superior) hasta `ndiffusion` (inferior), pasando por la intermedia `locali`
+
+Para comprobarlo situamos el cursor en la parte saliente de `metal1`
+
+
+
 🚧 TODO 🚧 
-* Conexion entre li y metal1 
+* Comprobar con s que todas las capas están unidas
 * Conexion con puerta
 * Conexión con sustrato
 * diseño final mosfet-n!
