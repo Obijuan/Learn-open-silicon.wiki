@@ -641,10 +641,13 @@ Ahora todas las capas están unidas, desde `metal1` (superior) hasta `ndiffusion
 
 Para comprobarlo situamos el cursor en la parte saliente de `metal1`
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_11-magic-tutorial-mosfet-n-metal1-5.png)  
 
+Al apretar `s` la primera vez se selecciona la parte metálica hasta llegar a `viali`. Si se aprieta una segunda vez, se selecciona toda la capa `metal1` y `viali`, y si pulsamos una tercera vez se seleccionan todas las capas: `metal1`, `locali`, `viali`, `ndcontact` y `ndiffusion`. Son todas las capas relacionadas con **la fuente** del MOSFET N
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_12-magic-tutorial-mosfet-n-metal1-6.png)  
 
 🚧 TODO 🚧 
-* Comprobar con s que todas las capas están unidas
 * Conexion con puerta
 * Conexión con sustrato
 * diseño final mosfet-n!
