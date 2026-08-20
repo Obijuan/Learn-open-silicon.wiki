@@ -771,8 +771,7 @@ Y este es el modelo 3D final
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_34-magic-tutorial-mosfet-n.svg)  
 
 🚧 TODO 🚧 
-* diseño final mosfet-n!
-* Desplazando capas
+* Magic: Desplazando capas
 * Simulacion del transistor!
 * Mostrar transistor en 3D!
 * Formato GDS!
