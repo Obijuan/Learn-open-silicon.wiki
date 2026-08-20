@@ -747,8 +747,11 @@ Comprobamos con la tecla `s` que hay conexión entre todas las capas
 
 El sustrato P ya lo tenemos accesible desde un contacto metálico
 
+Este es el modelo 3D de lo que llevamos hasta ahora
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_30-magic-tutorial-mosfet-n-subs-3D.svg)  
+
 🚧 TODO 🚧 
-* Dibujo 3D de la conexion con el sustrato-p
 * Conexion con el drenador
 * diseño final mosfet-n!
 * Desplazando capas
