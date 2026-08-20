@@ -1038,6 +1038,10 @@ Se empiezan a instalar los paquetes
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-20_12-klayout7.png)  
 
+Cuando se termina, pinchamos en **Close**
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-20_13-klayout8.png)  
+
 🚧 TODO 🚧 
 
 * Mostrar transistor en 3D!
