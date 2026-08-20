@@ -1016,6 +1016,15 @@ Lo interesante de esta herramienta es que **también puede abrir los ficheros de
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-20_08-klayout3.png)  
 
+### Visualizacion en 3D
+
+Desde Klayout también se puede visualizar el archivo .gds en 3D. Para ello hay que seguir los siguientes pasos
+
+* Instalar el paquete **Efabless_sky130** de KLayout
+
+Entrar en el menú en **Tools/Manage packages**
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-20_09-klayout4.png)  
 
 🚧 TODO 🚧 
 
