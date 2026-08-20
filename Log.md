@@ -1030,6 +1030,12 @@ Buscar `sky130`. De los paquetes que aparecen, seleccionar **Efabless sky130** y
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-20_10-klayout5.png)  
 
+Pulsamos en **OK** para que se instalen los paquetes
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-20_11-klayout6.png)  
+
+
+
 🚧 TODO 🚧 
 
 * Mostrar transistor en 3D!
