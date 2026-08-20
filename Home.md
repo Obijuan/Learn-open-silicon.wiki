@@ -848,6 +848,12 @@ Para la implementación de un biestable D se necesitan un total de **26 MOSFETS*
 
 
 🚧 TODO 🚧  
+* Diseño de chips: Layout
+  * Siliwiz
+  * Tecnologia de fabricacion
+  * Magic
+  * Klayout
+  * OpenLane
 * Elementos o capas dentro de un chip...
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
 * [Siliwiz](https://app.siliwiz.com/)  
