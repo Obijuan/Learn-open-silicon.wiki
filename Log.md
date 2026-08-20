@@ -764,10 +764,11 @@ Así es como queda el diseño final del mosfet, con la rejilla activada:
 
 Y este es el diseño final sin la rejilla
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_33-magic-tutorial-mosfet-n-drain-3.png)  
 
+Y este es el modelo 3D final
 
 🚧 TODO 🚧 
-* Conexion con el drenador
 * diseño final mosfet-n!
 * Desplazando capas
 * Simulacion del transistor!
