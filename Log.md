@@ -1050,6 +1050,12 @@ Ahora vamos a la opción **Tools/2.5d View/New 2.5d script**
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-20_15-klayout10.png)  
 
+Desplegamos donde pone **Technology sky130**
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-20_16-klayout11.png)  
+
+
+
 🚧 TODO 🚧 
 
 * Mostrar transistor en 3D!
