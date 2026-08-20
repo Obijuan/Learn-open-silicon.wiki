@@ -982,11 +982,13 @@ ngspice 1 ->
 
 Esta es la gráfica que aparece:
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-20_04-magic-tutorial-mosfet-n-sim4.png)  
+
+El transistor está FUNCIONANDO!!!
 
 
 🚧 TODO 🚧 
 
-* Simulacion del transistor!
 * Magic: Desplazando capas
 * Mostrar transistor en 3D!
 * Formato GDS!
