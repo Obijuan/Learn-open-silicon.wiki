@@ -986,12 +986,23 @@ Esta es la gráfica que aparece:
 
 El transistor está FUNCIONANDO!!!
 
+### Formato de fabricacion GDS
+
+Para la fabricación de los chips se necesita generar un archivo que contiene la información sobre todas las máscaras que hay que generar para la construcción de las diferentes capas del chip. Uno de los formatos utilizado es el GDS
+
+Desde Magic podemos generar el archivo de fabricación muy fácilmente con el comando `gds write`
+
+Como ejemplo vamos a exportar el mosfet_n. Una vez cargado en Magic, ejecutamos `gds write mosfet_n.gds`
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-20_05-magic-tutorial-mosfet-n-gds.png)  
+
+Se nos genera el fichero `mosfet_n.gds`. ¡Listos para fabricar!
+
+## Herramienta klayout
 
 🚧 TODO 🚧 
 
-* Magic: Desplazando capas
 * Mostrar transistor en 3D!
-* Formato GDS!
 * Tutorial magic: https://www.youtube.com/watch?v=D32woicgdRk
 
 
