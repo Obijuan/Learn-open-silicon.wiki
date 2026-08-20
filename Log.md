@@ -754,6 +754,11 @@ Este es el modelo 3D de lo que llevamos hasta ahora
 #### Conexión con el drenador
 
 Es la misma que con la fuente. Hay que colocar una vía `ndcontact`, la capa `locali`, la vía `viali` y la capa `metal1`
+Con la tecla `s` comprobamos que todas las capas del drenador están conectadas
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_31-magic-tutorial-mosfet-n-drain-1.png)  
+
+Así es como queda el diseño final del mosfet, con la rejilla activada:
 
 🚧 TODO 🚧 
 * Conexion con el drenador
