@@ -828,7 +828,12 @@ cap "GATE" "SOURCE" 71.4165
 cap "DRAIN" "SOURCE" 24.8075
 device msubckt sky130_fd_pr__nfet_01v8 100 0 101 1 l=40 w=120 "VSUBS" "GATE" 80 0 "SOURCE" 120 12000,440 "DRAIN" 120 12000,440
 ```
-El siguiente paso es ejecutar el comando `ext2spice lvs` para convertilo el fichero anterior al formato de spice. 
+El siguiente paso es ejecutar estos comandos para convertir el fichero anterior al formato de spice. 
+
+```bash
+ext2spice lvs
+ext2spice
+``` 
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-20_02-magic-tutorial-mosfet-n-sim2.png)  
 
@@ -843,7 +848,72 @@ X0 DRAIN GATE SOURCE VSUBS sky130_fd_pr__nfet_01v8 ad=0.3 pd=2.2 as=0.3 ps=2.2 w
 ```
 Se ha creado un subcircuito de spice que tiene como parámetros los 4 puertos que se han definido: `SOURCE`, `DRAIN`, `GATE` y `VSUBS`
 
+Para comprobar el MOSFET N hay que hacer **bancos de pruebas** en spice que sitúen las tensiones correspondientes y saquen las gráficas. Vamos a realizar 2 pruebas, una para medir la corriente que atraviesa el mosfet, y la otra para sacar las familias de curvas características. En ambos circuito hay que indicar **la ruta** de la **libreria spice** (sky130.lib.spice) para la tecnología **sky130**. En mi caso está instalada en el directorio `/.ciel/sky130A/libs.tech/ngspice`
 
+* **test_mosfet_n.spice**: Comprobación de la corriente que atraviesa el transistor
+
+```spice
+* Testbench para simular el transistor NMOS
+.include "mosfet_n.spice"
+
+* Ruta al modelo del PDK Sky130
+.lib "/home/obijuan/.ciel/sky130A/libs.tech/ngspice/sky130.lib.spice" tt
+
+* ----------------------------------------------------------
+* -- Instanciar el MOSFET N
+* -- El orden de los parametros debe ser el mismo indicado
+* -- en el fichero mosfet_n.spice
+* -----------------------------------------------------------
+X1  SOURCE  GATE  VSUBS DRAIN  mosfet_n
+
+* Tensiones aplicadas al transistor
+Vss SOURCE 0 DC 0V
+Vds DRAIN  0 DC 1.8V
+Vgs GATE   0 DC 0V
+Vsub VSUBS 0 DC 0V
+
+* Variar Vgs desde 0V hasta 1.8V en pasos de 10mV
+.dc Vgs 0 1.8 0.01
+
+.control
+run
+* Mostrar la gráfica de la corriente que circula por el 
+* transistor en funcion de la tension que llega por la puerta
+plot -i(Vds)
+.endc
+
+.end
+```
+
+Hay que ejecutar el comando `ngspice test_mosfet_n.spice`
+
+```bash
+obijuan@JANEL:~/Develop/Learn-open-silicon/wiki/Log/examples/mosfet_n$ ngspice test_mosfet_n.spice 
+******
+** ngspice-42 : Circuit level simulation program
+** Compiled with KLU Direct Linear Solver
+** The U. C. Berkeley CAD Group
+** Copyright 1985-1994, Regents of the University of California.
+** Copyright 2001-2023, The ngspice team.
+** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html
+** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html
+** Creation Date: Sun Mar 31 20:15:14 UTC 2024
+******
+
+Note: No compatibility mode selected!
+
+
+Circuit: * testbench para simular el transistor nmos
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 181
+ngspice 1 ->
+```
+
+Esta es la gráfica que aparece:
 
 
 
