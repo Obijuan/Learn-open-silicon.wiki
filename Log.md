@@ -917,6 +917,73 @@ Esta es la gráfica que aparece:
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-20_03-magic-tutorial-mosfet-n-sim3.png)  
 
+* **test_mosfet_n2.spice**: Familia de curvas I-V 
+
+```spice
+* Testbench para obtener la familia de curvas I-V (Id vs Vds) para varios Vgs
+.include "mosfet_n.spice"
+
+* Ruta al PDK de Sky130
+.lib "/home/obijuan/.ciel/sky130A/libs.tech/ngspice/sky130.lib.spice" tt
+
+* ----------------------------------------------------------
+* -- Instanciar el MOSFET N
+* -- El orden de los parametros debe ser el mismo indicado
+* -- en el fichero mosfet_n.spice
+* -----------------------------------------------------------
+X1  SOURCE  GATE  VSUBS DRAIN  mosfet_n
+
+* Tensiones aplicadas al transistor
+Vss  SOURCE 0 DC 0V
+Vds  DRAIN  0 DC 0V
+Vgs  GATE   0 DC 0V
+Vsub VSUBS 0 DC 0V
+
+* Barrido anidado DC:
+* 1. Barrido principal: Variar Vds de 0V a 1.8V (pasos de 10mV)
+* 2. Barrido secundario: Variar Vgs de 0.6V a 1.8V en pasos de 0.3V
+.dc Vds 0 1.8 0.01 Vgs 0.6 1.8 0.3
+
+.control
+run
+* Dibujar la corriente de drenador para cada curva de Vgs
+plot -i(Vds) xlabel "Vds [V]" ylabel "Id [A]" title "Familia de Curvas Id vs Vds (Parametrizado por Vgs)"
+.endc
+
+.end
+```
+Hay que ejecutar el comando `ngspice test_mosfet_n2.spice`
+
+```bash
+obijuan@JANEL:~/Develop/Learn-open-silicon/wiki/Log/examples/mosfet_n$ ngspice test_mosfet_n2.spice 
+******
+** ngspice-42 : Circuit level simulation program
+** Compiled with KLU Direct Linear Solver
+** The U. C. Berkeley CAD Group
+** Copyright 1985-1994, Regents of the University of California.
+** Copyright 2001-2023, The ngspice team.
+** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html
+** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html
+** Creation Date: Sun Mar 31 20:15:14 UTC 2024
+******
+
+Note: No compatibility mode selected!
+
+
+Circuit: * testbench para obtener la familia de curvas i-v (id vs vds) para varios vgs
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 905
+ngspice 1 -> 
+```
+
+Esta es la gráfica que aparece:
+
+
+
 🚧 TODO 🚧 
 
 * Simulacion del transistor!
