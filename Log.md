@@ -1000,6 +1000,18 @@ Se nos genera el fichero `mosfet_n.gds`. ¡Listos para fabricar!
 
 ## Herramienta klayout
 
+Para visualizar los archivos GDS podemos utilizar la herramienta [Klayout](https://www.klayout.de/). Para instalarlo en Ubuntu hay que descargar el fichero `.deb` desde aquí: https://www.klayout.de/build.html
+
+Yo he bajado la versión 0.30.10. Se instala con `sudo apt install klayout_0.30.10-1_amd64.deb`. Luego hay que ejecutar `sudo apt --fix-broken install` para que se instalen todas las dependencias
+
+Esto es lo que aparece una vez arrancado:
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-20_06-klayout1.png)  
+
+Vamos a visualizar el fichero `mosfet_n.gds` generado anteriormente. Pinchamos en **File/Open** y seleccionamos el fichero
+
+
+
 🚧 TODO 🚧 
 
 * Mostrar transistor en 3D!
