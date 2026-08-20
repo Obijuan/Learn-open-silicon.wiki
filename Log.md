@@ -1042,6 +1042,10 @@ Cuando se termina, pinchamos en **Close**
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-20_13-klayout8.png)  
 
+En el siguiente diálogo que aparece pinchamos en **YES**
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-20_14-klayout9.png)  
+
 🚧 TODO 🚧 
 
 * Mostrar transistor en 3D!
