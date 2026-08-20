@@ -760,6 +760,12 @@ Con la tecla `s` comprobamos que todas las capas del drenador están conectadas
 
 Así es como queda el diseño final del mosfet, con la rejilla activada:
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_32-magic-tutorial-mosfet-n-drain-2.png)  
+
+Y este es el diseño final sin la rejilla
+
+
+
 🚧 TODO 🚧 
 * Conexion con el drenador
 * diseño final mosfet-n!
