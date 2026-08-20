@@ -770,9 +770,41 @@ Y este es el modelo 3D final
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_34-magic-tutorial-mosfet-n.svg)  
 
+# Jueves, 20-Agosto-2026
+
+## Mini-tutorial Magic
+
+### Nuestro primer MOSFET-N
+
+#### Simulando el MOSFET-N
+
+Una vez que tenemos diseñado el MOSFET-N, el siguiente paso es simularlo en **spice**. He instalado **ngspic** utilizando el comando:
+
+```bash
+sudo apt install ngspice
+```
+
+La versión instalada es:
+
+```bash
+obijuan@JANEL:~$ ngspice --version
+******
+** ngspice-42 : Circuit level simulation program
+** Compiled with KLU Direct Linear Solver
+** The U. C. Berkeley CAD Group
+** Copyright 1985-1994, Regents of the University of California.
+** Copyright 2001-2023, The ngspice team.
+** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html
+** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html
+** Creation Date: Sun Mar 31 20:15:14 UTC 2024
+******
+obijuan@JANEL:~$
+```
+
 🚧 TODO 🚧 
-* Magic: Desplazando capas
+
 * Simulacion del transistor!
+* Magic: Desplazando capas
 * Mostrar transistor en 3D!
 * Formato GDS!
 * Tutorial magic: https://www.youtube.com/watch?v=D32woicgdRk
