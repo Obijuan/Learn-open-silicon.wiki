@@ -1014,6 +1014,7 @@ Vamos a visualizar el fichero `mosfet_n.gds` generado anteriormente. Pinchamos e
 
 Lo interesante de esta herramienta es que **también puede abrir los ficheros de Magic**. Abrimos el fichero `mosfet_n.mag` para comprobarlo:
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-20_08-klayout3.png)  
 
 
 🚧 TODO 🚧 
