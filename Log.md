@@ -1010,7 +1010,7 @@ Esto es lo que aparece una vez arrancado:
 
 Vamos a visualizar el fichero `mosfet_n.gds` generado anteriormente. Pinchamos en **File/Open** y seleccionamos el fichero
 
-
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-20_07-klayout2.png)  
 
 🚧 TODO 🚧 
 
