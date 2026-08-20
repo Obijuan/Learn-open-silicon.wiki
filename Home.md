@@ -846,6 +846,7 @@ Mediante este mecanismos, el biestable D sólo captura un valor en un instante m
 
 Para la implementación de un biestable D se necesitan un total de **26 MOSFETS**. 12 por cada Latch (24), y 2 más por el inversor (26). De todos ellos, la mitad son MOSFET-N y la otra mitad MOSFET-P
 
+# Diseño de chips
 
 🚧 TODO 🚧  
 * Diseño de chips: Layout
