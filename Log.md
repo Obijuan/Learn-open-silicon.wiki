@@ -1054,6 +1054,10 @@ Desplegamos donde pone **Technology sky130**
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-20_16-klayout11.png)  
 
+Hacemos **doble click** en **Sky130 - D25 View**. Se nos abre un script en la pestaña **sky130**. Pinchamos en **Run script from the current tab**
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-20_17-klayout12.png)  
+
 
 
 🚧 TODO 🚧 
