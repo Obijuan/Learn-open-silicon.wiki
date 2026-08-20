@@ -915,7 +915,7 @@ ngspice 1 ->
 
 Esta es la gráfica que aparece:
 
-
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-20_03-magic-tutorial-mosfet-n-sim3.png)  
 
 🚧 TODO 🚧 
 
