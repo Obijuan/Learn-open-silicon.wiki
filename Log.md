@@ -1026,6 +1026,10 @@ Entrar en el menú en **Tools/Manage packages**
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-20_09-klayout4.png)  
 
+Buscar `sky130`. De los paquetes que aparecen, seleccionar **Efabless sky130** y pinchar en **Apply**
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-20_10-klayout5.png)  
+
 🚧 TODO 🚧 
 
 * Mostrar transistor en 3D!
