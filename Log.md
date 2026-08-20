@@ -841,7 +841,7 @@ Se genera el fichero `mosfet_n.spice`, cuyo contenido es el siguiente:
 X0 DRAIN GATE SOURCE VSUBS sky130_fd_pr__nfet_01v8 ad=0.3 pd=2.2 as=0.3 ps=2.2 w=0.6 l=0.2
 .ends
 ```
-
+Se ha creado un subcircuito de spice que tiene como parámetros los 4 puertos que se han definido: `SOURCE`, `DRAIN`, `GATE` y `VSUBS`
 
 
 
