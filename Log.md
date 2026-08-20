@@ -1058,11 +1058,11 @@ Hacemos **doble click** en **Sky130 - D25 View**. Se nos abre un script en la pe
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-20_17-klayout12.png)  
 
+Y se nos abre la venta 3D!!. Con el ratón y los deslizanste superiores ajustamos la vista a lo que nos interese
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-20_18-klayout13.png)  
 
 🚧 TODO 🚧 
-
-* Mostrar transistor en 3D!
 * Tutorial magic: https://www.youtube.com/watch?v=D32woicgdRk
 
 
