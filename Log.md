@@ -828,6 +828,21 @@ cap "GATE" "SOURCE" 71.4165
 cap "DRAIN" "SOURCE" 24.8075
 device msubckt sky130_fd_pr__nfet_01v8 100 0 101 1 l=40 w=120 "VSUBS" "GATE" 80 0 "SOURCE" 120 12000,440 "DRAIN" 120 12000,440
 ```
+El siguiente paso es ejecutar el comando `ext2spice lvs` para convertilo el fichero anterior al formato de spice. 
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-20_02-magic-tutorial-mosfet-n-sim2.png)  
+
+Se genera el fichero `mosfet_n.spice`, cuyo contenido es el siguiente:
+
+```spice
+* NGSPICE file created from mosfet_n.ext - technology: sky130A
+
+.subckt mosfet_n SOURCE GATE VSUBS DRAIN
+X0 DRAIN GATE SOURCE VSUBS sky130_fd_pr__nfet_01v8 ad=0.3 pd=2.2 as=0.3 ps=2.2 w=0.6 l=0.2
+.ends
+```
+
+
 
 
 
