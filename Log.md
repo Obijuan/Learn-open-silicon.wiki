@@ -1046,6 +1046,10 @@ En el siguiente diálogo que aparece pinchamos en **YES**
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-20_14-klayout9.png)  
 
+Ahora vamos a la opción **Tools/2.5d View/New 2.5d script**
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-20_15-klayout10.png)  
+
 🚧 TODO 🚧 
 
 * Mostrar transistor en 3D!
