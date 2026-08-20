@@ -1012,6 +1012,10 @@ Vamos a visualizar el fichero `mosfet_n.gds` generado anteriormente. Pinchamos e
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-20_07-klayout2.png)  
 
+Lo interesante de esta herramienta es que **también puede abrir los ficheros de Magic**. Abrimos el fichero `mosfet_n.mag` para comprobarlo:
+
+
+
 🚧 TODO 🚧 
 
 * Mostrar transistor en 3D!
