@@ -751,6 +751,10 @@ Este es el modelo 3D de lo que llevamos hasta ahora
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_30-magic-tutorial-mosfet-n-subs-3D.svg)  
 
+#### Conexión con el drenador
+
+Es la misma que con la fuente. Hay que colocar una vía `ndcontact`, la capa `locali`, la vía `viali` y la capa `metal1`
+
 🚧 TODO 🚧 
 * Conexion con el drenador
 * diseño final mosfet-n!
