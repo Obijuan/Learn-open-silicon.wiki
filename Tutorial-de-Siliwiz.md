@@ -38,6 +38,10 @@ Todo lo que se dibuja en el layout son **rectángulos**, por lo que el proceso s
 
 Para ver la altura del sustrato vamos a visualizar la **sección transversal**. Pinchamos en el botón que pone **CROSS SECTION & DRC**
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/06-sustrato-3.png)
+
+En la parte de la derecha vemos la **sección transversal** donde podemos ver la altura del sustrato. La parte superior del plano de corte se muestra en la izquierda, y se puede mover hacia arriba y abajo con la barra deslizadora que separa ambos paneles  
+
 🚧 TODO 🚧  
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
 * https://tinytapeout.com/siliwiz/resistors/
