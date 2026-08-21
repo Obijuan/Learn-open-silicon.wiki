@@ -2,6 +2,7 @@
 * [Introducción](#introducci%C3%B3n)  
 * [Configuración inicial](#configuraci%C3%B3n-inicial)  
 * [Colocando el sustrato](#colocando-el-sustrato)  
+* [Silicio tipo N](#silicio-tipo-n)  
 
 # Introducción
 
