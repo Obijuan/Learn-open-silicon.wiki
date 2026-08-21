@@ -877,7 +877,7 @@ Su objetivo principal fue romper las barreras de entrada al diseño de microelec
 
 * https://skywater-pdk.readthedocs.io/en/main/
 * https://tinytapeout.com/siliwiz/resistors/
-
+* https://analogicus.com/aic2025/2025/01/01/Sky130nm-tutorial.html
 
 🚧 TODO 🚧  
 * Diseño de chips: Layout
