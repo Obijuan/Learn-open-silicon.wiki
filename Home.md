@@ -860,11 +860,19 @@ Es el fabricante el que proporciona todas las **reglas de diseño**, tamaños, a
 
 Puedes encontrar más información (en inglés) sobre el [concepto de PDK](https://www.zerotoasiccourse.com/terminology/pdk/) en la web del curso [Zero to Asic](https://www.zerotoasiccourse.com/) de Matthew Venn
 
-Por tanto, para fabricar un chip, lo primero es tener acceso al **PDK del fabricante**. Y aquí es donde surge el problema. El fabricante considera esta información como **confidencial** y hace firmar un acuerdo de confidencialidad con los usuarios. Además, el PDK incluye librerías softare con licencias privativas. Por ello no es posible compartir los diseños ni distribuir la información
+Por tanto, para fabricar un chip, lo primero es tener acceso al **PDK del fabricante**. Y aquí es donde surge el problema. El fabricante considera esta información como **confidencial** y hace firmar un acuerdo de confidencialidad con los usuarios. Además, el PDK incluye librerías softare con licencias privativas. Por ello no es posible compartir los diseños ni distribuir la información...
 
-## Skywater 130nm
+Hasta que nacieron los **PDKs libres!**
+
+### Skywater 130nm
 
 
+
+🚧 TODO 🚧  
+
+La iniciativa SkyWater 130nm (sky130) nació en mayo de 2020 de la colaboración entre Google, la fundición estadounidense SkyWater Technology y efabless. Marcó un hito histórico al convertirse en el primer PDK industrial liberado bajo una licencia de código abierto (Apache 2.0).
+
+Su objetivo principal fue romper las barreras de entrada al diseño de microelectrónica, eliminando los acuerdos de confidencialidad (NDA) y permitiendo a investigadores, estudiantes y desarrolladores independientes diseñar y fabricar silicio personalizado de forma transparente.
 
 
 
