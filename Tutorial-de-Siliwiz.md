@@ -136,9 +136,10 @@ A continuación el **contacto metálico**
 
 Y por último ponemos la **etiqueta** para conectarlo a `vss`
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/23-vsubs-4.png)  
 
+¡¡Ya tenemos el MOSFET finalizado!!
 
-🚧 TODO 🚧  
 
 🚧 TODO 🚧  
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
