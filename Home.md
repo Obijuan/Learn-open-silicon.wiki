@@ -877,13 +877,34 @@ Toda la información del **PDK sky130** está disponible en estos enlaces:
 * [Documentación](https://skywater-pdk.readthedocs.io/en/main/)
 * [Repositorio en Github](https://github.com/google/skywater-pdk)
 
+En esta figura se resumen los **parámetros** más importantes de **Sky130**, así como los diferentes **niveles** de capas y las **vías** de interconexión entre capas
+
+🚧 TODO 🚧  
+
 ## Diseño a Bajo nivel
 
 ¿Cómo se diseña al más bajo nivel? Es decir, ¿cómo se diseñan los chips de la forma más cercana a la realidad? La labor del diseñador es **definir los transistores**, dimensionando y posicionando sus diferentes zonas, y realizar la **interconexión** de todos ellos. Esta parte del diseño, que típicamente se hace **gráficamente** se denomina **el Layout**. Lo podríamos traducir como el **plano del trazado**
 
+🚧 TODO 🚧  
+* Layout de un MOSFET N en Magic
+
 Este **layout** se encuentra en uno o más archivos. El diseñador los crea utilizando **herramientas EDA** para chips. Una de las más antiguas y conocidas es [Magic VLSI](https://opencircuitdesign.com/magic/). Antiguamente este proceso se creaba mediante **dibujos físicos**. El diseñador lo dibujaba en papel
 
-A partir del **Layout** se obtiene el **Fichero de fabricación** que típicamente está en el **formato GDS**
+A partir del **Layout** se obtiene el **Fichero de fabricación** que típicamente está en el formato [GDS](https://en.wikipedia.org/wiki/GDSII)**. Este fichero contiene toda la información necesaria para construir todas las capas del chips. Es el archivo que lee la máquina de construcción de chips
+
+Además, el Layout lo podemos **simular** para comprobar que funciona adecuadamente, antes de su fabricación, y también lo podemos renderizar en 3D para ver la estructura interna del chip
+
+🚧 TODO 🚧  
+* Renderizado 3D de un fichero GDS
+
+El Layout se diseña con diferentes herramientas. Nosotros vamos a usar 2 diferentes, para tener intuición
+
+### Layout en Siliwiz
+🚧 TODO 🚧  
+
+### Layout en Magic
+🚧 TODO 🚧 
+
 
 🚧 TODO 🚧  
 * https://tinytapeout.com/siliwiz/resistors/
