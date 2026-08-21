@@ -913,7 +913,6 @@ El Layout se diseña con diferentes herramientas. Nosotros vamos a usar 2 difere
 
 
 🚧 TODO 🚧  
-* https://tinytapeout.com/siliwiz/resistors/
 * https://analogicus.com/aic2025/2025/01/01/Sky130nm-tutorial.html
 
 🚧 TODO 🚧  
