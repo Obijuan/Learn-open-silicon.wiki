@@ -122,6 +122,8 @@ Repetimos el mismo proceso para el drenador y la puerta. Así es como queda
 
 # Conexión del sustrato a vss
 
+Para terminar el transistor, hay que conectar el **sustrato p** a la tensión `vss`, es decir, a gnd. Para realizar esta conexión primero hay que colocar una zona **p tap**. Pinchamos en la capa **p tap** y la colocamos
+
 🚧 TODO 🚧  
 
 🚧 TODO 🚧  
