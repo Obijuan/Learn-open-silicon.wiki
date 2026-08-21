@@ -876,7 +876,7 @@ La iniciativa SkyWater 130nm (sky130) nació en mayo de 2020 de la colaboración
 Su objetivo principal fue romper las barreras de entrada al diseño de microelectrónica, eliminando los acuerdos de confidencialidad (NDA) y permitiendo a investigadores, estudiantes y desarrolladores independientes diseñar y fabricar silicio personalizado de forma transparente.
 
 * https://skywater-pdk.readthedocs.io/en/main/
-
+* https://tinytapeout.com/siliwiz/resistors/
 
 
 🚧 TODO 🚧  
