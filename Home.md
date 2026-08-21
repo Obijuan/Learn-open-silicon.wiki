@@ -862,6 +862,11 @@ Puedes encontrar más información (en inglés) sobre el [concepto de PDK](https
 
 Por tanto, para fabricar un chip, lo primero es tener acceso al **PDK del fabricante**. Y aquí es donde surge el problema. El fabricante considera esta información como **confidencial** y hace firmar un acuerdo de confidencialidad con los usuarios. Además, el PDK incluye librerías softare con licencias privativas. Por ello no es posible compartir los diseños ni distribuir la información
 
+## Skywater 130nm
+
+
+
+
 
 
 🚧 TODO 🚧  
