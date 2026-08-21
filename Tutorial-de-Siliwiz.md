@@ -28,6 +28,9 @@ Aparece un panel en blanco, que es donde vamos a crear nuestro diseño. ¡Estamo
 
 El chips está situado sobre una capa de Silicio tipo P, que llamamos **sustrato**. Para colocarlo pinchamos en la parte izquierda donde pone **p sustrate**
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/04-sustrato-1.png)  
+
+
 
 
 🚧 TODO 🚧  
