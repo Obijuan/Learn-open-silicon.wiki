@@ -128,6 +128,10 @@ Para terminar el transistor, hay que conectar el **sustrato p** a la tensión `v
 
 Ahora colocamos la vía
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/21-vsubs-2.png)  
+
+
+
 🚧 TODO 🚧  
 
 🚧 TODO 🚧  
