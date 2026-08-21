@@ -117,6 +117,7 @@ Vemos que aparece el texto **vss** en la fuente
 
 Repetimos el mismo proceso para el drenador y la puerta. Así es como queda
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/19-etiquetas-4.png)  
 
 
 🚧 TODO 🚧  
