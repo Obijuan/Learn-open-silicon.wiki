@@ -68,6 +68,10 @@ Para crear la puerta utilizamos el **polisilicio**. Seleccionamos la capa **poly
 
 En la sección vemos cómo ahora la herramienta separa la Zona N en dos, una para la **fuente** y otra para el **drenador**. Debajo del polisicio no aparece nada en la sección, pero ahí está situado el **óxido de silicio**
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/11-polisilicio-1.png)  
+
+También observamos que NO HAY ERRORES DRC. Es decir, que no se están violando las **reglas de diseño** (Tamaños, distancias mínimas, etc...)
+
 🚧 TODO 🚧  
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
 * https://tinytapeout.com/siliwiz/resistors/
