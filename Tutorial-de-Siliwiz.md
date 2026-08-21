@@ -20,7 +20,9 @@ Lo primero que hacemos es partir de un diseño en blanco. Para ello pinchamos en
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/02-config-ini-1.png)  
 
+Aparece un panel en blanco, que es donde vamos a crear nuestro diseño. ¡Estamos listos para empezar!
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/03-config-ini-2.png)  
 
 🚧 TODO 🚧  
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
