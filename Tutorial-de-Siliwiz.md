@@ -10,6 +10,8 @@ En este tutorial vamos a ver cómo diseñar el **layout** de un transistor MOSFE
 
 Esto es lo que aparece cuando entramos en la herramienta
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/01-web-ini.png)  
+
 # 
 
 🚧 TODO 🚧  
