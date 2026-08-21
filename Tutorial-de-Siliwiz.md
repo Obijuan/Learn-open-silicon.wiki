@@ -5,6 +5,7 @@
 * [Silicio tipo N](#silicio-tipo-n)  
 * [Colocando el polisilicio](#colocando-el-polisilicio)  
 * [Colocando las vías](#colocando-las-v%C3%ADas)  
+* [Colocando los contactos metálicos](#colocando-los-contactos-met%C3%A1licos)  
 
 # Introducción
 
