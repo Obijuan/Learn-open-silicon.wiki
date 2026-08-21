@@ -857,6 +857,8 @@ Hemos visto cómo los chips se construyen a partir de **capas**, unas encima de 
 
 Es el fabricante el que proporciona todas las **reglas de diseño**, tamaños, archivos y modelos necesarios para que un **diseñador** pueda **fabricar** su chip. Es lo que se conoce con el nombre de [PDK](https://en.wikipedia.org/wiki/Process_design_kit) (Process Design Kit), que se puedo traducir como Paquete de diseño de proceso
 
+Por ello, para fabricar un chip, lo primero es tener acceso al **PDK del fabricante**
+
 🚧 TODO 🚧  
 * Diseño de chips: Layout
   * Siliwiz
