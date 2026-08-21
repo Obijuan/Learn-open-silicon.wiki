@@ -873,7 +873,9 @@ En el 2020 surgió la **iniciativa SkyWater 130nm**, fomentada por Google, el fa
 
 Gracias a esto, estudiantes, investigadores, ingenieros y cualquier persona interesada **tenemos acceso a la tecnología de creación de chips**, y podemos **diseñar nuestros propios chips!!** Y lo más importante, podemos **compartirlos** con la comunidad para que otros aprendan y construyan chips más avanzados a partir de este conocimiento
 
-Toda la documentación del **PDK sky130** está disponible en este enlace: https://skywater-pdk.readthedocs.io/en/main/
+Toda la información del **PDK sky130** está disponible en estos enlaces:
+* [Documentación](https://skywater-pdk.readthedocs.io/en/main/)
+* [Repositorio en Github](https://github.com/google/skywater-pdk)
 
 🚧 TODO 🚧  
 * https://tinytapeout.com/siliwiz/resistors/
