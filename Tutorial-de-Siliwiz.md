@@ -101,8 +101,7 @@ No hay errores de DRC. Comprobamos que el contacto metálico de la puerta tambi�
 
 # Colocando las etiquetas
 
-Lo siguiente es **identificar** los contactos asignándoles un **nombre** a través de una **etiqueta**. Vamos a colocar las etiquetas para los tres contactos: **SOURCE**, **DRAIN** y **GATE**
-
+Lo siguiente es **identificar** los contactos asignándoles un **nombre** a través de una **etiqueta**. Vamos a colocar las etiquetas para establecer las conexiones con las alimentaciones. Así, asignaremos la fuente a **vss** (0v), el drenador a **vdd** (1.8v) y la puerta a **in**. La etiqueta **in** es la que utilizaremos para introducir la tensión de entrada para simular el MOSFET N
 
 🚧 TODO 🚧  
 
