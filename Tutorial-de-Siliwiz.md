@@ -143,6 +143,10 @@ Y por último ponemos la **etiqueta** para conectarlo a `vss`
 
 # Simulando el mosfet
 
+Vamos a simular el MOSFET. Pinchamos en el botón que pone **SIMULATION**
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/24-sim-1.png)  
+
 🚧 TODO 🚧  
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
 * https://tinytapeout.com/siliwiz/resistors/
