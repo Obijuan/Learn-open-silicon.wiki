@@ -101,6 +101,9 @@ No hay errores de DRC. Comprobamos que el contacto metálico de la puerta tambi�
 
 # Colocando las etiquetas
 
+Lo siguiente es **identificar** los contactos asignándoles un **nombre** a través de una **etiqueta**. Vamos a colocar las etiquetas para los tres contactos: **SOURCE**, **DRAIN** y **GATE**
+
+
 🚧 TODO 🚧  
 
 🚧 TODO 🚧  
