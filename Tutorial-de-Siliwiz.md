@@ -51,6 +51,10 @@ Lo siguiente es crear la zona de **silicio tipo N** que luego se convertirá en 
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/07-zona-N-1.png)  
 
+Seleccionamos la esquina superior izquierda de la zona N con el **botón izquierdo** del ratón y arrastramos hacia la esquina inferior derecha. Aparece la zona N de color azul
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/08-zona-N-2.png)  
+
 🚧 TODO 🚧  
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
 * https://tinytapeout.com/siliwiz/resistors/
