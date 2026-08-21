@@ -124,6 +124,10 @@ Repetimos el mismo proceso para el drenador y la puerta. Así es como queda
 
 Para terminar el transistor, hay que conectar el **sustrato p** a la tensión `vss`, es decir, a gnd. Para realizar esta conexión primero hay que colocar una zona **p tap**. Pinchamos en la capa **p tap** y la colocamos
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/20-vsubs-1.png)  
+
+Ahora colocamos la vía
+
 🚧 TODO 🚧  
 
 🚧 TODO 🚧  
