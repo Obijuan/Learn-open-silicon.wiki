@@ -85,7 +85,7 @@ Para colocar las vías pinchamos en la capa **metal1 via** y las colocamos en co
 
 Si movemos la sección hacia la puerta, podemos ver la tercera vía ahí, y cómo está en contacto con el polisilicio
 
-![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/12-polisilicio-2.png)  
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/13-polisilicio-3.png)  
 
 🚧 TODO 🚧  
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
