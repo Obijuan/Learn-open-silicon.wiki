@@ -1064,6 +1064,8 @@ Y se nos abre la venta 3D!!. Con el ratón y los deslizanste superiores ajustamo
 
 🚧 TODO 🚧 
 * Tutorial magic: https://www.youtube.com/watch?v=D32woicgdRk
+* https://www.zerotoasiccourse.com/post/3drendering/
+
 
 
 
