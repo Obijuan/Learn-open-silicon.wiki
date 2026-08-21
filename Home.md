@@ -879,7 +879,8 @@ Toda la información del **PDK sky130** está disponible en estos enlaces:
 
 En esta figura se resumen los **parámetros** más importantes de **Sky130**, así como los diferentes **niveles** de capas y las **vías** de interconexión entre capas
 
-🚧 TODO 🚧  
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/103-pdk-sky130.png)  
+
 
 ## Diseño a Bajo nivel
 
