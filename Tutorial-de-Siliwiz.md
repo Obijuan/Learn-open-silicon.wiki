@@ -87,6 +87,8 @@ Si movemos la sección hacia la puerta, podemos ver la tercera vía ahí, y que 
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/13-polisilicio-3.png)  
 
+# Colocando los contactos metálicos
+
 🚧 TODO 🚧  
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
 * https://tinytapeout.com/siliwiz/resistors/
