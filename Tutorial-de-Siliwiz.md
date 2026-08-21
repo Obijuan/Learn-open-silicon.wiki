@@ -98,6 +98,7 @@ No hay errores de DRC. Comprobamos que el contacto metálico de la puerta tambi�
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/15-contactos-2.png)  
 
+# Colocando las etiquetas
 
 🚧 TODO 🚧  
 
