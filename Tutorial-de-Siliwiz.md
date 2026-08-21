@@ -90,6 +90,17 @@ Si movemos la sección hacia la puerta, podemos ver la tercera vía ahí, y que 
 
 # Colocando los contactos metálicos
 
+Encima de las vías colocamos los **contactos metálicos**. Seleccionamos la capa **metal1** y colocamos rectángulos sobre las vías
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/14-contactos-1.png)  
+
+No hay errores de DRC. Comprobamos que el contacto metálico de la puerta también está en contacto con su vía
+
+
+
+🚧 TODO 🚧  
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/14-contactos-1.png)  
+
 🚧 TODO 🚧  
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
 * https://tinytapeout.com/siliwiz/resistors/
