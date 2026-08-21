@@ -63,5 +63,9 @@ Movemos la barra de deslizamiento hacia abajo para atravesar la zona N. En la se
 # Colocando el polisilicio
 
 🚧 TODO 🚧  
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/10-zona-N-4.png)  
+
+🚧 TODO 🚧  
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
 * https://tinytapeout.com/siliwiz/resistors/
