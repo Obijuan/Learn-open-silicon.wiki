@@ -4,6 +4,7 @@
 * [Colocando el sustrato](#colocando-el-sustrato)  
 * [Silicio tipo N](#silicio-tipo-n)  
 * [Colocando el polisilicio](#colocando-el-polisilicio)  
+* [Colocando las vías](#colocando-las-v%C3%ADas)  
 
 # Introducción
 
