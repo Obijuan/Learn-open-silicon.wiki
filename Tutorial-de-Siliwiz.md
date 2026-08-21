@@ -72,6 +72,15 @@ En la sección vemos cómo ahora la herramienta separa la Zona N en dos, una par
 
 También observamos que NO HAY ERRORES DRC. Es decir, que no se están violando las **reglas de diseño** (Tamaños, distancias mínimas, etc...)
 
+¡El transistor ya está listo! Ahora tenemos que sacar sus terminales (Fuente, drenador y puerta) hacia los contactos metálicos para llevarlos al exterior
+
+# Colocando las vías
+
+Para realizar la conexión con el exterior primero hay que colocar las **vías**, que nos une la zona actual con la capa superior por donde estará el metal
+
+Para colocar las vías pinchamos en la capa **metal1 via** y las colocamos en contacto con las dos zonas N (Fuente y drenador) y el polisilicio (Puerta)
+
+
 🚧 TODO 🚧  
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
 * https://tinytapeout.com/siliwiz/resistors/
