@@ -34,6 +34,9 @@ Pinchamos con el **botón izquierdo** del ratón en la **esquina superior izquie
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/05-sustrato-2.png)  
 
+Todo lo que se dibuja en el layout son **rectángulos**, por lo que el proceso siempre es el mismo. Lo que vemos es **la vista superior** del diseño (la planta). Sabemos que es el sustrato porque tiene un relleno de rayas oblicuas amarillas y blancas
+
+Para ver la altura del sustrato vamos a visualizar la **sección transversal**. Pinchamos en el botón que pone **CROSS SECTION & DRC**
 
 🚧 TODO 🚧  
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
