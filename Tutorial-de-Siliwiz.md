@@ -107,6 +107,10 @@ Primero vamos a conectar **la fuente**. Pinchamos con el **botón izquierdo** de
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/16-etiquetas-1.png)  
 
+Aparece un diálogo donde escribimos `vss` y pinchamos en OK
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/17-etiquetas-2.png)  
+
 🚧 TODO 🚧  
 
 🚧 TODO 🚧  
