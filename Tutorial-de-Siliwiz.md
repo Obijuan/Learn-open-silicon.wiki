@@ -1,5 +1,6 @@
 # Contenido
 * [Introducción](#introducci%C3%B3n)  
+* [Configuración inicial](#configuraci%C3%B3n-inicial)  
 
 # Introducción
 
