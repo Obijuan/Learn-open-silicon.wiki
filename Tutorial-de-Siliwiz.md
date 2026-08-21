@@ -132,6 +132,11 @@ Ahora colocamos la **vía**
 
 A continuación el **contacto metálico**
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/22-vsubs-3.png)  
+
+Y por último ponemos la **etiqueta** para conectarlo a `vss`
+
+
 
 🚧 TODO 🚧  
 
