@@ -111,6 +111,14 @@ Aparece un diálogo donde escribimos `vss` y pinchamos en OK
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/17-etiquetas-2.png)  
 
+Vemos que aparece el texto **vss** en la fuente
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/18-etiquetas-3.png)  
+
+Repetimos el mismo proceso para el drenador y la puerta. Así es como queda
+
+
+
 🚧 TODO 🚧  
 
 🚧 TODO 🚧  
