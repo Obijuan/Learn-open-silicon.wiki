@@ -30,7 +30,9 @@ El chips está situado sobre una capa de Silicio tipo P, que llamamos **sustrato
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/04-sustrato-1.png)  
 
+Pinchamos con el **botón izquierdo** del ratón en la **esquina superior izquierda** de la zona donde posicionar el sustrato y **arrastramos** hasta la **esquina inferior derecha**, donde soltamos el botón
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/05-sustrato-2.png)  
 
 
 🚧 TODO 🚧  
