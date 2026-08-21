@@ -867,7 +867,7 @@ Por tanto, para fabricar un chip, lo primero es tener acceso al **PDK del fabric
 
 ### Skywater 130nm
 
-
+Las **tecnologías de fabricación** de chips reciben diferentes nombres, para diferenciarlas y poder ver cómo evolucionan. En los años 2000 exístía la [tecnología de 130nm](https://en.wikipedia.org/wiki/130_nm_process) usada por empresas como IBM, Intel, Texas Instrument...  En el 2020 surgió la **iniciativa SkyWater 130nm**, fomentada por Google, el fabricante de chips [Skywater Techonology](https://www.skywatertechnology.com/) y el fabricante efabless (que ha sido comprado por [Chipfoundry](https://chipfoundry.io/efabless) en el 2026)
 
 🚧 TODO 🚧  
 
@@ -878,7 +878,7 @@ Su objetivo principal fue romper las barreras de entrada al diseño de microelec
 * https://skywater-pdk.readthedocs.io/en/main/
 * https://tinytapeout.com/siliwiz/resistors/
 * https://analogicus.com/aic2025/2025/01/01/Sky130nm-tutorial.html
-* https://en.wikipedia.org/wiki/130_nm_process
+*
 
 🚧 TODO 🚧  
 * Diseño de chips: Layout
