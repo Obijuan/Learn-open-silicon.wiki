@@ -47,6 +47,10 @@ En la parte de la derecha vemos la **sección transversal** donde podemos ver la
 
 # Silicio tipo N
 
+Lo siguiente es crear la zona de **silicio tipo N** que luego se convertirá en la fuente y el drenador del MOSFET N. Pinchamos en la capa **n diffusion**
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/07-zona-N-1.png)  
+
 🚧 TODO 🚧  
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
 * https://tinytapeout.com/siliwiz/resistors/
