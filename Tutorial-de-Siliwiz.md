@@ -157,6 +157,7 @@ Al hacerlo se refresca la gráfica y se pinta la seña de entrada `in`, que es l
 
 Queremos que se dibuje la corriente que atraviesa el drenador. Pinchamos en el botón **+** para añadirla
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/27-sim-4.png)  
 
 
 🚧 TODO 🚧  
