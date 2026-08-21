@@ -886,10 +886,11 @@ En esta figura se resumen los **parámetros** más importantes de **Sky130**, as
 
 ¿Cómo se diseña al más bajo nivel? Es decir, ¿cómo se diseñan los chips de la forma más cercana a la realidad? La labor del diseñador es **definir los transistores**, dimensionando y posicionando sus diferentes zonas, y realizar la **interconexión** de todos ellos. Esta parte del diseño, que típicamente se hace **gráficamente** se denomina **el Layout**. Lo podríamos traducir como el **plano del trazado**
 
-🚧 TODO 🚧  
-* Layout de un MOSFET N en Magic
+Este es un ejemplo del layout de un **mosfet N**, diseñado con **Magic**
 
-Este **layout** se encuentra en uno o más archivos. El diseñador los crea utilizando **herramientas EDA** para chips. Una de las más antiguas y conocidas es [Magic VLSI](https://opencircuitdesign.com/magic/). Antiguamente este proceso se creaba mediante **dibujos físicos**. El diseñador lo dibujaba en papel
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/104-layout-1.png)  
+
+El **layout** se encuentra en uno o más archivos. El diseñador los crea utilizando **herramientas EDA** para chips. Una de las más antiguas y conocidas es [Magic VLSI](https://opencircuitdesign.com/magic/). Antiguamente este proceso se creaba mediante **dibujos físicos**. El diseñador lo dibujaba en papel
 
 A partir del **Layout** se obtiene el **Fichero de fabricación** que típicamente está en el formato [GDS](https://en.wikipedia.org/wiki/GDSII)**. Este fichero contiene toda la información necesaria para construir todas las capas del chips. Es el archivo que lee la máquina de construcción de chips
 
