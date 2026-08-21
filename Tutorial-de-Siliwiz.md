@@ -172,5 +172,10 @@ Comprobamos que cuando la tensión de la puerta es 0, NO hay corriente. Y cuando
 ¡¡El mosfet funciona!!
 
 🚧 TODO 🚧  
+* Modificar ancho de la puerta (canal) y simular
+* Borrar zonas
+* Grabar diseño
+* Cargar diseño
+* Mostrar en 3D
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
 * https://tinytapeout.com/siliwiz/resistors/
