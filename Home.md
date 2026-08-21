@@ -897,10 +897,11 @@ A partir del **Layout** se obtiene el **Fichero de fabricación** que típicamen
 
 Además, el Layout lo podemos **simular** para comprobar que funciona adecuadamente, antes de su fabricación, y también lo podemos renderizar en 3D para ver la estructura interna del chip
 
-🚧 TODO 🚧  
-* Renderizado 3D de un fichero GDS
+Este es un pantallazo del renderizado 3D del fichero GDS generado a partir del layout del MOSFET N anterior. Se ha renderizado con la herramienta **KLayout**
 
-El Layout se diseña con diferentes herramientas. Nosotros vamos a usar 2 diferentes, para tener intuición
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/105-layout-GDS-3D.png)  
+
+El Layout se diseña con diferentes herramientas. Nosotros vamos a usar 2 diferentes, para tener intuición sobre cómo es el proceso
 
 ### Layout en Siliwiz
 🚧 TODO 🚧  
