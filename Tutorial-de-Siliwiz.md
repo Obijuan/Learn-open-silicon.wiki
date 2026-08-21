@@ -3,8 +3,9 @@
 
 # Introducción
 
+[Siliwiz](https://app.siliwiz.com/) es un programa que corre on-line para aprender los **fundamentos del diseño de chips**, desarrollado por 
+
 
 🚧 TODO 🚧  
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
-* [Siliwiz](https://app.siliwiz.com/)  
 * https://tinytapeout.com/siliwiz/resistors/
