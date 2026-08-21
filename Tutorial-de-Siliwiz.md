@@ -3,6 +3,7 @@
 * [Configuración inicial](#configuraci%C3%B3n-inicial)  
 * [Colocando el sustrato](#colocando-el-sustrato)  
 * [Silicio tipo N](#silicio-tipo-n)  
+* [Colocando el polisilicio](#colocando-el-polisilicio)  
 
 # Introducción
 
