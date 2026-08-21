@@ -151,6 +151,9 @@ De momento no aparece ninguna gráfica. Lo que queremos medir es la corriente qu
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/25-sim-2.png)  
 
+Al hacerlo se refresca la gráfica y se pinta la seña de entrada `in`, que es la que se introduce por la puerta. Se trata de una **rampa de tensión** que va desde 0 hasta 5v
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/26-sim-3.png)  
 
 🚧 TODO 🚧  
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
