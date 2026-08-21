@@ -163,7 +163,13 @@ Aparece un panel de entrada donde escribirmos $i(vdd)*-1000$ y pulsamos **OK**. 
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/28-sim-5.png)  
 
+En la gráfica aparece la corriente, en color naranja
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/29-sim-6.png)  
+
+Comprobamos que cuando la tensión de la puerta es 0, NO hay corriente. Y cuando la tensión es de 5v, se tiene la corriente máxima. Es decir, que funciona correcatamente como un interruptor: conduce o no conduce según que la entrada sea `1` ó `0`
+
+¡¡El mosfet funciona!!
 
 🚧 TODO 🚧  
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
