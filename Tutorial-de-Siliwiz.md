@@ -44,6 +44,8 @@ Para ver la altura del sustrato vamos a visualizar la **sección transversal**. 
 
 En la parte de la derecha vemos la **sección transversal** donde podemos ver la altura del sustrato. La parte superior del plano de corte se muestra en la izquierda, y se puede mover hacia arriba y abajo con la barra deslizadora que separa ambos paneles  
 
+# Silicio tipo N
+
 🚧 TODO 🚧  
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
 * https://tinytapeout.com/siliwiz/resistors/
