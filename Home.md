@@ -877,6 +877,14 @@ Toda la información del **PDK sky130** está disponible en estos enlaces:
 * [Documentación](https://skywater-pdk.readthedocs.io/en/main/)
 * [Repositorio en Github](https://github.com/google/skywater-pdk)
 
+## Diseño a Bajo nivel
+
+¿Cómo se diseña al más bajo nivel? Es decir, ¿cómo se diseñan los chips de la forma más cercana a la realidad? La labor del diseñador es **definir los transistores**, dimensionando y posicionando sus diferentes zonas, y realizar la **interconexión** de todos ellos. Esta parte del diseño, que típicamente se hace **gráficamente** se denomina **el Layout**. Lo podríamos traducir como el **plano del trazado**
+
+Este **layout** se encuentra en uno o más archivos. El diseñador los crea utilizando **herramientas EDA** para chips. Una de las más antiguas y conocidas es [Magic VLSI](https://opencircuitdesign.com/magic/). Antiguamente este proceso se creaba mediante **dibujos físicos**. El diseñador lo dibujaba en papel
+
+A partir del **Layout** se obtiene el **Fichero de fabricación** que típicamente está en el **formato GDS**
+
 🚧 TODO 🚧  
 * https://tinytapeout.com/siliwiz/resistors/
 * https://analogicus.com/aic2025/2025/01/01/Sky130nm-tutorial.html
