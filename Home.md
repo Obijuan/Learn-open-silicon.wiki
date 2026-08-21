@@ -867,18 +867,17 @@ Por tanto, para fabricar un chip, lo primero es tener acceso al **PDK del fabric
 
 ### Skywater 130nm
 
-Las **tecnologías de fabricación** de chips reciben diferentes nombres, para diferenciarlas y poder ver cómo evolucionan. En los años 2000 exístía la [tecnología de 130nm](https://en.wikipedia.org/wiki/130_nm_process) usada por empresas como IBM, Intel, Texas Instrument...  En el 2020 surgió la **iniciativa SkyWater 130nm**, fomentada por Google, el fabricante de chips [Skywater Techonology](https://www.skywatertechnology.com/) y el fabricante efabless (que ha sido comprado por [Chipfoundry](https://chipfoundry.io/efabless) en el 2026)
+Las **tecnologías de fabricación** de chips reciben diferentes nombres, para diferenciarlas y poder ver cómo evolucionan. En los años 2000 exístía la [tecnología de 130nm](https://en.wikipedia.org/wiki/130_nm_process) usada por empresas como IBM, Intel, Texas Instrument...  
+
+En el 2020 surgió la **iniciativa SkyWater 130nm**, fomentada por Google, el fabricante de chips [Skywater Techonology](https://www.skywatertechnology.com/) y el fabricante efabless (que ha sido comprado por [Chipfoundry](https://chipfoundry.io/efabless) en el 2026). Liberaron el **PDK de 130nm**, con el nombre de **sky130**. Se trata del **primer PDF Industrial Libre** de la historia. Un hito histórico
+
+Gracias a esto, estudiantes, investigadores, ingenieros y cualquier persona interesada **tenemos acceso a la tecnología de creación de chips**, y podemos **diseñar nuestros propios chips!!** Y lo más importante, podemos **compartirlos** con la comunidad para que otros aprendan y construyan chips más avanzados a partir de este conocimiento
+
+Toda la documentación del **PDK sky130** está disponible en este enlace: https://skywater-pdk.readthedocs.io/en/main/
 
 🚧 TODO 🚧  
-
-La iniciativa SkyWater 130nm (sky130) nació en mayo de 2020 de la colaboración entre Google, la fundición estadounidense SkyWater Technology y efabless. Marcó un hito histórico al convertirse en el primer PDK industrial liberado bajo una licencia de código abierto (Apache 2.0).
-
-Su objetivo principal fue romper las barreras de entrada al diseño de microelectrónica, eliminando los acuerdos de confidencialidad (NDA) y permitiendo a investigadores, estudiantes y desarrolladores independientes diseñar y fabricar silicio personalizado de forma transparente.
-
-* https://skywater-pdk.readthedocs.io/en/main/
 * https://tinytapeout.com/siliwiz/resistors/
 * https://analogicus.com/aic2025/2025/01/01/Sky130nm-tutorial.html
-*
 
 🚧 TODO 🚧  
 * Diseño de chips: Layout
