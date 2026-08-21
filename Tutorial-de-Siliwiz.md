@@ -24,6 +24,12 @@ Aparece un panel en blanco, que es donde vamos a crear nuestro diseño. ¡Estamo
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/03-config-ini-2.png)  
 
+# Colocando el sustrato
+
+El chips está situado sobre una capa de Silicio tipo P, que llamamos **sustrato**. Para colocarlo pinchamos en la parte izquierda donde pone **p sustrate**
+
+
+
 🚧 TODO 🚧  
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
 * https://tinytapeout.com/siliwiz/resistors/
