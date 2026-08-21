@@ -904,7 +904,9 @@ Este es un pantallazo del renderizado 3D del fichero GDS generado a partir del l
 El Layout se diseña con diferentes herramientas. Nosotros vamos a usar 2 diferentes, para tener intuición sobre cómo es el proceso
 
 ### Layout en Siliwiz
+
 🚧 TODO 🚧  
+* https://github.com/Obijuan/Learn-open-silicon/wiki/Tutorial-de-Siliwiz
 
 ### Layout en Magic
 🚧 TODO 🚧 
@@ -915,15 +917,9 @@ El Layout se diseña con diferentes herramientas. Nosotros vamos a usar 2 difere
 * https://analogicus.com/aic2025/2025/01/01/Sky130nm-tutorial.html
 
 🚧 TODO 🚧  
-* Diseño de chips: Layout
-  * Siliwiz
-  * Tecnologia de fabricacion
-  * Magic
-  * Klayout
-  * OpenLane
-* Elementos o capas dentro de un chip...
-* [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
-* [Siliwiz](https://app.siliwiz.com/)  
+* Magic
+* Klayout
+* OpenLane
 * [Fabricacion chips: Video 1](https://www.youtube.com/watch?v=qCSIGejNT4M)   
 * [Fabricacion chips: Video 2](https://www.youtube.com/watch?v=TrmqZ0hgAXk)  
 * [Fabricacion chips: Video 3](https://www.youtube.com/watch?v=s1MCi7FliVY)  
