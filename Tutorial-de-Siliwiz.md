@@ -96,10 +96,10 @@ Encima de las vías colocamos los **contactos metálicos**. Seleccionamos la cap
 
 No hay errores de DRC. Comprobamos que el contacto metálico de la puerta también está en contacto con su vía
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/15-contactos-2.png)  
 
 
 🚧 TODO 🚧  
-![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/14-contactos-1.png)  
 
 🚧 TODO 🚧  
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
