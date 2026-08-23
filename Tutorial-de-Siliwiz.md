@@ -14,6 +14,7 @@
 * [Modificando el diseño](#modificando-el-dise%C3%B1o)  
 * [Visualizando el modelo en 3D](#visualizando-el-modelo-en-3d)  
   * [Exportando a STL](#exportando-a-stl)  
+  * [Visualizando el modelo 3D en FreeCAD](#visualizando-el-model-3d-en-freecad)  
 
 # Introducción
 
@@ -1308,7 +1309,7 @@ solid Mesh
   endfacet
 endsolid Mesh
 ```
-## Visualizando el model 3D en FreeCAD
+## Usando Freecad
 
 🚧 TODO 🚧  
 * Enlaces
