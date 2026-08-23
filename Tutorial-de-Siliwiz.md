@@ -18,6 +18,7 @@
   * [Usando FreeCAD](#usando-freecad)  
     * [Importando el STL](#importando-el-stl)  
     * [Guardando en formato FreeCAD](#guardando-en-formato-freecad)  
+    * [Separando los componentes](#separando-los-componentes)  
 
 # Introducción
 
