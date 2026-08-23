@@ -1360,6 +1360,16 @@ Ahora nos aparece el nombre del diseño dentro de FreeCad
 
 ¡Ya está todo listo para empezar a editarlo! (si es que queremos...)
 
+### Separando los componentes
+
+Lo que vemos es **un único objeto**, pero nosotros sabemos que en realidad está formado por componentes independientes, que son las diferentes cajas. Queremos obtener esas cajas como **objetos aislados**, para tratarlos individualmente. Esto lo hacemos desde el **banco de trabajo mesh**
+
+Nos vamos al banco de trabajo mesh. Esto depende de cómo tengas configura Freecad. Yo en mi caso lo tengo accesible en un botón inferior, pero también se puede acceder en el menú **View/Workbench/Mesh**. Luego seleccionamos el objeto **mosfet-n** y pinchamos en el icono correspondiente a la opción **Split by components**, que también está accesible desde el menú **Meshes/Split by components**
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/51-freecad-10-split1.png)  
+
+
+
 🚧 TODO 🚧  
 * Enlaces
 * Autor
