@@ -290,6 +290,13 @@ Para exportar el diseño actual al formato STL pinchamos en el **botón STL**
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/40-export-stl-1.png)  
 
+Se descarga el fichero `siliwiz.stl`
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/41-export-stl-2.png)  
+
+Lo renombramos a `mosfet-n.stl`. Ya lo tenemos listo para importar en cualquiera de los programas de diseño 3D. Esta es la pinta que tiene visto desd el navegador
+
+
 
 
 🚧 TODO 🚧  
