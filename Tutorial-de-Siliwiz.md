@@ -1368,7 +1368,9 @@ Nos vamos al banco de trabajo mesh. Esto depende de cómo tengas configura Freec
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/51-freecad-10-split1.png)  
 
+Además del objeto original **mosfet-n**, que sigue estando, han aparecido 12 componentes nuevos
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/52-freecad-10-split2.png)  
 
 🚧 TODO 🚧  
 * Enlaces
