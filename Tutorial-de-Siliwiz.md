@@ -281,6 +281,10 @@ Pulsamos OK. Cambia la longitud del canal (que es la anchura del polisilicio) y 
 
 # Visualizando el modelo en 3D
 
+Desde Siliwiz podemos obtener el **modelo 3D** en **formato STL**, que luego podemos editar con herramientas como **Blender** ó **FreeCad**, así como imprimir en 3D
+
+## Exportando a STL
+
 🚧 TODO 🚧  
 * Enlaces
 * Autor
