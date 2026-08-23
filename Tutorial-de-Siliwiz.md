@@ -1312,6 +1312,12 @@ endsolid Mesh
 ```
 ## Usando Freecad
 
+Desde [FreeCAD](https://www.freecad.org) podemos visualizar el modelo 3D. Para ello pinchamos en **File/Open**
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/42-freecad-1.png)  
+
+
+
 🚧 TODO 🚧  
 * Enlaces
 * Autor
