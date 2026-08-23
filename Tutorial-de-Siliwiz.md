@@ -1312,7 +1312,11 @@ endsolid Mesh
 ```
 ## Usando Freecad
 
-Desde [FreeCAD](https://www.freecad.org) podemos visualizar el modelo 3D. Para ello pinchamos en **File/Open**
+Desde [FreeCAD](https://www.freecad.org) podemos visualizar el modelo 3D. Sin embargo, el formato STL NO incluye colores, por lo que lo veremos todo en tonos grises. Aprovecharemos este apartado no sólo para importar el STL y verlo en gris, sino para convertir todos sus componentes a **objetos sólidos** de FreeCAD, para tenerlos por separados y poder moverlos, editarlos y cambiar sus colores
+
+### Importando el STL
+
+Para Importar el fichero **STL** desde Freecad pinchamos en **File/Open**
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/42-freecad-1.png)  
 
