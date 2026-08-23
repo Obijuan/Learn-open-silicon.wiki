@@ -1398,6 +1398,10 @@ El **sustrato p** es una malla. Vamos a cambiar sus propiedades, como ya sabemos
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/56-freecad-solid-02.png)  
 
+El primer paso es convertirlo a una **forma**, que es un objeto de freecad no sólido. Vamos al **banco de trabajo Part** y pinchamos en la opción **Part/Shape from mesh**
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/57-freecad-solid-03.png)  
+
 🚧 TODO 🚧  
 * Enlaces
 * Autor
