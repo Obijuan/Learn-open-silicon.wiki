@@ -1339,6 +1339,10 @@ Vamos a cambiar el modo de ver el STL, para apreciar todas las **mallas**, ya qu
 
 Esto es lo que vemos cuando el objeto deja de estar seleccionado
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/47-freecad-6.png)  
+
+Ahora además de las **cajas** que forman las diferentes zonas del diseño vemos los **triángulos** que las forman. Es la típica vista de mallas
+
 ### Guardando en formato FreeCad
 
 Antes de pasar a editar el STL
