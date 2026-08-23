@@ -1346,7 +1346,11 @@ Ahora además de las **cajas** que forman las diferentes zonas del diseño vemos
 
 ### Guardando en formato FreeCad
 
-Antes de pasar a editar el STL
+Antes de pasar a editar el STL, guardamos el diseño en formato nativo de FreeCAD, con el nombre **mosfet.FCStd**. Pinchamos en **File/Save as**
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/48-freecad-7.png)  
+
+
 
 🚧 TODO 🚧  
 * Enlaces
