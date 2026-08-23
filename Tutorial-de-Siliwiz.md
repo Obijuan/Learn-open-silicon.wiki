@@ -234,6 +234,10 @@ Se carga el nuevo diseño y se muestra su simulación
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/34-load-3.png)  
 
+# Modificando el diseño
+
+Lo interesante de la simulación es que nos permite profundizar en qué parámetros del transistor afectan a su funcionamiento. En el diseño actual vemos que la corriente que circula por el drenador es de **3mA** (En la gráfica vemos 3, pero recordemos que es el resultado de multiplicar el valor real por 1000)
+
 🚧 TODO 🚧  
 * Modificar ancho de la puerta (canal) y simular
 * Borrar zonas
