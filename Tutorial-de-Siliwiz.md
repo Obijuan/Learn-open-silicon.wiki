@@ -24,6 +24,21 @@ Esto es lo que aparece cuando entramos en la herramienta
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/01-web-ini.png)  
 
+¿Por qué utilizar este programa?. Estas son las **ventajas** que tiene
+
+**Ventajas**
+  * Es **on-line**, y se ejecuta desde el **navegador**. Es multiplataforma y no necesita instalación
+  * Muy fácil de utilizar
+  * Interfaz moderna
+  * Muy buena para aprender los fundamentos
+  * Simulación básica de los diseños
+
+¿Para qué NO nos vale? ¿Qué limitaciones tiene?
+
+**Desventajas**:
+  * Usa una **tecnología ficticia** (es una simplificación de sky130)
+  * No es posible generar los ficheros **GDS** para fabricación
+
 # Configuración inicial
 
 Cuando se arranca Siliwiz, aparece por defecto el Layout de un inversor, construido a partir de un MOSFET-N y un MOSFET-P. Nosotros vamos a diseñar un MOSFET-N desde 0, y luego lo simularemos
