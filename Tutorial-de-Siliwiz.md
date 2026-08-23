@@ -1402,6 +1402,10 @@ El primer paso es convertirlo a una **forma**, que es un objeto de freecad no s�
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/57-freecad-solid-03.png)  
 
+Nos aparece un cuadro de diálogo. Lo ignoramos, pinchando en **OK**
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/58-freecad-solid-04.png)  
+
 🚧 TODO 🚧  
 * Enlaces
 * Autor
