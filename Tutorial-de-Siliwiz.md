@@ -12,6 +12,7 @@
 * [Guardando el diseño](#guardando-el-dise%C3%B1o)  
 * [Cargando un diseño](#cargando-un-dise%C3%B1o)  
 * [Modificando el diseño](#modificando-el-dise%C3%B1o)  
+* [Visualizando el modelo en 3D](#visualizando-el-modelo-en-3d)  
 
 # Introducción
 
@@ -281,7 +282,6 @@ Pulsamos OK. Cambia la longitud del canal (que es la anchura del polisilicio) y 
 # Visualizando el modelo en 3D
 
 🚧 TODO 🚧  
-* Mostrar en 3D
 * Enlaces
 * Autor
 * Créditos
