@@ -1333,6 +1333,15 @@ Como lo que se muestra es la vista superior, y el formato STL no permite definir
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/45-freecad-4.png)  
 
+Vamos a cambiar el modo de ver el STL, para apreciar todas las **mallas**, ya que STL es un **formato de Mallas** (no define sólidos, sino superficies constituidas a partir de triángulos). Seleccionamos el objeto **mosfet-n** en la izquierda, luego nos vamos a la ventana de propiedades (Property view) y seleccionamos la pestaña de **View**. Dentro de ella cambiamos la propiedad **Display Mode** a **Flat Lines**
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/46-freecad-5.png)  
+
+Esto es lo que vemos cuando el objeto deja de estar seleccionado
+
+### Guardando en formato FreeCad
+
+Antes de pasar a editar el STL
 
 🚧 TODO 🚧  
 * Enlaces
