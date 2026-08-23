@@ -15,6 +15,7 @@
 * [Visualizando el modelo en 3D](#visualizando-el-modelo-en-3d)  
   * [Exportando a STL](#exportando-a-stl)  
   * [Visualizando el modelo 3D en FreeCAD](#visualizando-el-model-3d-en-freecad)  
+  * [Usando FreeCAD](#usando-freecad)  
 
 # Introducción
 
