@@ -1406,6 +1406,10 @@ Nos aparece un cuadro de diálogo. Lo ignoramos, pinchando en **OK**
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/58-freecad-solid-04.png)  
 
+Aparece un nuevo componente, llamado **Component012**, que es el sustrato p convertido ya a una forma. El objeto original NO desaparece por lo que lo ocultamos
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/59-freecad-solid-05.png)  
+
 🚧 TODO 🚧  
 * Enlaces
 * Autor
