@@ -1375,7 +1375,11 @@ Además del objeto original **mosfet-n**, que sigue estando, han aparecido 12 co
 
 El objeto **mosfet-n** lo podemos borrar, porque ya no lo necesitamos. Lo seleccionamos y presionamos **supr**
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/53-freecad-split3.png)  
 
+Se nos selecciona automáticamente el componente que está debajo del que hemos borrado, cuyo nombre es **Componente**. Como está seleccionado lo vemos en diferente color que el resto. ¡Se trata del sustrato!
+
+Como experimento vamos a **Ocultar el sustrato**, pinchando en el ojo que tiene a su izquierda. El sustrato de desaparece, pero el resto de componentes siguen ahí. Ahora son objetos independientes
 
 🚧 TODO 🚧  
 * Enlaces
