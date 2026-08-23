@@ -257,9 +257,13 @@ Vemos el valor de la anchura actual, que en este ejemplo era de **3.3**
 
 Vamos a poner un ancho menor, como por ejemplo **2.5**
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/38-modify-4.png)  
+
+Pulsamos OK. Cambia la longitud del canal (que es la anchura del polisilicio) y vemos en la simulación cómo **la corriente ha aumentado hasta 4mA**
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/39-modify-5.png)  
+
 🚧 TODO 🚧  
-* Modificar ancho de la puerta (canal) y simular
-* Borrar zonas
 * Mostrar en 3D
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
 * https://tinytapeout.com/siliwiz/resistors/
