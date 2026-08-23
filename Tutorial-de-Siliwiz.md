@@ -17,6 +17,7 @@
   * [Visualizando el modelo 3D en FreeCAD](#visualizando-el-model-3d-en-freecad)  
   * [Usando FreeCAD](#usando-freecad)  
     * [Importando el STL](#importando-el-stl)  
+    * [Guardando en formato FreeCAD](#guardando-en-formato-freecad)  
 
 # Introducción
 
