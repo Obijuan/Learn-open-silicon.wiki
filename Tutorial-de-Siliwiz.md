@@ -1373,6 +1373,10 @@ Además del objeto original **mosfet-n**, que sigue estando, han aparecido 12 co
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/52-freecad-10-split2.png)  
 
+El objeto **mosfet-n** lo podemos borrar, porque ya no lo necesitamos. Lo seleccionamos y presionamos **supr**
+
+
+
 🚧 TODO 🚧  
 * Enlaces
 * Autor
