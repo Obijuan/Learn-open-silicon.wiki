@@ -217,11 +217,15 @@ Este es el contenido del fichero creado
 }
 ```
 
+# Cargando un diseño
+
+Por supuesto también podemos cargar un fichero grabado previamente. Partimos del estado inicial de Siliwiz, abriéndolo en una nueva pestaña. Aparece el diseño del inversor
+
+Pinchamos en el **botón LOAD**
+
 🚧 TODO 🚧  
 * Modificar ancho de la puerta (canal) y simular
 * Borrar zonas
-* Grabar diseño
-* Cargar diseño
 * Mostrar en 3D
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
 * https://tinytapeout.com/siliwiz/resistors/
