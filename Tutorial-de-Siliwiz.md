@@ -1394,7 +1394,9 @@ Lo primero es cambiar el nombre para hacerlo más reconocible. Lo cambiamos de *
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/55-freecad-solid-01.png)  
 
-El sustrato es una malla. Vamos a cambiar sus propiedades, como ya sabemos para ver todos los triángulos
+El **sustrato p** es una malla. Vamos a cambiar sus propiedades, como ya sabemos, para ver todos los triángulos
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/56-freecad-solid-02.png)  
 
 🚧 TODO 🚧  
 * Enlaces
