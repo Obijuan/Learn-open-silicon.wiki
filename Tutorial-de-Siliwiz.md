@@ -251,6 +251,12 @@ Lo podemos hacer de dos maneras:
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/36-modify-2.png)  
 
+Vemos el valor de la anchura actual, que en este ejemplo era de **3.3**
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/37-modify-3.png)  
+
+Vamos a poner un ancho menor, como por ejemplo **2.5**
+
 🚧 TODO 🚧  
 * Modificar ancho de la puerta (canal) y simular
 * Borrar zonas
