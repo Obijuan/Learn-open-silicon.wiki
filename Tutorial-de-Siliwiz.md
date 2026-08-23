@@ -248,7 +248,7 @@ Lo podemos hacer de dos maneras:
 
 * 2. **Cambiando la anchura del polisilicio**. Es la opción que vamos a utilizar. Pinchamos con el **botón izquierdo** en el polisilicio
 
-
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/36-modify-2.png)  
 
 🚧 TODO 🚧  
 * Modificar ancho de la puerta (canal) y simular
