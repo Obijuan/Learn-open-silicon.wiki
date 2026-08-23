@@ -230,6 +230,10 @@ Nos aparece la ventana del navegador para seleccionar el fichero a subir. Elegim
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/33-load-2.png)  
 
+Se carga el nuevo diseño y se muestra su simulación
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/34-load-3.png)  
+
 🚧 TODO 🚧  
 * Modificar ancho de la puerta (canal) y simular
 * Borrar zonas
