@@ -223,6 +223,8 @@ Por supuesto también podemos cargar un fichero grabado previamente. Partimos de
 
 Pinchamos en el **botón LOAD**
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/32-load-1.png)  
+
 🚧 TODO 🚧  
 * Modificar ancho de la puerta (canal) y simular
 * Borrar zonas
