@@ -13,7 +13,7 @@
 * [Cargando un diseño](#cargando-un-dise%C3%B1o)  
 * [Modificando el diseño](#modificando-el-dise%C3%B1o)  
 * [Visualizando el modelo en 3D](#visualizando-el-modelo-en-3d)  
-* [Exportando a STL](#exportando-a-stl)  
+  * [Exportando a STL](#exportando-a-stl)  
 
 # Introducción
 
