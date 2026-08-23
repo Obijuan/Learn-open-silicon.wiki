@@ -278,7 +278,13 @@ Pulsamos OK. Cambia la longitud del canal (que es la anchura del polisilicio) y 
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/39-modify-5.png)  
 
+# Visualizando el modelo en 3D
+
 🚧 TODO 🚧  
 * Mostrar en 3D
+* Enlaces
+* Autor
+* Créditos
+* Licencia
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
 * https://tinytapeout.com/siliwiz/resistors/
