@@ -1434,6 +1434,12 @@ Nos aparece ya nuestro **objeto final**, independiente de las operaciones anteri
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/65-freecad-solid-11.png)  
 
+Ahora hacemos limpieza y **borramos** todos los objetos generados a partir del sustrato original, salvo este último
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/66-freecad-solid-12.png)  
+
+Por último cambiamos el color
+
 🚧 TODO 🚧  
 * Enlaces
 * Autor
