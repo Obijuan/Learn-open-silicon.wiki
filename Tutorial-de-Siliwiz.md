@@ -286,6 +286,12 @@ Desde Siliwiz podemos obtener el **modelo 3D** en **formato STL**, que luego pod
 
 ## Exportando a STL
 
+Para exportar el diseño actual al formato STL pinchamos en el **botón STL**
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/40-export-stl-1.png)  
+
+
+
 🚧 TODO 🚧  
 * Enlaces
 * Autor
