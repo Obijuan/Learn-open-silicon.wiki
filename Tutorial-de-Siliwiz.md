@@ -11,6 +11,7 @@
 * [Simulando el mosfet](#simulando-el-mosfet)  
 * [Guardando el diseño](#guardando-el-dise%C3%B1o)  
 * [Cargando un diseño](#cargando-un-dise%C3%B1o)  
+* [Modificando el diseño](#modificando-el-dise%C3%B1o)  
 
 # Introducción
 
