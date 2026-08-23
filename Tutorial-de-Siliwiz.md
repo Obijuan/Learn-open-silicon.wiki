@@ -1414,7 +1414,11 @@ Vamos a convertirlo a **un objeto solido** de Freecad. Con este objeto seleccion
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/60-freecad-solid-06.png)  
 
+Nos aparece un nuevo objeto, llamado **Component012 (solid)**, que ya sí que es un objeto de freecad sólido. Es decir, que es macizo en su interior. Aprovechamos para ocultar el anterior **Component012**
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/61-freecad-solid-07.png)  
+
+Se trata de un objeto sólido, pero todavía **se ven los triángulos** que formaban la malla original. Para eliminarlos tenemos que **refinar** el objeto. Lo seleccionamos y pinchamos en...
 
 🚧 TODO 🚧  
 * Enlaces
