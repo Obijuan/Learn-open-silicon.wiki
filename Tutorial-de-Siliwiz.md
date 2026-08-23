@@ -1438,7 +1438,13 @@ Ahora hacemos limpieza y **borramos** todos los objetos generados a partir del s
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/66-freecad-solid-12.png)  
 
-Por último cambiamos el color
+Por último cambiamos el color. Seleccionamos el objeto y ponemos color amarillo
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/67-freecad-solid-13.png)  
+
+Este es el resultado final. Mostramos todos los objetos
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/68-freecad-solid-14.png)  
 
 🚧 TODO 🚧  
 * Enlaces
