@@ -1356,6 +1356,9 @@ Escribimos el nuevo nombre y le damos a **Save**
 
 Ahora nos aparece el nombre del diseño dentro de FreeCad
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/50-freecad-9.png)  
+
+¡Ya está todo listo para empezar a editarlo! (si es que queremos...)
 
 🚧 TODO 🚧  
 * Enlaces
