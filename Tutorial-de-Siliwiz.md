@@ -171,6 +171,8 @@ Comprobamos que cuando la tensión de la puerta es 0, NO hay corriente. Y cuando
 
 ¡¡El mosfet funciona!!
 
+# Guardando el diseño
+
 🚧 TODO 🚧  
 * Modificar ancho de la puerta (canal) y simular
 * Borrar zonas
