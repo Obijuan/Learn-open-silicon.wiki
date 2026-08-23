@@ -1410,6 +1410,12 @@ Aparece un nuevo componente, llamado **Component012**, que es el sustrato p conv
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/59-freecad-solid-05.png)  
 
+Vamos a convertirlo a **un objeto solido** de Freecad. Con este objeto seleccionado pinchamos en **Part/Convert to Solid**
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/60-freecad-solid-06.png)  
+
+
+
 🚧 TODO 🚧  
 * Enlaces
 * Autor
