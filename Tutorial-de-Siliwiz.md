@@ -174,6 +174,8 @@ Comprobamos que cuando la tensión de la puerta es 0, NO hay corriente. Y cuando
 
 # Guardando el diseño
 
+El diseño creado, que hemos visto que funciona, lo vamos a guardar en un fichero local. Para ello pinchamos en el **botón de SAVE**
+
 🚧 TODO 🚧  
 * Modificar ancho de la puerta (canal) y simular
 * Borrar zonas
