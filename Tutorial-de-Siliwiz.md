@@ -1316,6 +1316,14 @@ Desde [FreeCAD](https://www.freecad.org) podemos visualizar el modelo 3D. Para e
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/42-freecad-1.png)  
 
+Seleccionamos el archivo **mosfet-n.stl** y pulsamos **Open**
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/43-freecad-2.png)  
+
+El fichero **STL** se abre, y esto es lo que vemos
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/44-freecad-3.png)  
+
 
 
 🚧 TODO 🚧  
