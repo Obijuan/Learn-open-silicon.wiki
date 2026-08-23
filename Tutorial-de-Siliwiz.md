@@ -1432,6 +1432,8 @@ Este nuevo objeto creado no es independiente, sino que está asociado al objeto 
 
 Nos aparece ya nuestro **objeto final**, independiente de las operaciones anteriores
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/65-freecad-solid-11.png)  
+
 🚧 TODO 🚧  
 * Enlaces
 * Autor
