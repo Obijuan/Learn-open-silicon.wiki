@@ -19,6 +19,7 @@
     * [Importando el STL](#importando-el-stl)  
     * [Guardando en formato FreeCAD](#guardando-en-formato-freecad)  
     * [Separando los componentes](#separando-los-componentes)  
+    * [Convirtiendo el sustrato P a objeto sólido](#convirtiendo-el-sustrato-p-a-objeto-s%C3%B3lido)  
 
 # Introducción
 
