@@ -1446,6 +1446,8 @@ Este es el resultado final. Mostramos todos los objetos
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/68-freecad-solid-14.png)  
 
+### Convirtiendo el resto de componentes a objetos sólidos
+
 🚧 TODO 🚧  
 * Enlaces
 * Autor
