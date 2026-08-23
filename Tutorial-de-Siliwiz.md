@@ -238,6 +238,18 @@ Se carga el nuevo diseño y se muestra su simulación
 
 Lo interesante de la simulación es que nos permite profundizar en qué parámetros del transistor afectan a su funcionamiento. En el diseño actual vemos que la corriente que circula por el drenador es de **3mA** (En la gráfica vemos 3, pero recordemos que es el resultado de multiplicar el valor real por 1000)
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/35-modify-1.png)  
+
+Vamos a modificar la **longitud del canal N del mosfet**, esto es, cambiando **la anchura del polisilio**. El objetivo es ver cómo afecta esta anchura a la corriente que pasa por el drenador
+
+Lo podemos hacer de dos maneras:
+
+* 1. **Borrando el polisilio**, y dibujando uno nuev. Para borrar pinchamos en el polisilio con el **botón izquierdo** del ratón y luego seleccionamos **Delete**. Tras ello volvemos a dibujar el polisilio como ya sabemos
+
+* 2. **Cambiando la anchura del polisilicio**. Es la opción que vamos a utilizar. Pinchamos con el **botón izquierdo** en el polisilicio
+
+
+
 🚧 TODO 🚧  
 * Modificar ancho de la puerta (canal) y simular
 * Borrar zonas
