@@ -1422,6 +1422,16 @@ Se trata de un objeto sólido, pero todavía **se ven los triángulos** que form
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/62-freecad-solid-08.png)  
 
+Ahora ya nos aparece un nuevo objeto que no tiene los triángulos: se han refinado, y sólo tiene las caras de la caja
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/63-freecad-solid-09.png)  
+
+Este nuevo objeto creado no es independiente, sino que está asociado al objeto anterior **Component012(Solid)**. Para dejarlo como un objeto independiente, creamos **una copia simple**. Lo seleccionamos y pulsamos en **Part/Copy/Simple copy**
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/64-freecad-solid-10.png)  
+
+Nos aparece ya nuestro **objeto final**, independiente de las operaciones anteriores
+
 🚧 TODO 🚧  
 * Enlaces
 * Autor
