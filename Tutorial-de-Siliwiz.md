@@ -1350,6 +1350,11 @@ Antes de pasar a editar el STL, guardamos el diseño en formato nativo de FreeCA
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/48-freecad-7.png)  
 
+Escribimos el nuevo nombre y le damos a **Save**
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/49-freecad-8.png)  
+
+Ahora nos aparece el nombre del diseño dentro de FreeCad
 
 
 🚧 TODO 🚧  
