@@ -1418,7 +1418,9 @@ Nos aparece un nuevo objeto, llamado **Component012 (solid)**, que ya sí que es
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/61-freecad-solid-07.png)  
 
-Se trata de un objeto sólido, pero todavía **se ven los triángulos** que formaban la malla original. Para eliminarlos tenemos que **refinar** el objeto. Lo seleccionamos y pinchamos en...
+Se trata de un objeto sólido, pero todavía **se ven los triángulos** que formaban la malla original. Para eliminarlos tenemos que **refinar** el objeto. Lo seleccionamos y pinchamos en **Part/Copy/Refhine Shape**
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/62-freecad-solid-08.png)  
 
 🚧 TODO 🚧  
 * Enlaces
