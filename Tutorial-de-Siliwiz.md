@@ -1383,7 +1383,7 @@ Como experimento vamos a **Ocultar el sustrato**, pinchando en el ojo que tiene 
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/54-freecad-split4.png)  
 
-### Convirtiendo el sustrato p objeto sólido
+### Convirtiendo el sustrato p a objeto sólido
 
 Cada uno de los nuevos componentes los vamos a convertir a un **objeto sólido**, para poder tratarlos como cualquier otro objeto de Freecad, y por así sacar planos, realizar uniones, intersecciones, ediciones de propiedades...
 
