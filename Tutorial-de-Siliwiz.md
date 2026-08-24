@@ -1500,6 +1500,8 @@ Cambiamos sus propiedades para que tener un color Negro, y que resalte más, y r
 
 Repetimos el proceso con el resto de etiquetas
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/78-freecad-text-09.png)  
+
 🚧 TODO 🚧  
 * Enlaces
 * Autor
