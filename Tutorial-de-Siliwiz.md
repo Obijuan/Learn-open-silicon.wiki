@@ -22,6 +22,7 @@
     * [Convirtiendo el sustrato P a objeto sólido](#convirtiendo-el-sustrato-p-a-objeto-s%C3%B3lido)  
     * [Convirtiendo el resto de componentes a objetos sólidos](#convirtiendo-el-resto-de-componentes-a-objetos-s%C3%B3lidos)  
     * [Añadiendo texto](#a%C3%B1adiendo-texto)  
+* [Conclusiones](#conclusiones)  
 
 # Introducción
 
