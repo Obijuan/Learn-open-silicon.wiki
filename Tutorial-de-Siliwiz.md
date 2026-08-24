@@ -1478,9 +1478,13 @@ Pinchamos ahora en el icono **Shape from text**
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/72-freecad-text-03.png)  
 
-Se abre un nuevo diálogo en la derecha. Primero situamos el ratón sobre un punto de la rejilla donde queremos colocar el texto. Después rellenamos el texto y pinchamos en **OK**
+Se abre un nuevo diálogo en la derecha. Escribimos el texto, `SOURCE`, luego dame el tamaño, por ejemplo 6, situamos el ratón en la zona de la rejilla donde queremos poner el texto y apretamos el botón izquierdo del ratón. Por último pinchamos en **OK**
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/73-freecad-text-04.png)  
+
+Nos aparece el texto `SOURCE` sobre el contacto de la fuente
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/74-freecad-text-05.png)  
 
 🚧 TODO 🚧  
 * Enlaces
