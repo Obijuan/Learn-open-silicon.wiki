@@ -24,6 +24,7 @@
     * [Añadiendo texto](#a%C3%B1adiendo-texto)  
 * [Conclusiones](#conclusiones)  
 * [Autor](#autor)  
+* [Licencia](#licencia)  
 
 # Introducción
 
