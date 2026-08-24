@@ -1474,6 +1474,10 @@ El plano de trabajo se sitúa encima del contacto de la fuente. Se convierte en 
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/71-freecad-text-02.png)  
 
+Pinchamos ahora en el icono **Shape from text**
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/72-freecad-text-03.png)  
+
 🚧 TODO 🚧  
 * Enlaces
 * Autor
