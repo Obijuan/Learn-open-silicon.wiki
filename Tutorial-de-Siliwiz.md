@@ -1490,6 +1490,12 @@ El texto se pone en el mismo plano que la superficie del contacto. Para que se v
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/75-freecad-text-06.png)  
 
+Así es como se ve el texto
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/76-freecad-text-07.png)  
+
+Cambiamos sus propiedades para que tener un color Negro, y que resalte más. Esto ya lo sabemos hacer
+
 
 
 🚧 TODO 🚧  
