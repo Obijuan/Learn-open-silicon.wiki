@@ -1468,6 +1468,7 @@ Así es como queda el **modelo 3D**
 
 Vamos a añadir el texto a los contactos para indicar cuál es cada uno. Pasamos al banco de trabajo **draft**. Vamos poner como ejemplo primero el texto de la fuente: **SOURCE**. Pinchamos sobre la cara superior del contacto metálico de la fuente para seleccionarla y luego pinchamos sobre el **plano de trabajo** para que se nos sitúe encima de ese contacto
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/70-freecad-text-01.png)  
 
 
 🚧 TODO 🚧  
