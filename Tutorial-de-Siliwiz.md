@@ -1496,6 +1496,7 @@ Así es como se ve el texto
 
 Cambiamos sus propiedades para que tener un color Negro, y que resalte más, y renombramos el objeto a `label-source`. Esto ya lo sabemos hacer
 
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/77-freecad-text-08.png)  
 
 
 🚧 TODO 🚧  
