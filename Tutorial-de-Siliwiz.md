@@ -1517,14 +1517,12 @@ Hemos diseñado nuestro primer mosfet desde 0 utilizando Siliwiz. Lo hemos simul
 
 [![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en)  
 
+# Créditos
+
 # Enlaces
-
-
 
 
 🚧 TODO 🚧  
 * Enlaces
-* Créditos
-* Licencia
 * [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
 * https://tinytapeout.com/siliwiz/resistors/
