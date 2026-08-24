@@ -1451,13 +1451,17 @@ Este es el resultado final. Mostramos todos los objetos
 
 Hacemos los mismo con el resto de componentes. Resumimos aquí los pasos:
 
-1. Convertir la malla a forma. Comando: **Part/Shape from mesh**
-2. Convertirlo a objeto sólido: Comando: **Part/Convert to Solid**
-3. Refinar el objeto: Comando: **Part/Copy/Refhine Shape**
-4. Crear una copia simple: **Part/Copy/Simple copy**
-5. Renombrar el objeto final
-6. Borrar todos los objetos intermedios anteriores generados
-7. Cambiar el color
+1. **Convertir la malla a forma**. Comando: **Part/Shape from mesh**
+2. **Convertirlo a objeto sólido**: Comando: **Part/Convert to Solid**
+3. **Refinar el objeto**: Comando: **Part/Copy/Refhine Shape**
+4. **Crear una copia simple**: **Part/Copy/Simple copy**
+5. **Renombrar el objeto final**
+6. **Borrar todos los objetos intermedios** anteriores generados
+7. **Cambiar el color**
+
+Así es como queda el **modelo 3D**
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/69-freecad-solid-15.png)  
 
 🚧 TODO 🚧  
 * Enlaces
