@@ -1463,6 +1463,8 @@ Así es como queda el **modelo 3D**
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/69-freecad-solid-15.png)  
 
+### Añadiendo texto
+
 🚧 TODO 🚧  
 * Enlaces
 * Autor
