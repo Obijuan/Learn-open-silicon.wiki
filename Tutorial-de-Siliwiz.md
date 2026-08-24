@@ -1502,6 +1502,10 @@ Repetimos el proceso con el resto de etiquetas
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/78-freecad-text-09.png)  
 
+# Conclusiones
+
+Hemos diseñado nuestro primer mosfet desde 0 utilizando Siliwiz. Lo hemos simulado y por último lo hemos exportado a 3D. Para hacer mejores documentaciones, hemos aprovechado para tener el modelo 3D de manera nativa en FreeCAD. Esto viene muy bien para hacer documentaciones
+
 🚧 TODO 🚧  
 * Enlaces
 * Autor
