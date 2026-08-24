@@ -1478,6 +1478,10 @@ Pinchamos ahora en el icono **Shape from text**
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/72-freecad-text-03.png)  
 
+Se abre un nuevo diálogo en la derecha. Primero situamos el ratón sobre un punto de la rejilla donde queremos colocar el texto. Después rellenamos el texto y pinchamos en **OK**
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/73-freecad-text-04.png)  
+
 🚧 TODO 🚧  
 * Enlaces
 * Autor
