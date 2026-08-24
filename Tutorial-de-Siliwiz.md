@@ -1470,6 +1470,9 @@ Vamos a añadir el texto a los contactos para indicar cuál es cada uno. Pasamos
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/70-freecad-text-01.png)  
 
+El plano de trabajo se sitúa encima del contacto de la fuente. Se convierte en un plano de trabajo **custom**
+
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/71-freecad-text-02.png)  
 
 🚧 TODO 🚧  
 * Enlaces
