@@ -61,9 +61,9 @@ Esto es lo que aparece cuando entramos en la herramienta
 
 # Configuración inicial
 
-🚧 TODO 🚧  
+Cuando se arranca Siliwiz, aparece por defecto el Layout de un **inversor**, construido a partir de un MOSFET-N y un MOSFET-P. Nosotros vamos a diseñar un **MOSFET-N desde 0**, y luego lo simularemos
 
-Cuando se arranca Siliwiz, aparece por defecto el Layout de un **inversor**, construido a partir de un MOSFET-N y un MOSFET-P. Nosotros vamos a diseñar un MOSFET-N desde 0, y luego lo simularemos
+🚧 TODO 🚧  
 
 Lo primero que hacemos es partir de un diseño en blanco. Para ello pinchamos en la parte superior y seleccionamos **blank.json**
 
