@@ -302,7 +302,7 @@ Pulsamos OK. Cambia la longitud del canal (que es la anchura del polisilicio) y 
 
 🚧 TODO 🚧  
 
-Desde Siliwiz exportamos el **modelo 3D** en **formato STL**, que luego podemos editar con herramientas como **Blender** ó **FreeCad**, así como imprimir en 3D
+Desde Siliwiz exportamos el **modelo 3D** en **formato STL**, que luego podemos editar con herramientas como **Blender** o **FreeCad**, así como imprimir en 3D
 
 ## Exportando a STL
 
