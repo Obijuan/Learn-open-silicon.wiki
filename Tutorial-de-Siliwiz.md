@@ -1394,7 +1394,7 @@ Se nos selecciona automáticamente el componente que está debajo del que hemos 
 
 🚧 TODO 🚧  
 
-Como experimento vamos a **Ocultar el sustrato**, pinchando en el ojo que tiene a su izquierda. El sustrato desaparece, pero el resto de componentes siguen ahí. Ahora son objetos independientes
+Como experimento vamos a **Ocultar el sustrato**, pinchando en el ojo que tiene a su izquierda. El **sustrato desaparece**, pero el resto de componentes siguen ahí. Ahora son objetos independientes
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/54-freecad-split4.png)  
 
