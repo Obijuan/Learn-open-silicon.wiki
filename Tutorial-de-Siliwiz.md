@@ -282,7 +282,7 @@ Vamos a modificar la **longitud del canal N del mosfet**, esto es, cambiando **l
 
 Lo podemos hacer de dos maneras:
 
-1. **Borrando el polisilicio**, y dibujando uno nuevo. Para borrar pinchamos en el polisilicio con el **botón izquierdo** del ratón y luego seleccionamos **Delete**. Tras ello volvemos a dibujar el polisilio como ya sabemos
+1. **Borrando el polisilicio**, y dibujando uno nuevo. Para borrar pinchamos en el polisilicio con el **botón izquierdo** del ratón y luego seleccionamos **Delete**. Tras ello volvemos a dibujar el polisilicio como ya sabemos
 
 2. **Cambiando la anchura del polisilicio**. Es la opción que vamos a utilizar. Pinchamos con el **botón izquierdo** en el polisilicio
 
