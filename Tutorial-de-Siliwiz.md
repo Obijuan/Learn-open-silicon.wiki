@@ -45,8 +45,6 @@ Esto es lo que aparece cuando entramos en la herramienta
 
 ¿Por qué utilizar este programa?. Estas son las **ventajas** que tiene
 
-🚧 TODO 🚧  
-
 **Ventajas**
   * Es **Software Libre**. Pertenece al **Patrimonio tecnológico de la humanidad**. Código fuente: [Siliwiz en Github](https://github.com/TinyTapeout/siliwiz)  
   * Es **on-line**, y se ejecuta desde el **navegador**. Es multiplataforma y no necesita instalación
@@ -55,7 +53,9 @@ Esto es lo que aparece cuando entramos en la herramienta
   * Muy buena para aprender los fundamentos
   * Simulación básica de los diseños
 
-¿Para qué NO nos vale? ¿Qué limitaciones tiene?
+🚧 TODO 🚧  
+
+¿Para qué **NO** nos vale? ¿Qué limitaciones tiene?
 
 **Desventajas**:
   * Usa una **tecnología ficticia** (es una simplificación de sky130)
