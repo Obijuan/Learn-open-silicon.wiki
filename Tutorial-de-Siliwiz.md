@@ -1498,7 +1498,7 @@ Nos aparece el texto `SOURCE` sobre el contacto de la fuente
 
 🚧 TODO 🚧  
 
-El texto se pone en el mismo plano que la superficie del contacto. Para que se vea mejor vamos a **subirlo 1 unidad**. Seleccionamos el texto y con el botón derecho damos a la opción de **Transform**. Lo desplazamos 1mm en el sentido de **W**. Pinchamos en OK
+El texto se pone en el mismo plano que la superficie del contacto. Para que se vea mejor vamos a **subirlo 1 unidad**. Seleccionamos el texto y con el botón derecho damos a la opción de **Transform**. Lo desplazamos 1 en el sentido de **W**. Pinchamos en OK
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/75-freecad-text-06.png)  
 
