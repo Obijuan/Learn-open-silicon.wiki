@@ -1346,8 +1346,6 @@ El fichero **STL** se abre, y esto es lo que vemos
 
 Como lo que se muestra es la **vista superior**, y el formato STL no permite definir colores, sólo vemos la parte superior del sustrato y no se aprecian el resto de capas. Para verlas mejor hay que **rotar** el diseño, y así lo vemos en un **tono de grises**
 
-🚧 TODO 🚧  
-
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/45-freecad-4.png)  
 
 Vamos a cambiar el modo de ver el STL, para apreciar todas las **mallas**, ya que STL es un **formato de Mallas** (no define sólidos, sino superficies constituidas a partir de triángulos). Seleccionamos el objeto **mosfet-n** en la izquierda, luego nos vamos a la ventana de propiedades (Property view) y seleccionamos la pestaña de **View**. Dentro de ella cambiamos la propiedad **Display Mode** a **Flat Lines**
@@ -1361,6 +1359,8 @@ Esto es lo que vemos cuando el objeto deja de estar seleccionado
 Ahora además de las **cajas** que forman las diferentes zonas del diseño vemos los **triángulos** que las forman. Es la típica vista de mallas
 
 ### Guardando en formato FreeCad
+
+🚧 TODO 🚧  
 
 Antes de pasar a editar el STL, guardamos el diseño en formato nativo de FreeCAD, con el nombre **mosfet.FCStd**. Pinchamos en **File/Save as**
 
