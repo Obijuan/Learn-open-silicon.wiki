@@ -65,7 +65,7 @@ Cuando se arranca Siliwiz, aparece por defecto el Layout de un **inversor**, con
 
 🚧 TODO 🚧  
 
-Lo primero que hacemos es partir de un diseño en blanco. Para ello pinchamos en la parte superior y seleccionamos **blank.json**
+Lo primero que hacemos es partir de **un diseño en blanco**. Para ello pinchamos en la parte superior y seleccionamos **blank.json**
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/02-config-ini-1.png)  
 
