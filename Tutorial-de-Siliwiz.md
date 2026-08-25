@@ -1532,6 +1532,7 @@ Hemos diseñado nuestro primer **mosfet N** desde 0 utilizando **Siliwiz**. Lo h
 
 * [Matthew Venn](https://zerotoasiccourse.com/matt_venn/)  
 * [Zero to asic course](https://zerotoasiccourse.com/)  
+* [Aplicación Siliwiz](https://app.siliwiz.com/)  
 
 🚧 TODO 🚧  
 * Enlaces
