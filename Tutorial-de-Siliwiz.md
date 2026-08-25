@@ -181,8 +181,6 @@ Y por último ponemos la **etiqueta** para conectarlo a `vss`
 
 # Simulando el mosfet
 
-🚧 TODO 🚧  
-
 Vamos a simular el MOSFET. Pinchamos en el botón que pone **SIMULATION**
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/24-sim-1.png)  
@@ -191,7 +189,9 @@ De momento no aparece ninguna gráfica. Lo que queremos medir es **la corriente*
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/25-sim-2.png)  
 
-Al hacerlo se refresca la gráfica y se pinta la seña de entrada `in`, que es la que se introduce por la puerta. Se trata de una **rampa de tensión** que va desde 0 hasta 5v
+🚧 TODO 🚧  
+
+Al hacerlo se refresca la gráfica y se pinta la señal de entrada `in`, que es la que se introduce por la puerta. Se trata de una **rampa de tensión** que va desde 0 hasta 5v
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/26-sim-3.png)  
 
