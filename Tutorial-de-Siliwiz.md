@@ -1438,8 +1438,6 @@ Ahora ya nos aparece un nuevo objeto que no tiene los triángulos: se han refina
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/63-freecad-solid-09.png)  
 
-🚧 TODO 🚧  
-
 Este nuevo objeto creado no es independiente, sino que está asociado al objeto anterior **Component012(Solid)**. Para dejarlo como **un objeto independiente**, creamos **una copia simple**. Lo seleccionamos y pulsamos en **Part/Copy/Simple copy**
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/64-freecad-solid-10.png)  
@@ -1461,6 +1459,8 @@ Este es el resultado final. Mostramos todos los objetos
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/68-freecad-solid-14.png)  
 
 ### Convirtiendo el resto de componentes a objetos sólidos
+
+🚧 TODO 🚧  
 
 Hacemos los mismo con el resto de componentes. Resumimos aquí los pasos:
 
