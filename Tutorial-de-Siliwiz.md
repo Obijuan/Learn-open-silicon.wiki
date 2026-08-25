@@ -193,13 +193,13 @@ Al hacerlo se refresca la gráfica y se pinta la señal de entrada `in`, que es 
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/26-sim-3.png)  
 
-🚧 TODO 🚧  
-
 Queremos que se dibuje **la corriente que atraviesa el drenador**. Pinchamos en el botón **+** para añadirla
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/27-sim-4.png)  
 
-Aparece un panel de entrada donde escribirmos $i(vdd)*-1000$ y pulsamos **OK**. Lo que queremos que se dibuje es la corriente que circula por el drenador, que se denota como $i(vdd)$. Esa corriente **la multiplicamos por -1000** para que tenga signo positivo por un lado (sólo se pueden dibujar corrientes positivas en la herramienta de simulación) y para escalarla y que se vea junto con la tensión de entrada
+🚧 TODO 🚧  
+
+Aparece un panel de entrada donde escribirmos $i(vdd)*-1000$ y pulsamos **OK**. Lo que queremos que se dibuje es **la corriente** que circula por el drenador, que se denota como $i(vdd)$. Esa corriente **la multiplicamos por -1000** para que tenga signo positivo por un lado (sólo se pueden dibujar corrientes positivas en la herramienta de simulación) y para escalarla y que se vea junto con la tensión de entrada
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/28-sim-5.png)  
 
