@@ -91,8 +91,6 @@ En la parte de la derecha se encuentra la **sección transversal** donde podemos
 
 # Silicio tipo N
 
-🚧 TODO 🚧  
-
 Lo siguiente es crear la zona de **silicio tipo N** que luego se convertirá en la **fuente** y el **drenador** del MOSFET N. Pinchamos en la capa **n diffusion**
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/07-zona-N-1.png)  
@@ -106,6 +104,8 @@ Movemos la barra de deslizamiento hacia abajo para atravesar la zona N. En la se
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/09-zona-N-3.png)  
 
 # Colocando el polisilicio
+
+🚧 TODO 🚧  
 
 Para crear la puerta utilizamos el **polisilicio**. Seleccionamos la capa **polysilicon** y la colocamos encima de la zona N, atravesándola verticalmente
 
