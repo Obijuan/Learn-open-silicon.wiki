@@ -1382,8 +1382,6 @@ Nos vamos al banco de trabajo mesh. Esto depende de cómo tengas configura Freec
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/51-freecad-10-split1.png)  
 
-🚧 TODO 🚧  
-
 Además del objeto original **mosfet-n**, que sigue estando, han aparecido **12 componentes nuevos**
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/52-freecad-10-split2.png)  
@@ -1392,7 +1390,9 @@ El objeto **mosfet-n** lo podemos borrar, porque ya no lo necesitamos. Lo selecc
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/53-freecad-split3.png)  
 
-Se nos selecciona automáticamente el componente que está debajo del que hemos borrado, cuyo nombre es **Componente**. Como está seleccionado lo vemos en diferente color que el resto. ¡Se trata del sustrato!
+🚧 TODO 🚧  
+
+Se nos selecciona automáticamente el componente que está debajo del que hemos borrado, cuyo nombre es **Component**. Como está seleccionado lo vemos en diferente color que el resto. ¡Se trata del sustrato!
 
 Como experimento vamos a **Ocultar el sustrato**, pinchando en el ojo que tiene a su izquierda. El sustrato de desaparece, pero el resto de componentes siguen ahí. Ahora son objetos independientes
 
