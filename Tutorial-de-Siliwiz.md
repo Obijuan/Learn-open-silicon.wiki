@@ -278,8 +278,6 @@ Lo interesante de la simulación es que nos permite profundizar en qué parámet
 
 Vamos a modificar la **longitud del canal N del mosfet**, esto es, cambiando **la anchura del polisilio**. El objetivo es ver cómo afecta esta anchura a la corriente que pasa por el drenador
 
-🚧 TODO 🚧  
-
 Lo podemos hacer de dos maneras:
 
 1. **Borrando el polisilicio**, y dibujando uno nuevo. Para borrar pinchamos en el polisilicio con el **botón izquierdo** del ratón y luego seleccionamos **Delete**. Tras ello volvemos a dibujar el polisilicio como ya sabemos
@@ -301,6 +299,8 @@ Pulsamos OK. Cambia la longitud del canal (que es la anchura del polisilicio) y 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/39-modify-5.png)  
 
 # Visualizando el modelo en 3D
+
+🚧 TODO 🚧  
 
 Desde Siliwiz podemos obtener el **modelo 3D** en **formato STL**, que luego podemos editar con herramientas como **Blender** ó **FreeCad**, así como imprimir en 3D
 
