@@ -205,13 +205,13 @@ En la gráfica aparece la corriente, en color naranja
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/29-sim-6.png)  
 
-🚧 TODO 🚧  
-
 Comprobamos que cuando la tensión de la puerta es 0, NO hay corriente. Y cuando la tensión es de 5v, se tiene la corriente máxima. Es decir, que funciona correctamente **como un interruptor**: conduce o no conduce según que la entrada sea `1` ó `0`
 
 ¡¡El mosfet funciona!!
 
 # Guardando el diseño
+
+🚧 TODO 🚧  
 
 El diseño creado, que hemos visto que funciona, lo vamos a guardar en un fichero local. Para ello pinchamos en el **botón de SAVE**
 
