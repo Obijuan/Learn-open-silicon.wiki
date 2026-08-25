@@ -1529,6 +1529,9 @@ Hemos diseñado nuestro primer **mosfet N** desde 0 utilizando **Siliwiz**. Lo h
 
 # Créditos
 
+* Siliwiz es una herramienta creada por Matt Venn
+* Para la documentación del tutorial he utilizado información del curso [Zero to asic](https://zerotoasiccourse.com/) y del proyecto [TinyTapeout: ¡Fabrica tus propios chips!](https://tinytapeout.com/)
+
 # Enlaces
 
 * [Matthew Venn](https://zerotoasiccourse.com/matt_venn/)  
@@ -1536,7 +1539,9 @@ Hemos diseñado nuestro primer **mosfet N** desde 0 utilizando **Siliwiz**. Lo h
 * [Aplicación Siliwiz](https://app.siliwiz.com/)  
 * [FreeCAD](https://www.freecad.org)  
 * [Tecnología sky130](https://github.com/gdsfactory/skywater130)  
-* [Introducción a Siliwiz (Ingleś)](https://tinytapeout.com/es/siliwiz/introduction/)  
+* [Introducción a Siliwiz (Inglés)](https://tinytapeout.com/es/siliwiz/introduction/)  
+* [Dibujando una resistencia con Siliwiz (Inglés)](https://tinytapeout.com/siliwiz/resistors/)  
+* [TinyTapeout: ¡Fabrica tus propios chips!](https://tinytapeout.com/)
 
 🚧 TODO 🚧  
-* https://tinytapeout.com/siliwiz/resistors/
+
