@@ -32,12 +32,14 @@
 
 # Introducción
 
-🚧 TODO 🚧  
+
 
 [Siliwiz](https://app.siliwiz.com/) es un programa que corre on-line para aprender los **fundamentos del diseño de chips**, desarrollado por 
 [Matt Venn](https://zerotoasiccourse.com/matt_venn/) para su curso [Zero to asic](https://zerotoasiccourse.com/)  
 
-En este tutorial vamos a ver cómo diseñar el **layout** de un transistor **MOSFET-N**, y cómo simularlo. En la parte final exportaremos el MOSFET-N a **formato 3D** y lo reconstruiremos con la herramienta **FreeCAD**, para poder usarlo en nuestras documentaciones
+En este tutorial vamos a ver cómo diseñar el **layout** de un transistor **MOSFET-N**, y cómo simularlo. En la parte final exportaremos el MOSFET-N a **formato 3D** y lo reconstruiremos con la herramienta [FreeCAD](https://www.freecad.org), para poder usarlo en nuestras documentaciones
+
+🚧 TODO 🚧  
 
 Siliwiz NO es para fabricación, sino sólo para uso educativo. La tecnología que usa es una simplificación de la [sky130](https://github.com/gdsfactory/skywater130)
 
