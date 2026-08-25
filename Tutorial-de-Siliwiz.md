@@ -1476,8 +1476,6 @@ Así es como queda el **modelo 3D**
 
 ### Añadiendo texto
 
-🚧 TODO 🚧  
-
 Vamos a añadir el texto a los contactos para indicar cuál es cada uno. Pasamos al banco de trabajo **draft**. Como primer ejemplo colocaremos el texto de la fuente: **SOURCE**. Pinchamos sobre la cara superior del contacto metálico de la fuente para seleccionarla y luego pinchamos sobre el **plano de trabajo** para que se nos sitúe encima de ese contacto
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/70-freecad-text-01.png)  
@@ -1490,7 +1488,9 @@ Pinchamos ahora en el icono **Shape from text**
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/72-freecad-text-03.png)  
 
-Se abre un nuevo diálogo en la derecha. Escribimos el texto, `SOURCE`, luego dame el tamaño, por ejemplo 6, situamos el ratón en la zona de la rejilla donde queremos poner el texto y apretamos el botón izquierdo del ratón. Por último pinchamos en **OK**
+🚧 TODO 🚧  
+
+Se abre un nuevo diálogo en la derecha. Escribimos el texto, `SOURCE`, luego ponemos **el tamaño**, por ejemplo 6, situamos el ratón en la zona de la rejilla donde queremos poner el texto y apretamos el botón izquierdo del ratón. Por último pinchamos en **OK**
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/73-freecad-text-04.png)  
 
