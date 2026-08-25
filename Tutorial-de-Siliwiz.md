@@ -211,8 +211,6 @@ Comprobamos que cuando la tensión de la puerta es 0, NO hay corriente. Y cuando
 
 # Guardando el diseño
 
-🚧 TODO 🚧  
-
 El diseño creado, que hemos visto que funciona, lo vamos a guardar en un **fichero local**. Para ello pinchamos en el **botón de SAVE**
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/30-save-7.png)  
@@ -257,6 +255,8 @@ Este es el contenido del fichero creado
 ```
 
 # Cargando un diseño
+
+🚧 TODO 🚧  
 
 Por supuesto también podemos cargar un fichero grabado previamente. Partimos del estado inicial de Siliwiz, abriéndolo en una nueva pestaña. Aparece el diseño del inversor
 
