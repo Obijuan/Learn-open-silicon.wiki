@@ -1360,8 +1360,6 @@ Ahora además de las **cajas** que forman las diferentes zonas del diseño vemos
 
 ### Guardando en formato FreeCad
 
-🚧 TODO 🚧  
-
 Antes de pasar a editar el STL, guardamos el diseño en formato nativo de FreeCAD, con el nombre **mosfet.FCStd**. Pinchamos en **File/Save as**
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/48-freecad-7.png)  
@@ -1377,6 +1375,8 @@ Ahora nos aparece el nombre del diseño dentro de FreeCad
 ¡Ya está todo listo para empezar a editarlo! (si es que queremos...)
 
 ### Separando los componentes
+
+🚧 TODO 🚧  
 
 Lo que vemos es **un único objeto**, pero nosotros sabemos que en realidad está formado por componentes independientes, que son las diferentes cajas. Queremos obtener esas cajas como **objetos aislados**, para tratarlos individualmente. Esto lo hacemos desde el **banco de trabajo mesh**
 
