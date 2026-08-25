@@ -213,7 +213,7 @@ Comprobamos que cuando la tensión de la puerta es 0, NO hay corriente. Y cuando
 
 🚧 TODO 🚧  
 
-El diseño creado, que hemos visto que funciona, lo vamos a guardar en un fichero local. Para ello pinchamos en el **botón de SAVE**
+El diseño creado, que hemos visto que funciona, lo vamos a guardar en un **fichero local**. Para ello pinchamos en el **botón de SAVE**
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/30-save-7.png)  
 
