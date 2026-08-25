@@ -1496,8 +1496,6 @@ Nos aparece el texto `SOURCE` sobre el contacto de la fuente
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/74-freecad-text-05.png)  
 
-🚧 TODO 🚧  
-
 El texto se pone en el mismo plano que la superficie del contacto. Para que se vea mejor vamos a **subirlo 1 unidad**. Seleccionamos el texto y con el botón derecho damos a la opción de **Transform**. Lo desplazamos 1 en el sentido de **W**. Pinchamos en OK
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/75-freecad-text-06.png)  
@@ -1506,7 +1504,9 @@ Así es como se ve el texto
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/76-freecad-text-07.png)  
 
-Cambiamos sus propiedades para que tener un color Negro, y que resalte más, y renombramos el objeto a `label-source`. Esto ya lo sabemos hacer
+🚧 TODO 🚧  
+
+Cambiamos sus propiedades para que tenga un **color Negro**, y que resalte más, y renombramos el objeto a `label-source`. Esto ya lo sabemos hacer
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/77-freecad-text-08.png)  
 
