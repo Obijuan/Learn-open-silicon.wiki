@@ -1404,7 +1404,7 @@ El proceso lo vamos a hacer para TODOS LOS COMPONENTES, sin embargo sólo lo mos
 
 🚧 TODO 🚧  
 
-Lo primero es **cambiar el nombre** para hacerlo más reconocible. Lo cambiamos de **Component** a **sustrato-tmp**. El sufijo **-tmp** lo usamos para indicar que es un componente **temporal**, que luego borraremos cuando tengamos el final. El nombre se cambia fácilmente pulsando en el nombre del componente con el botón derecho y usando la opción **rename**. El resto de componentes los ocultamos para no generar ruido
+Lo primero es **cambiar el nombre** para hacerlo más reconocible. Lo cambiamos de **Component** a **sustrato-tmp**. El sufijo **-tmp** lo usamos para indicar que es un componente **temporal**, que luego borraremos cuando tengamos el final. El nombre se **cambia** fácilmente pulsando en el nombre del componente con el **botón derecho** y usando la opción **rename**. El resto de componentes los ocultamos para no generar ruido
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/55-freecad-solid-01.png)  
 
