@@ -53,8 +53,6 @@ Esto es lo que aparece cuando entramos en la herramienta
   * Muy buena para aprender los fundamentos
   * Simulación básica de los diseños
 
-🚧 TODO 🚧  
-
 ¿Para qué **NO** nos vale? ¿Qué limitaciones tiene?
 
 **Desventajas**:
@@ -62,6 +60,8 @@ Esto es lo que aparece cuando entramos en la herramienta
   * No es posible generar los ficheros **GDS** para fabricación
 
 # Configuración inicial
+
+🚧 TODO 🚧  
 
 Cuando se arranca Siliwiz, aparece por defecto el Layout de un inversor, construido a partir de un MOSFET-N y un MOSFET-P. Nosotros vamos a diseñar un MOSFET-N desde 0, y luego lo simularemos
 
