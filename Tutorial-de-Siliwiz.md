@@ -1344,9 +1344,9 @@ El fichero **STL** se abre, y esto es lo que vemos
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/44-freecad-3.png)  
 
-🚧 TODO 🚧  
+Como lo que se muestra es la **vista superior**, y el formato STL no permite definir colores, sólo vemos la parte superior del sustrato y no se aprecian el resto de capas. Para verlas mejor hay que **rotar** el diseño, y así lo vemos en un **tono de grises**
 
-Como lo que se muestra es la **vista superior**, y el formato STL no permite definir colores, sólo vemos la parte superior del sustrato y no se aprecian el resto de capas. Para verlas mejor hay que rotar el diseño, y así lo vemos en un **tono de grises**
+🚧 TODO 🚧  
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/45-freecad-4.png)  
 
