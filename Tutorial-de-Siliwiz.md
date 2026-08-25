@@ -73,8 +73,6 @@ Aparece un panel en blanco, que es donde vamos a crear nuestro diseño. ¡Estamo
 
 # Colocando el sustrato
 
-🚧 TODO 🚧  
-
 El chips está situado sobre **una capa de Silicio tipo P**, que llamamos **sustrato**. Para colocarlo pinchamos en la parte izquierda donde pone **p sustrate**
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/04-sustrato-1.png)  
@@ -89,7 +87,9 @@ Para ver la altura del sustrato vamos a visualizar la **sección transversal**. 
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/06-sustrato-3.png)
 
-En la parte de la derecha vemos la **sección transversal** donde podemos ver la altura del sustrato. La parte superior del plano de corte se muestra en la izquierda, y se puede mover hacia arriba y abajo con la barra deslizadora que separa ambos paneles  
+🚧 TODO 🚧  
+
+En la parte de la derecha se encuentra la **sección transversal** donde podemos ver la altura del sustrato. La parte superior del plano de corte se muestra en la izquierda, y se puede mover hacia arriba y abajo con la barra deslizadora que separa ambos paneles  
 
 # Silicio tipo N
 
