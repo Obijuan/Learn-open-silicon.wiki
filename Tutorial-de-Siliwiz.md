@@ -1392,13 +1392,13 @@ El objeto **mosfet-n** lo podemos borrar, porque ya no lo necesitamos. Lo selecc
 
 Se nos selecciona automáticamente el componente que está debajo del que hemos borrado, cuyo nombre es **Component**. Como está seleccionado lo vemos en diferente color que el resto. ¡Se trata del sustrato!
 
-🚧 TODO 🚧  
-
 Como experimento vamos a **Ocultar el sustrato**, pinchando en el ojo que tiene a su izquierda. El **sustrato desaparece**, pero el resto de componentes siguen ahí. Ahora son objetos independientes
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/54-freecad-split4.png)  
 
 ### Convirtiendo el sustrato p a objeto sólido
+
+🚧 TODO 🚧  
 
 Cada uno de los nuevos componentes los vamos a convertir a un **objeto sólido**, para poder tratarlos como cualquier otro objeto de Freecad, y por así sacar planos, realizar uniones, intersecciones, ediciones de propiedades...
 
