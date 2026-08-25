@@ -191,7 +191,7 @@ De momento no aparece ninguna gráfica. Lo que queremos medir es **la corriente*
 
 🚧 TODO 🚧  
 
-Al hacerlo se refresca la gráfica y se pinta la señal de entrada `in`, que es la que se introduce por la puerta. Se trata de una **rampa de tensión** que va desde 0 hasta 5v
+Al hacerlo se refresca la gráfica y se pinta la señal de entrada `in`, que es la que se introduce por la puerta. Se trata de una **rampa de tensión** que va desde **0** hasta **5v**
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/26-sim-3.png)  
 
