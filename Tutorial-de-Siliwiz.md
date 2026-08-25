@@ -50,6 +50,7 @@ Esto es lo que aparece cuando entramos en la herramienta
 ¿Por qué utilizar este programa?. Estas son las **ventajas** que tiene
 
 **Ventajas**
+  * Es **Software Libre**. Pertenece al **Patrimonio tecnológico de la humanidad**
   * Es **on-line**, y se ejecuta desde el **navegador**. Es multiplataforma y no necesita instalación
   * Muy fácil de utilizar
   * Interfaz moderna
