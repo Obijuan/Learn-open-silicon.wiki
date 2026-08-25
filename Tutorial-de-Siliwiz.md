@@ -1536,8 +1536,7 @@ Hemos diseñado nuestro primer **mosfet N** desde 0 utilizando **Siliwiz**. Lo h
 * [Aplicación Siliwiz](https://app.siliwiz.com/)  
 * [FreeCAD](https://www.freecad.org)  
 * [Tecnología sky130](https://github.com/gdsfactory/skywater130)  
+* [Introducción a Siliwiz (Ingleś)](https://tinytapeout.com/es/siliwiz/introduction/)  
 
 🚧 TODO 🚧  
-* Enlaces
-* [Siliwiz: Introduccion](https://tinytapeout.com/es/siliwiz/introduction/)  
 * https://tinytapeout.com/siliwiz/resistors/
