@@ -300,8 +300,6 @@ Pulsamos OK. Cambia la longitud del canal (que es la anchura del polisilicio) y 
 
 # Visualizando el modelo en 3D
 
-🚧 TODO 🚧  
-
 Desde Siliwiz exportamos el **modelo 3D** en **formato STL**, que luego podemos editar con herramientas como **Blender** o **FreeCad**, así como imprimir en 3D
 
 ## Exportando a STL
@@ -1329,6 +1327,8 @@ solid Mesh
 endsolid Mesh
 ```
 ## Usando Freecad
+
+🚧 TODO 🚧  
 
 Desde [FreeCAD](https://www.freecad.org) podemos visualizar el modelo 3D. Sin embargo, el formato STL NO incluye colores, por lo que lo veremos todo en tonos grises. Aprovecharemos este apartado no sólo para importar el STL y verlo en gris, sino para convertir todos sus componentes a **objetos sólidos** de FreeCAD, para tenerlos por separados y poder moverlos, editarlos y cambiar sus colores
 
