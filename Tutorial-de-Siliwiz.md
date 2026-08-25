@@ -1540,6 +1540,3 @@ Hemos diseñado nuestro primer **mosfet N** desde 0 utilizando **Siliwiz**. Lo h
 * [Introducción a Siliwiz (Inglés)](https://tinytapeout.com/es/siliwiz/introduction/)  
 * [Dibujando una resistencia con Siliwiz (Inglés)](https://tinytapeout.com/siliwiz/resistors/)  
 * [TinyTapeout: ¡Fabrica tus propios chips!](https://tinytapeout.com/)
-
-🚧 TODO 🚧  
-
