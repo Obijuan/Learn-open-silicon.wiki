@@ -1,3 +1,5 @@
+![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/Portada.svg)  
+
 # Contenido
 * [Introducción](#introducci%C3%B3n)  
 * [Configuración inicial](#configuraci%C3%B3n-inicial)  
