@@ -119,8 +119,6 @@ También observamos que NO HAY ERRORES DRC. Es decir, que no se están violando 
 
 # Colocando las vías
 
-🚧 TODO 🚧  
-
 Para realizar la conexión con el exterior primero hay que colocar las **vías**, que nos une la **zona actual** con la capa superior donde estará el **metal**
 
 Para colocar las vías pinchamos en la capa **metal1 via** y las colocamos en contacto con las dos zonas N (Fuente y drenador) y el polisilicio (Puerta)
@@ -132,6 +130,8 @@ Si movemos la sección hacia la puerta, podemos ver la tercera vía ahí, y que 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/13-polisilicio-3.png)  
 
 # Colocando los contactos metálicos
+
+🚧 TODO 🚧  
 
 Encima de las vías colocamos los **contactos metálicos**. Seleccionamos la capa **metal1** y colocamos rectángulos sobre las vías
 
