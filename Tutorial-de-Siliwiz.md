@@ -187,7 +187,7 @@ Vamos a simular el MOSFET. Pinchamos en el botón que pone **SIMULATION**
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/24-sim-1.png)  
 
-De momento no aparece ninguna gráfica. Lo que queremos medir es **la corriente** que atraviesa el drenador, que en notación de spice se escribe como `i(vdd)`. Primero eliminamos la etiqueta `out`
+De momento no aparece ninguna gráfica. Lo que queremos medir es **la corriente** que atraviesa **el drenador**, que en notación de spice se escribe como `i(vdd)`. Primero eliminamos la etiqueta `out`
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/25-sim-2.png)  
 
