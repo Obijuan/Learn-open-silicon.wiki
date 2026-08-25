@@ -1535,6 +1535,8 @@ Hemos diseñado nuestro primer **mosfet N** desde 0 utilizando **Siliwiz**. Lo h
 * [Matthew Venn](https://zerotoasiccourse.com/matt_venn/)  
 * [Zero to asic course](https://zerotoasiccourse.com/)  
 * [Aplicación Siliwiz](https://app.siliwiz.com/)  
+* [FreeCAD](https://www.freecad.org)  
+* [Tecnología sky130](https://github.com/gdsfactory/skywater130)  
 
 🚧 TODO 🚧  
 * Enlaces
