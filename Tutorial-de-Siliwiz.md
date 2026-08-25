@@ -1509,7 +1509,7 @@ Repetimos el proceso con el resto de etiquetas
 
 # Conclusiones
 
-Hemos diseñado nuestro primer mosfet desde 0 utilizando Siliwiz. Lo hemos simulado y por último lo hemos exportado a 3D. Para hacer mejores documentaciones, hemos aprovechado para tener el modelo 3D de manera nativa en FreeCAD. Esto viene muy bien para hacer documentaciones
+Hemos diseñado nuestro primer **mosfet N** desde 0 utilizando **Siliwiz**. Lo hemos **simulado** y por último lo hemos **exportado a 3D**. Para hacer mejores documentaciones, hemos aprovechado para tener el modelo 3D de manera nativa en **FreeCAD**
 
 # Autor
 * [Juan González-Gómez](https://obijuan.github.io/) (Obijuan)
