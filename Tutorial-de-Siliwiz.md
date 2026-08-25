@@ -111,7 +111,7 @@ Para crear la puerta utilizamos el **polisilicio**. Seleccionamos la capa **poly
 
 🚧 TODO 🚧  
 
-En la sección vemos cómo ahora la herramienta **separa la Zona N en dos**, una para la **fuente** y otra para el **drenador**. Debajo del polisicio no aparece nada en la sección, pero ahí está situado el **óxido de silicio**
+En la sección vemos cómo ahora la herramienta **separa la Zona N en dos**, una para la **fuente** y otra para el **drenador**. Debajo del polisilicio no aparece nada en la sección, pero ahí está situado el **óxido de silicio**
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/11-polisilicio-1.png)  
 
