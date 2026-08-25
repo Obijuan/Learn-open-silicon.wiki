@@ -63,8 +63,6 @@ Esto es lo que aparece cuando entramos en la herramienta
 
 Cuando se arranca Siliwiz, aparece por defecto el Layout de un **inversor**, construido a partir de un MOSFET-N y un MOSFET-P. Nosotros vamos a diseñar un **MOSFET-N desde 0**, y luego lo simularemos
 
-🚧 TODO 🚧  
-
 Lo primero que hacemos es partir de **un diseño en blanco**. Para ello pinchamos en la parte superior y seleccionamos **blank.json**
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/02-config-ini-1.png)  
@@ -74,6 +72,8 @@ Aparece un panel en blanco, que es donde vamos a crear nuestro diseño. ¡Estamo
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/03-config-ini-2.png)  
 
 # Colocando el sustrato
+
+🚧 TODO 🚧  
 
 El chips está situado sobre una capa de Silicio tipo P, que llamamos **sustrato**. Para colocarlo pinchamos en la parte izquierda donde pone **p sustrate**
 
