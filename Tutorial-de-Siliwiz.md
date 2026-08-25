@@ -109,8 +109,6 @@ Para crear la puerta utilizamos el **polisilicio**. Seleccionamos la capa **poly
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/10-zona-N-4.png)  
 
-🚧 TODO 🚧  
-
 En la sección vemos cómo ahora la herramienta **separa la Zona N en dos**, una para la **fuente** y otra para el **drenador**. Debajo del polisilicio no aparece nada en la sección, pero ahí está situado el **óxido de silicio**
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/11-polisilicio-1.png)  
@@ -120,6 +118,8 @@ También observamos que NO HAY ERRORES DRC. Es decir, que no se están violando 
 ¡El transistor ya está listo! Ahora tenemos que sacar sus terminales (Fuente, drenador y puerta) hacia los contactos metálicos para llevarlos al exterior
 
 # Colocando las vías
+
+🚧 TODO 🚧  
 
 Para realizar la conexión con el exterior primero hay que colocar las **vías**, que nos une la zona actual con la capa superior por donde estará el metal
 
