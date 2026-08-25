@@ -93,7 +93,7 @@ En la parte de la derecha se encuentra la **sección transversal** donde podemos
 
 🚧 TODO 🚧  
 
-Lo siguiente es crear la zona de **silicio tipo N** que luego se convertirá en la fuente y el drenador del MOSFET N. Pinchamos en la capa **n diffusion**
+Lo siguiente es crear la zona de **silicio tipo N** que luego se convertirá en la **fuente** y el **drenador** del MOSFET N. Pinchamos en la capa **n diffusion**
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/07-zona-N-1.png)  
 
