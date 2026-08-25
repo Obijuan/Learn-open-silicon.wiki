@@ -1504,8 +1504,6 @@ Así es como se ve el texto
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/76-freecad-text-07.png)  
 
-🚧 TODO 🚧  
-
 Cambiamos sus propiedades para que tenga un **color Negro**, y que resalte más, y renombramos el objeto a `label-source`. Esto ya lo sabemos hacer
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/77-freecad-text-08.png)  
@@ -1515,6 +1513,8 @@ Repetimos el proceso con el resto de etiquetas
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/78-freecad-text-09.png)  
 
 # Conclusiones
+
+🚧 TODO 🚧  
 
 Hemos diseñado nuestro primer **mosfet N** desde 0 utilizando **Siliwiz**. Lo hemos **simulado** y por último lo hemos **exportado a 3D**. Para hacer mejores documentaciones, hemos aprovechado para tener el modelo 3D de manera nativa en **FreeCAD**
 
