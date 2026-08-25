@@ -141,8 +141,6 @@ No hay errores de DRC. Comprobamos que el contacto metálico de la puerta tambi�
 
 # Colocando las etiquetas
 
-🚧 TODO 🚧  
-
 Lo siguiente es **identificar** los contactos asignándoles un **nombre** a través de una **etiqueta**. Vamos a colocar las etiquetas para establecer las conexiones con **las alimentaciones**. Así, asignaremos la **fuente** a **vss** (0v), el **drenador** a **vdd** (1.8v) y la **puerta** a **in**. La etiqueta **in** es la que utilizaremos para introducir la tensión de entrada para simular el MOSFET N
 
 Primero vamos a conectar **la fuente**. Pinchamos con el **botón izquierdo** del ratón sobre el contacto metálico de la fuente. Aparece un menú. Pinchamos en **Set Label**
@@ -162,6 +160,8 @@ Repetimos el mismo proceso para el drenador y la puerta. Así es como queda
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/19-etiquetas-4.png)  
 
 # Conexión del sustrato a vss
+
+🚧 TODO 🚧  
 
 Para terminar el transistor, hay que conectar el **sustrato p** a la tensión `vss`, es decir, a gnd. Para realizar esta conexión primero hay que colocar una zona **p tap**. Pinchamos en la capa **p tap** y la colocamos
 
