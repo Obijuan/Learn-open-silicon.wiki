@@ -121,7 +121,7 @@ También observamos que NO HAY ERRORES DRC. Es decir, que no se están violando 
 
 🚧 TODO 🚧  
 
-Para realizar la conexión con el exterior primero hay que colocar las **vías**, que nos une la **zona actual** con la capa superior por donde estará el **metal**
+Para realizar la conexión con el exterior primero hay que colocar las **vías**, que nos une la **zona actual** con la capa superior donde estará el **metal**
 
 Para colocar las vías pinchamos en la capa **metal1 via** y las colocamos en contacto con las dos zonas N (Fuente y drenador) y el polisilicio (Puerta)
 
