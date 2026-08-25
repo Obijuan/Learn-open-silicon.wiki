@@ -207,7 +207,7 @@ En la gráfica aparece la corriente, en color naranja
 
 🚧 TODO 🚧  
 
-Comprobamos que cuando la tensión de la puerta es 0, NO hay corriente. Y cuando la tensión es de 5v, se tiene la corriente máxima. Es decir, que funciona correctamente como un interruptor: conduce o no conduce según que la entrada sea `1` ó `0`
+Comprobamos que cuando la tensión de la puerta es 0, NO hay corriente. Y cuando la tensión es de 5v, se tiene la corriente máxima. Es decir, que funciona correctamente **como un interruptor**: conduce o no conduce según que la entrada sea `1` ó `0`
 
 ¡¡El mosfet funciona!!
 
