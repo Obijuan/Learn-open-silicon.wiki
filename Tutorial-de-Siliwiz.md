@@ -87,11 +87,11 @@ Para ver la altura del sustrato vamos a visualizar la **sección transversal**. 
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/06-sustrato-3.png)
 
-🚧 TODO 🚧  
-
-En la parte de la derecha se encuentra la **sección transversal** donde podemos ver la altura del sustrato. La parte superior del plano de corte se muestra en la izquierda, y se puede mover hacia arriba y abajo con la barra deslizadora que separa ambos paneles  
+En la parte de la derecha se encuentra la **sección transversal** donde podemos ver la altura del sustrato. La parte superior del plano de corte se muestra en la izquierda, y se puede mover hacia arriba y abajo con **la barra deslizadora** que separa ambos paneles  
 
 # Silicio tipo N
+
+🚧 TODO 🚧  
 
 Lo siguiente es crear la zona de **silicio tipo N** que luego se convertirá en la fuente y el drenador del MOSFET N. Pinchamos en la capa **n diffusion**
 
