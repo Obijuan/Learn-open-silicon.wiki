@@ -1402,8 +1402,6 @@ Cada uno de los nuevos componentes los vamos a convertir a un **objeto sólido**
 
 El proceso lo vamos a hacer para TODOS LOS COMPONENTES, sin embargo sólo lo mostraremos para el **sustrato p**, y luego habrá que repetir los mismos pasos para los otros componentes
 
-🚧 TODO 🚧  
-
 Lo primero es **cambiar el nombre** para hacerlo más reconocible. Lo cambiamos de **Component** a **sustrato-tmp**. El sufijo **-tmp** lo usamos para indicar que es un componente **temporal**, que luego borraremos cuando tengamos el final. El nombre se **cambia** fácilmente pulsando en el nombre del componente con el **botón derecho** y usando la opción **rename**. El resto de componentes los ocultamos para no generar ruido
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/55-freecad-solid-01.png)  
@@ -1440,7 +1438,9 @@ Ahora ya nos aparece un nuevo objeto que no tiene los triángulos: se han refina
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/63-freecad-solid-09.png)  
 
-Este nuevo objeto creado no es independiente, sino que está asociado al objeto anterior **Component012(Solid)**. Para dejarlo como un objeto independiente, creamos **una copia simple**. Lo seleccionamos y pulsamos en **Part/Copy/Simple copy**
+🚧 TODO 🚧  
+
+Este nuevo objeto creado no es independiente, sino que está asociado al objeto anterior **Component012(Solid)**. Para dejarlo como **un objeto independiente**, creamos **una copia simple**. Lo seleccionamos y pulsamos en **Part/Copy/Simple copy**
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/64-freecad-solid-10.png)  
 
