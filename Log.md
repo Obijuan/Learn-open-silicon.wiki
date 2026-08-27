@@ -383,8 +383,6 @@ Otra forma de obtener el tamaño de la **caja** es escribiendo el comando `box`
 
 ### Guardando el diseño en un fichero
 
-🚧 TODO 🚧  
-
 Este diseño lo vamos a guardar en el fichero `mosfet-n.mag`. Para ello pinchamos en **cell/save as**
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_14-magic-tutorial-save-as.png)  
@@ -414,6 +412,8 @@ timestamp 0
 ```
 
 ### Nuestro primer MOSFET-N
+
+🚧 TODO 🚧  
 
 Vamos a crear nuestro primero MOSFET-N. Se hace dibujando 2 rectángulos: uno para marcar las **zonas N**, y otro para el **polisilicio** de la **puerta**. A partir de estos dos rectángulos, magic calcula los parámetros necesarios para la fabricación del mosfet
 
