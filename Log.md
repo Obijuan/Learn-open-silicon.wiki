@@ -352,8 +352,6 @@ Todas estas opciones están disponibles también desde el menú **windows**
 
 ### Configurando el grid
 
-🚧 TODO 🚧  
-
 Antes de empezar a diseñar vamos configurar el grid. Pinchamos en **windows** y luego **Set grid 0.05um**. Con esto establecemos la resolución de la cuadrícula en 0.05µm (50nm)
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-15_09-magic-tutorial-set-grid.png)  
@@ -372,6 +370,8 @@ Ahora pinchamos en la opción **windows/Snap-to-grid-on** para que la caja esté
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_11-magic-tutorial-snap.png)  
 
 ### Midiendo el tamaño de la caja
+
+🚧 TODO 🚧  
 
 Si pinchamos en la opción **Windows/Measure box** o apretamos la tecla `b`, nos aparecerán las dimensiones de la **caja actual** en la ventana de texto:
 
