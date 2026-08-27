@@ -310,9 +310,6 @@ ok... tras trastear con magic ya parece que empiezo a entender un poco el funcio
 
 ## Mini-tutorial magic
 
-🚧 TODO 🚧  
-
-
 Arrancamos magic desde cero:
 
 ```bash
@@ -336,6 +333,8 @@ El bloque cursor lo vamos a nombre como **la caja**
 Las unidades por defecto que vamos a utilizar son **micrómetros** (µm), que en magic se usa el **prefijo um**. Las dimensiones de la caja por defecto, la que aparece al inicio son de **0.010um x 0.010um**
 
 ### Haciendo zoom
+
+🚧 TODO 🚧  
 
 Para hacer zoom pulsamos en la tecla `z`. Vemos como la caja se ve más grande
 
