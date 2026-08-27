@@ -1,3 +1,6 @@
+> [!NOTE]
+> Este tutorial se ha migrado a esta página: [https://obijuan.github.io/Tutorial-Siliwiz/](https://obijuan.github.io/Tutorial-Siliwiz/)
+
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Siliwiz/images/Portada.svg)  
 
 # Contenido
