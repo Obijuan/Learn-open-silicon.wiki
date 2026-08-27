@@ -469,8 +469,6 @@ Ahora sólo queda **1 error de DRC**. Se muestra en la capa errors las cuadrícu
 
 #### Ampliando la altura de la Zona N
 
-🚧 TODO 🚧  
-
 Repetimos el proceso. Con el **botón derecho** seleccionamos el punto de la cuadrícula donde queremos que se sitúe **la esquina superior derecha** de la caja
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_24-magic-tutorial-zona-n-resize3.png)  
@@ -482,6 +480,8 @@ Y la convertimos en zona de difusión n. Ahora ya sín se cumplen las reglas DRC
 Hemos dibujado la **zona N mínima**
 
 #### Zona N definitiva
+
+🚧 TODO 🚧  
 
 Cuando creamos un mosfet N, la zona N tiene que ser más grande, para cumplir con todas las reglas de diseño. Su tamaño tiene que ser al menos de 0.650um x 0.450um. Así que la vamos a crear desde 0
 
