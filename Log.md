@@ -310,6 +310,9 @@ ok... tras trastear con magic ya parece que empiezo a entender un poco el funcio
 
 ## Mini-tutorial magic
 
+🚧 TODO 🚧  
+
+
 Arrancamos magic desde cero:
 
 ```bash
