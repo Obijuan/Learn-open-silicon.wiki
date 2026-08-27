@@ -417,8 +417,6 @@ Vamos a crear nuestro primero MOSFET-N. Se hace dibujando 2 rectángulos: uno pa
 
 #### Dibujando una zona N mínima
 
-🚧 TODO 🚧  
-
 La zona N mínima que podemos dibujar está determinada por el tamaño del grid, que lo hemos fichado en 0.050um x 0.050um (50nm x 50nm). Este es el tamaño que tiene la **caja** actual. Pulsamos `ctrl-z` para verlo centrado y a su mayor tamaño
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_17-magic-tutorial-zona-n-min.png)  
@@ -444,6 +442,8 @@ Ahora se ven todas las cuadrículas nuevas. Por la parte superior hay 2 que indi
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_20-magic-tutorial-zona-n-layers.png)  
  
 #### Viendo los errores drc
+
+🚧 TODO 🚧  
 
 Para ver los errores pinchamos en **Options/DRC Manager**
 
