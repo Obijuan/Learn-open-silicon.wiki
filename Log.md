@@ -493,8 +493,6 @@ Ahora vamos a poner una zona N de 0.65 x 0.45 (um) en el origien. Utilizamos el 
 
 #### Polisilicio
 
-🚧 TODO 🚧  
-
 Ahora hay que poner la zona de polisilicio que atraviesa la zona N, para generar las 2 zonas N, una a la izquierda y otra a la derecha, y la conexión con la puerta. Para no violar las reglas DRC, el polisilicio debe sobresalir 0.15um por arriba y por abajo
 
 Primero marcamos la casilla donde va a estar la **esquina inferior izquierda** del polisilicio. Esto lo hacemos apretando el **botón izquierdo** del ratón
@@ -526,6 +524,8 @@ En el MOSFET N hay 3 capas:
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_32-magic-tutorial-mosfet-n.png)  
 
 #### Mostrando/ocultando capas
+
+🚧 TODO 🚧  
 
 Todas las capas definidas en la tecnología Sky130A se encuentran en el panel de la derecha, como ya hemos visto. Es posible ocultar las capas visibles, así como volver a mostrarlas. Para **ocultar** hay que pinchar en la capa correspondiente usando **el botón derecho del ratón**
 
