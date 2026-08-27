@@ -371,8 +371,6 @@ Ahora pinchamos en la opción **windows/Snap-to-grid-on** para que la caja esté
 
 ### Midiendo el tamaño de la caja
 
-🚧 TODO 🚧  
-
 Si pinchamos en la opción **Windows/Measure box** o apretamos la tecla `b`, nos aparecerán las dimensiones de la **caja actual** en la ventana de texto:
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_12-magic-tutorial-measure.png)  
@@ -384,6 +382,8 @@ Otra forma de obtener el tamaño de la **caja** es escribiendo el comando `box`
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_13-magic-tutorial-measure2.png)  
 
 ### Guardando el diseño en un fichero
+
+🚧 TODO 🚧  
 
 Este diseño lo vamos a guardar en el fichero `mosfet-n.mag`. Para ello pinchamos en **cell/save as**
 
