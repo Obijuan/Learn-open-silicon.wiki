@@ -455,8 +455,6 @@ Lo que significa es que la zona de difusión N tiene unas dimensiones menores qu
 
 #### Ampliando la anchura de la zona N
 
-🚧 TODO 🚧  
-
 Vamos a solucionar primero el problema de la anchura. La anchura actual es de 0.050um, pero debe ser al menos de 0.150um. Situamos el puntero del ratón cerca de la zona donde queremos que se sitúe la **esquina superior derecha** de la **nueva caja** y pulsamos el **botón derecho del ratón**
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-16_23-magic-tutorial-zona-n-resize.png)  
@@ -470,6 +468,8 @@ Ahora pintamos la nueva zona, ejecutando el comando `paint ndiffusion`, igual qu
 Ahora sólo queda **1 error de DRC**. Se muestra en la capa errors las cuadrículas que deberían ser zonas de difusión n, es decir, hay que ampliar la altura para que sea de al menos 0.150um
 
 #### Ampliando la altura de la Zona N
+
+🚧 TODO 🚧  
 
 Repetimos el proceso. Con el **botón derecho** seleccionamos el punto de la cuadrícula donde queremos que se sitúe **la esquina superior derecha** de la caja
 
