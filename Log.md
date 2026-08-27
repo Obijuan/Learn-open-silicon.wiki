@@ -541,8 +541,6 @@ Para volver a **visualizar** cualquier capa basta con pinchar en la capa y usar 
 
 #### Conectando la fuente
 
-🚧 TODO 🚧  
-
 Vamos a aprender a realizar conexiones a la fuente y el drenador, que son iguales. Ambos parten de la capa `ndiffusion`
 
 El punto de partida es una zona N cruzada por el polisilicio, como en el apartado anterior, pero con la geometría ligeramente cambiada: más espacio en las zonas N para que quepan los contactos nuevos que vamos a añadir
@@ -596,6 +594,8 @@ Nos aparece la **capa locali**. Ahora ya NO hay errores de DRC
 ### Nuestro primer MOSFET-N
 
 #### Conectando la fuente
+
+🚧 TODO 🚧  
 
 Ya tenemos conectada la capa `locali` con la capa `ndifussion` de nuestra fuente, a través de la vía `ndcontact`. Vamos a verificar que magic detecta que ambas capas están conectadas. Situamos el cursor dentro de la capa `locali`
 
