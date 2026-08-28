@@ -716,8 +716,6 @@ Así es como queda en 3D lo que llevamos construido
 
 #### Conexión con el sustrato
 
-🚧 TODO 🚧  
-
 El sustrato-p hay que sacarlo también al exterior, para conectarlo a `gnd`. Para su conexión primero hay que crear una zona con extra de portadores p que se denomina `psubstratepdiff`. Primero dibujamos la caja y luego apretamos con el **botón central del ratón** en la capa `psubstratepdiff`
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_26-magic-tutorial-mosfet-n-subs-1.png)  
@@ -754,6 +752,8 @@ Este es el modelo 3D de lo que llevamos hasta ahora
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_30-magic-tutorial-mosfet-n-subs-3D.svg)  
 
 #### Conexión con el drenador
+
+🚧 TODO 🚧  
 
 Es la misma que con la fuente. Hay que colocar una vía `ndcontact`, la capa `locali`, la vía `viali` y la capa `metal1`
 Con la tecla `s` comprobamos que todas las capas del drenador están conectadas
