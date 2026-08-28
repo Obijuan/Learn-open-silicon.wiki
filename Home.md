@@ -154,13 +154,13 @@ La molécula de hidrógeno $H_2$ tiene también 2 protones, y 2 electrones, pero
 
 ## El resto de átomos
 
-🚧 DEBUG 🚧
-
 El siguiente átomo es el de Litio (Li), que tiene número atómico 3, luego el Berilio (Be) con 4, y así sucesivamente con todos los elementos conocidos. Cada nuevo elemento tiene un protón más que el anterior. También tiene más neutrones, pero esto lo vamos a obviar, porque los neutrones sólo aportan masa al átomo, y no es importante para el diseño de circuitos
 
 Otra clave en la diferencia entre los átomos es en dónde se sitúan **los órbitales de los electrones**. Cuando más protones, más electrones se necesitan, y estos se sitúan en diferentes orbitales, en regiones diferentes del espacio. Para el estudio de los circuitos lo único que nos interesa es conocer son los electrones situados en **los orbitales más exteriores**, que tiene la **menor energia**, y son los causantes de que los átomos se enlacen a otros átomos
 
 # Materiales conductores
+
+🚧 DEBUG 🚧
 
 En la naturaleza existen materiales que tienen la capacidad de **conducir la electricidad**. Cuando se someten a la acción de un **campo eléctrico**, los electrones se desplazan por el material. Uno de los elementos más conductores que existen es el **cobre**, que es el que utilizaremos como ejemplo. La mayoría de los cables que utilizamos para conectar nuestros aparatos electrónicos utilizan **cables de coble**
 
