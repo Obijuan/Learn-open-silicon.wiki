@@ -988,8 +988,6 @@ El transistor está FUNCIONANDO!!!
 
 ### Formato de fabricacion GDS
 
-🚧 TODO 🚧  
-
 Para la fabricación de los chips se necesita generar un archivo que contiene la información sobre todas las máscaras que hay que generar para la construcción de las diferentes capas del chip. Uno de los formatos utilizado es el GDS
 
 Desde Magic podemos generar el archivo de fabricación muy fácilmente con el comando `gds write`
@@ -1001,6 +999,8 @@ Como ejemplo vamos a exportar el mosfet_n. Una vez cargado en Magic, ejecutamos 
 Se nos genera el fichero `mosfet_n.gds`. ¡Listos para fabricar!
 
 ## Herramienta klayout
+
+🚧 TODO 🚧  
 
 Para visualizar los archivos GDS podemos utilizar la herramienta [Klayout](https://www.klayout.de/). Para instalarlo en Ubuntu hay que descargar el fichero `.deb` desde aquí: https://www.klayout.de/build.html
 
