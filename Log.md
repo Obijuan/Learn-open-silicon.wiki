@@ -778,8 +778,6 @@ Y este es el modelo 3D final
 
 #### Simulando el MOSFET-N
 
-🚧 TODO 🚧  
-
 Una vez que tenemos diseñado el MOSFET-N, el siguiente paso es simularlo en **spice**. He instalado **ngspic** utilizando el comando:
 
 ```bash
@@ -989,6 +987,8 @@ Esta es la gráfica que aparece:
 El transistor está FUNCIONANDO!!!
 
 ### Formato de fabricacion GDS
+
+🚧 TODO 🚧  
 
 Para la fabricación de los chips se necesita generar un archivo que contiene la información sobre todas las máscaras que hay que generar para la construcción de las diferentes capas del chip. Uno de los formatos utilizado es el GDS
 
