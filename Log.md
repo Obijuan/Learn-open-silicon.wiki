@@ -675,8 +675,6 @@ Ya está la **FUENTE** terminada
 
 #### Conectando la puerta
 
-🚧 TODO 🚧  
-
 Para conectar la puerta primero temos que agrandar la parte del polysilicio para que rodee por completo la vía que pondremos más adelante
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_18-magic-tutorial-mosfet-n-gate1.png)  
@@ -717,6 +715,8 @@ Así es como queda en 3D lo que llevamos construido
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_25-magic-tutorial-mosfet-n-gate-3D.svg)  
 
 #### Conexión con el sustrato
+
+🚧 TODO 🚧  
 
 El sustrato-p hay que sacarlo también al exterior, para conectarlo a `gnd`. Para su conexión primero hay que crear una zona con extra de portadores p que se denomina `psubstratepdiff`. Primero dibujamos la caja y luego apretamos con el **botón central del ratón** en la capa `psubstratepdiff`
 
