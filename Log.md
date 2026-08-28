@@ -1,3 +1,6 @@
+>[!NOTE]
+> Toda la información se ha recopilado en este [Tutorial de Magic](https://obijuan.github.io/Tutorial-Magic/)  
+
 # Introducción
 
 Notas y pruebas en sucio sobre las herramientas para diseño de chips (asic)
