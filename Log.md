@@ -595,8 +595,6 @@ Nos aparece la **capa locali**. Ahora ya NO hay errores de DRC
 
 #### Conectando la fuente
 
-🚧 TODO 🚧  
-
 Ya tenemos conectada la capa `locali` con la capa `ndifussion` de nuestra fuente, a través de la vía `ndcontact`. Vamos a verificar que magic detecta que ambas capas están conectadas. Situamos el cursor dentro de la capa `locali`
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-19_01-magic-tutorial-mosfet-n-li3.png)  
@@ -676,6 +674,8 @@ La etiqueta cambia a color azul para indicar que es un puerto
 Ya está la **FUENTE** terminada
 
 #### Conectando la puerta
+
+🚧 TODO 🚧  
 
 Para conectar la puerta primero temos que agrandar la parte del polysilicio para que rodee por completo la vía que pondremos más adelante
 
