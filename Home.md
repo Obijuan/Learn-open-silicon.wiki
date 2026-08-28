@@ -112,6 +112,8 @@ La masa del átomo se encuentra en las partículas del núcleo. Los electrones t
 
 ## Clasificando átomos
 
+🚧 DEBUG 🚧
+
 Aunque en la naturaleza hay muchísimos tipos de minerales y materiales, es sorprendente la simplicidad subyacente a todos ellos. Al final están compuestas por **átomos** unidos entre sí. Y lo único en que se diferencian estos átomos es en la **cantidad de protones** que hay que hay en el núcleo. 
 
 Los neutrones aporta masa, pero no tienen carga. Y no cambian las propiedades fundamentales de los materiales. Por ello, nos centraremos en las dos partículas fundamentales: los electrones con la carga negativa y los protones con la positiva
