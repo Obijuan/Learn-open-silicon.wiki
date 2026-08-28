@@ -63,7 +63,7 @@ En este borrador voy a ir aprendiendo y profundizando sobre todo esto
   * [Oscilador: Almacenamiento de un bit](#oscilador-almacenamiento-de-un-bit)  
   * [Puerta de transmisión](#puerta-de-transmisi%C3%B3n-tg)  
   * [Latch](#latch)  
-* [Implementación del biestable D](#implementaci%C3%B3n-del-biestable-d)  
+  * [Implementación del biestable D](#implementaci%C3%B3n-del-biestable-d)  
 * [Diseño de chips](#dise%C3%B1o-de-chips)  
   * [PDK (Process Design Kit)](#pdk-process-design-kit)  
     * [Sywater 130nm](#skywater-130nm)  
