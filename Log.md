@@ -753,8 +753,6 @@ Este es el modelo 3D de lo que llevamos hasta ahora
 
 #### Conexión con el drenador
 
-🚧 TODO 🚧  
-
 Es la misma que con la fuente. Hay que colocar una vía `ndcontact`, la capa `locali`, la vía `viali` y la capa `metal1`
 Con la tecla `s` comprobamos que todas las capas del drenador están conectadas
 
@@ -779,6 +777,8 @@ Y este es el modelo 3D final
 ### Nuestro primer MOSFET-N
 
 #### Simulando el MOSFET-N
+
+🚧 TODO 🚧  
 
 Una vez que tenemos diseñado el MOSFET-N, el siguiente paso es simularlo en **spice**. He instalado **ngspic** utilizando el comando:
 
