@@ -112,8 +112,6 @@ La masa del átomo se encuentra en las partículas del núcleo. Los electrones t
 
 ## Clasificando átomos
 
-🚧 DEBUG 🚧
-
 Aunque en la naturaleza hay muchísimos tipos de minerales y materiales, es sorprendente la simplicidad subyacente a todos ellos. Al final están compuestas por **átomos** unidos entre sí. Y lo único en que se diferencian estos átomos es en la **cantidad de protones** que hay que hay en el núcleo. 
 
 Los neutrones aporta masa, pero no tienen carga. Y no cambian las propiedades fundamentales de los materiales. Por ello, nos centraremos en las dos partículas fundamentales: los electrones con la carga negativa y los protones con la positiva
@@ -131,6 +129,8 @@ El átomo más sencillo es el de **Hidrógeno** (H), que sólo tiene **1 protón
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/04-hidrogeno.svg)  
 
 ## Molécula de hidrógeno
+
+🚧 DEBUG 🚧
 
 En la naturaleza **no hay átomos de hidrógeno aislados**, sino que están combinados con otros elementos, o consigo mismo. Cuando hablamos de hidrógeno como gas, nos estamos refiriendo a la molécula $H_2$, compuesta por la unión de 2 átomos de hidrógeno
 
