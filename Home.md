@@ -160,8 +160,6 @@ Otra clave en la diferencia entre los átomos es en dónde se sitúan **los órb
 
 # Materiales conductores
 
-🚧 DEBUG 🚧
-
 En la naturaleza existen materiales que tienen la capacidad de **conducir la electricidad**. Cuando se someten a la acción de un **campo eléctrico**, los electrones se desplazan por el material. Uno de los elementos más conductores que existen es el **cobre**, que es el que utilizaremos como ejemplo. La mayoría de los cables que utilizamos para conectar nuestros aparatos electrónicos utilizan **cables de coble**
 
 ## El átomo de cobre
@@ -205,6 +203,8 @@ Ahora conectamos una **fuente de tensión** a ambos extremos del fragmento de co
 ¡OJO! Los electrones que se mueven NO son los 29 del átomo de cobre, sino sólo 1 de cada átomo, que es el que está en el orbital exterior, de baja energía
 
 # Materiales aislantes
+
+🚧 DEBUG 🚧
 
 Los materiales aislantes **NO permiten** la **circulación de los electrones**. Y por tanto, al someterlos a un **campo eléctrico**, no disponen de **electrones libres** que se puedan mover. Todos están **fuertemente ligados a sus núcleos**
 
