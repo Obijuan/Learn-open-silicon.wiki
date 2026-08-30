@@ -602,8 +602,6 @@ Ahora introducimos 0v por la puerta. Aparece un campo eléctrico desde la zona P
 
 # Puerta NOT
 
-🚧 DEBUG 🚧
-
 Vamos a entender cómo se implementa una puerta NOT directamente en Silicio, explicando cada uno de los niveles de abstracción implicados
 
 ## Nivel de electrónica digital
@@ -701,6 +699,8 @@ Esto tiene un efecto muy interesante. Ahora el diseñador puede crear cosas nuev
 En el siguiente nivel de abstracción entramos en la **electrónica digital**, donde usamos un modelo mucho más implificado para la puerta NOT. Hacemos abstracción incluso de la tensión eléctrica. El diseñador no tiene que saber nada de tensiones ni corrientes, sólo de bits y cómo cambian al atravesar las diferentes puertas lógicas
 
 # Puerta NAND
+
+🚧 DEBUG 🚧
 
 La **puerta NAND** es muy importante porque a partir de ella se pueden implementar todas las demás. Vamos a estudiarla en los tres niveles que ya conocemos
 
