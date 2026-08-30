@@ -286,8 +286,6 @@ Por ello, el dióxido de silicio, a diferencia del cobre, es un **material aisla
 
 # Semiconductores
 
-🚧 DEBUG 🚧
-
 Hemos visto que en la naturaleza tenemos **materiales conductores**, como por ejemplo el **cobre**, que tienen **electrones libres** con capacidad de moverse por el material, y este movimiento se puede controlar aplicando una tensión. Por otro lado, tenemos los **materiales aislantes**, como **el óxido de silicio**, que NO tienen electrones libres, y que por tanto al aplicar un campo eléctrico no hay electrones que circulen. NO aparece una corriente
 
 También se tiene el término medio. No todos los metales conducen igual. Su resistencia varía. En unos metales hay más electrones libres y por tanto la resistencia es menor, pero en otros la resistencia el mayor
@@ -499,6 +497,8 @@ Si la polaridad de la fuente de tensión se cambia, la corriente cambia de senti
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/47-silicio-tipoN-tension-inversa.svg)  
 
 # La unión PN
+
+🚧 DEBUG 🚧
 
 Hemos visto que los nuevos materiales creados a partir del silicio, **tipo N** y **tipo P**, se comportan como **conductores** de la electricidad, aunque los mecanismos son diferentes. En el caso del tipo P es debido a la presencia de **huecos**, que para nosotros serán como cargas positivas. Sin embargo en el caso del tipo N es debido a la presencia de electrones. Pero ambos conducen la electricidad
 
