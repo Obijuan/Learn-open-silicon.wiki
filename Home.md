@@ -204,8 +204,6 @@ Ahora conectamos una **fuente de tensión** a ambos extremos del fragmento de co
 
 # Materiales aislantes
 
-🚧 DEBUG 🚧
-
 Los materiales aislantes **NO permiten** la **circulación de los electrones**. Y por tanto, al someterlos a un **campo eléctrico**, no disponen de **electrones libres** que se puedan mover. Todos están **fuertemente ligados a sus núcleos**
 
 Existen muchísimos materiales aislantes, la mayoría, pero nos vamos a centrar en uno en partícular que es el que se utiliza en los chips: El [dióxido de silicio](https://es.wikipedia.org/wiki/%C3%93xido_de_silicio(IV)), también conocido como **sílice**. Es una **red cristalina** formada por átomos de **silicio** y **oxígeno**
@@ -287,6 +285,8 @@ Por ello, el dióxido de silicio, a diferencia del cobre, es un **material aisla
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/22-oxido-silicio-voltaje.svg)  
 
 # Semiconductores
+
+🚧 DEBUG 🚧
 
 Hemos visto que en la naturaleza tenemos **materiales conductores**, como por ejemplo el **cobre**, que tienen **electrones libres** con capacidad de moverse por el material, y este movimiento se puede controlar aplicando una tensión. Por otro lado, tenemos los **materiales aislantes**, como **el óxido de silicio**, que NO tienen electrones libres, y que por tanto al aplicar un campo eléctrico no hay electrones que circulen. NO aparece una corriente
 
