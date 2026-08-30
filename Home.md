@@ -532,8 +532,6 @@ En esta figura se muestra la sección del diodo junto al símbolo utilizado para
 
 # El transistor MOSFET
 
-🚧 DEBUG 🚧
-
 El transistor [MOSFET](https://www.zerotoasiccourse.com/terminology/mosfet/) es la base de todos los chips actuales. Es un elemento que se controla mediante **tensión**, y nos permite que la corriente circule o no entre dos puntos. El funcionamiento es exactamente igual que el de un **pulsador mecánico**. Cuando NO está apretado, los dos cables están desconectados eléctricamente uno de otro
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/52-pulsador.svg)  
@@ -603,6 +601,8 @@ Ahora introducimos 0v por la puerta. Aparece un campo eléctrico desde la zona P
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/61-mosfet-P-funcionamiento-open.svg)  
 
 # Puerta NOT
+
+🚧 DEBUG 🚧
 
 Vamos a entender cómo se implementa una puerta NOT directamente en Silicio, explicando cada uno de los niveles de abstracción implicados
 
