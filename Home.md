@@ -760,8 +760,6 @@ En la siguiente capa está la señal `OUT`
 
 # Biestable D
 
-🚧 DEBUG 🚧
-
 El **Biestable D** es uno de los **elementos primitivos** de la electrónica digital, y el que da lugar a la creación de los **circuitos secuenciales**. Este biestable se presenta en el circuito [ax-sysdff](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90sysdff) del proyecto [Icestudio-Digital](https://github.com/Obijuan/Icestudio-Digital/wiki)  
 
 A pesar de ser un elemento primitivo a nivel de electrónica digital, hay muchos conceptos e ideas involucrados en su creación. En esta sección veremos **cómo se crea desde 0**, a partir de materiales semiconductores
@@ -853,6 +851,8 @@ Mediante este mecanismos, el biestable D sólo captura un valor en un instante m
 Para la implementación de un biestable D se necesitan un total de **26 MOSFETS**. 12 por cada Latch (24), y 2 más por el inversor (26). De todos ellos, la mitad son MOSFET-N y la otra mitad MOSFET-P
 
 # Diseño de chips
+
+🚧 DEBUG 🚧
 
 Hemos visto cómo los chips se construyen a partir de **capas**, unas encima de otras. En cada capa hay unas **zonas**, que tienen un **tamaño** determinado. En las capa de los conductores se realizan las **interconexiones** entre todos los elementos. El **ingeniero diseñador** de los chips es la persona que define la **posición** de todas las zonas, sus **tamaños**, y las **interconexiones**, de manera que el chip tenga la funcionalidad requerida
 
