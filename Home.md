@@ -498,8 +498,6 @@ Si la polaridad de la fuente de tensión se cambia, la corriente cambia de senti
 
 # La unión PN
 
-🚧 DEBUG 🚧
-
 Hemos visto que los nuevos materiales creados a partir del silicio, **tipo N** y **tipo P**, se comportan como **conductores** de la electricidad, aunque los mecanismos son diferentes. En el caso del tipo P es debido a la presencia de **huecos**, que para nosotros serán como cargas positivas. Sin embargo en el caso del tipo N es debido a la presencia de electrones. Pero ambos conducen la electricidad
 
 ¿Qué ocurre si los **conectamos en serie**? La intuición nos dice que si conectamos dos materiales conductores en serie, también será un material conductor. Los huecos se mueven aleatoriamente por el material tipo P, y los electrones por el tipo N, pero en ausencia de fuente de tensión la corriente es 0, como era de esperar
@@ -533,6 +531,8 @@ En esta figura se muestra la sección del diodo junto al símbolo utilizado para
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/52-diodo-simbolo.svg)  
 
 # El transistor MOSFET
+
+🚧 DEBUG 🚧
 
 El transistor [MOSFET](https://www.zerotoasiccourse.com/terminology/mosfet/) es la base de todos los chips actuales. Es un elemento que se controla mediante **tensión**, y nos permite que la corriente circule o no entre dos puntos. El funcionamiento es exactamente igual que el de un **pulsador mecánico**. Cuando NO está apretado, los dos cables están desconectados eléctricamente uno de otro
 
