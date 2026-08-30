@@ -700,8 +700,6 @@ En el siguiente nivel de abstracción entramos en la **electrónica digital**, d
 
 # Puerta NAND
 
-🚧 DEBUG 🚧
-
 La **puerta NAND** es muy importante porque a partir de ella se pueden implementar todas las demás. Vamos a estudiarla en los tres niveles que ya conocemos
 
 ## Nivel de electrónica digital
@@ -761,6 +759,8 @@ En la siguiente capa está la señal `OUT`
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/borrador/images/88-puerta-nand-silicio-metal2.svg)  
 
 # Biestable D
+
+🚧 DEBUG 🚧
 
 El **Biestable D** es uno de los **elementos primitivos** de la electrónica digital, y el que da lugar a la creación de los **circuitos secuenciales**. Este biestable se presenta en el circuito [ax-sysdff](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90sysdff) del proyecto [Icestudio-Digital](https://github.com/Obijuan/Icestudio-Digital/wiki)  
 
