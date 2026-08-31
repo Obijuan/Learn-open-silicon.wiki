@@ -1067,6 +1067,14 @@ Y se nos abre la venta 3D!!. Con el ratón y los deslizanste superiores ajustamo
 
 ![](https://github.com/Obijuan/Learn-open-silicon/blob/main/wiki/Log/images/2026-08-20_18-klayout13.png)  
 
+# Lunes, 31 de Agosto de 2026
+
+Voy a estudiar más sobre la tecnología sky130 y las celdas estándares: https://www.zerotoasiccourse.com/terminology/standardcell/
+
+
+
+
+
 🚧 TODO 🚧 
 * Tutorial magic: https://www.youtube.com/watch?v=D32woicgdRk
 * https://www.zerotoasiccourse.com/post/3drendering/
