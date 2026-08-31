@@ -885,8 +885,6 @@ En esta figura se resumen los **parámetros** más importantes de **Sky130**, as
 
 ## Diseño a Bajo nivel
 
-🚧 DEBUG 🚧
-
 ¿Cómo se diseña al más bajo nivel? Es decir, ¿cómo se diseñan los chips de la forma más cercana a la realidad? La labor del diseñador es **definir los transistores**, dimensionando y posicionando sus diferentes zonas, y realizar la **interconexión** de todos ellos. Esta parte del diseño, que típicamente se hace **gráficamente** se denomina **el Layout**. Lo podríamos traducir como el **plano del trazado**
 
 Este es un ejemplo del layout de un **mosfet N**, diseñado con **Magic**
@@ -906,6 +904,8 @@ Este es un pantallazo del renderizado 3D del fichero GDS generado a partir del l
 El Layout se diseña con diferentes herramientas. Nosotros vamos a usar 2 diferentes, para tener intuición sobre cómo es el proceso
 
 ### Layout en Siliwiz
+
+🚧 DEBUG 🚧
 
 🚧 TODO 🚧  
 * https://github.com/Obijuan/Learn-open-silicon/wiki/Tutorial-de-Siliwiz
