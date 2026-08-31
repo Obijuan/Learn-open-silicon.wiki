@@ -908,7 +908,7 @@ El Layout se diseña con diferentes herramientas. Nosotros vamos a usar 2 difere
 🚧 DEBUG 🚧
 
 🚧 TODO 🚧  
-* https://github.com/Obijuan/Learn-open-silicon/wiki/Tutorial-de-Siliwiz
+* https://obijuan.github.io/Tutorial-Siliwiz/
 
 ### Layout en Magic
 🚧 TODO 🚧 
