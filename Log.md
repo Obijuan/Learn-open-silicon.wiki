@@ -1087,6 +1087,13 @@ El resto no las cuentro en la web, porque los enlaces están rotos (desde el cur
 
 Las fuentes de la biblioteca **sky130_fd_sc_hd** están en esta URL: https://github.com/google/skywater-pdk-libs-sky130_fd_sc_hd
 
+Parece que todas las celdas están aquí: https://github.com/google/skywater-pdk-libs-sky130_fd_sc_hd/tree/main/cells  
+Cada carpeta es una celda diferente. Voy a localizar las más importantes, porque hay muchísimas!
+
+
+
+
+
 🚧 TODO 🚧 
 * https://github.com/google/skywater-pdk-libs-sky130_fd_sc_hd
 * https://www.zerotoasiccourse.com/post/3drendering/
