@@ -1071,6 +1071,7 @@ Y se nos abre la venta 3D!!. Con el ratón y los deslizanste superiores ajustamo
 
 Voy a estudiar más sobre la tecnología sky130 y las celdas estándares: https://www.zerotoasiccourse.com/terminology/standardcell/
 
+# Martes, 1 de Septiembre de 2026
 
 
 
