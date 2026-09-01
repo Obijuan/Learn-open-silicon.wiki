@@ -1079,7 +1079,11 @@ En esta url se describe la manera de nombrar las librerías de celdas: https://s
 
 Hay muchas, de bajo consumo, alta densidad... Para el estudio nos vamos a centrar en la de alta densidad, cuyo nombre es: **sky130_fd_sc_hd**. Las letas `sc` significan `standard cell`. Las letras `hd` significan `high density`
 
+Voy a ir buscando algunas de las celdas típicas. 
 
+* Biestable D: https://skywater-pdk.readthedocs.io/en/main/contents/libraries/sky130_fd_sc_hd/cells/dfxtp/README.html
+
+El resto no las cuentro en la web, porque los enlaces están rotos (desde el curso zero2asic)
 
 
 🚧 TODO 🚧 
