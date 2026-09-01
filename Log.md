@@ -1099,6 +1099,11 @@ En el directorio de fuentes está toda la información. Ficheros verilog para la
 
 El número que aparece al final indica la cantidad de puertas no en paralelo, es decir, **el fan-out** o la fueraza!
 
+* PUERTA AND:
+  * 2 entradas: https://skywater-pdk.readthedocs.io/en/main/contents/libraries/sky130_fd_sc_hd/cells/and2/README.html
+  * 3 entradas: https://skywater-pdk.readthedocs.io/en/main/contents/libraries/sky130_fd_sc_hd/cells/and3/README.html
+  * 4 entradas: https://skywater-pdk.readthedocs.io/en/main/contents/libraries/sky130_fd_sc_hd/cells/and4/README.html
+
 
 
 🚧 TODO 🚧 
