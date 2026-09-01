@@ -1109,6 +1109,10 @@ El número que aparece al final indica la cantidad de puertas no en paralelo, es
 * **Multiplexor**
   * Mux2: https://skywater-pdk.readthedocs.io/en/main/contents/libraries/sky130_fd_sc_hd/cells/mux2/README.html
   * Mux4: https://skywater-pdk.readthedocs.io/en/main/contents/libraries/sky130_fd_sc_hd/cells/mux4/README.html
+* **Puerta NAND**:
+  * Nand2: https://skywater-pdk.readthedocs.io/en/main/contents/libraries/sky130_fd_sc_hd/cells/nand2/README.html
+  * Nand3: https://skywater-pdk.readthedocs.io/en/main/contents/libraries/sky130_fd_sc_hd/cells/nand3/README.html
+  * Nand4: https://skywater-pdk.readthedocs.io/en/main/contents/libraries/sky130_fd_sc_hd/cells/nand4/README.html
 
 
 
