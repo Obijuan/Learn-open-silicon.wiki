@@ -1090,6 +1090,9 @@ Las fuentes de la biblioteca **sky130_fd_sc_hd** están en esta URL: https://git
 Parece que todas las celdas están aquí: https://github.com/google/skywater-pdk-libs-sky130_fd_sc_hd/tree/main/cells  
 Cada carpeta es una celda diferente. Voy a localizar las más importantes, porque hay muchísimas!
 
+Siiii! ya las he encontrado!
+
+* Puerta NOT. Inversor: https://skywater-pdk.readthedocs.io/en/main/contents/libraries/sky130_fd_sc_hd/cells/inv/README.html
 
 
 
