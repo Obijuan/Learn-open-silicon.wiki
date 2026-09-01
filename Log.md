@@ -1085,6 +1085,7 @@ Voy a ir buscando algunas de las celdas típicas.
 
 El resto no las cuentro en la web, porque los enlaces están rotos (desde el curso zero2asic)
 
+Las fuentes de la biblioteca **sky130_fd_sc_hd** están en esta URL: https://github.com/google/skywater-pdk-libs-sky130_fd_sc_hd
 
 🚧 TODO 🚧 
 * https://github.com/google/skywater-pdk-libs-sky130_fd_sc_hd
