@@ -1093,7 +1093,9 @@ Cada carpeta es una celda diferente. Voy a localizar las más importantes, porqu
 Siiii! ya las he encontrado!
 
 * Puerta NOT. Inversor: https://skywater-pdk.readthedocs.io/en/main/contents/libraries/sky130_fd_sc_hd/cells/inv/README.html
+  * Fuentes: https://github.com/google/skywater-pdk-libs-sky130_fd_sc_hd/tree/main/cells/inv
 
+En el directorio de fuentes está toda la información. Ficheros verilog para las simulaciones, ficheros gds, ficheros svg con los dibujos...
 
 
 
