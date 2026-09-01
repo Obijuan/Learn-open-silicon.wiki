@@ -1122,13 +1122,15 @@ El número que aparece al final indica la cantidad de puertas no en paralelo, es
   * Or3: https://skywater-pdk.readthedocs.io/en/main/contents/libraries/sky130_fd_sc_hd/cells/or3/README.html
   * Or4: https://skywater-pdk.readthedocs.io/en/main/contents/libraries/sky130_fd_sc_hd/cells/or4/README.html
 * **Scan delay flop**: https://skywater-pdk.readthedocs.io/en/main/contents/libraries/sky130_fd_sc_hd/cells/sdfxtp/README.html
-
+* **Puerta XNOR**:
+  * xnor2: https://skywater-pdk.readthedocs.io/en/main/contents/libraries/sky130_fd_sc_hd/cells/xnor2/README.html
+  * xnor3: https://skywater-pdk.readthedocs.io/en/main/contents/libraries/sky130_fd_sc_hd/cells/xnor3/README.html
+* **Puerta XOR**:
+  * xor2: https://skywater-pdk.readthedocs.io/en/main/contents/libraries/sky130_fd_sc_hd/cells/xor2/README.html
+  * xor3: https://skywater-pdk.readthedocs.io/en/main/contents/libraries/sky130_fd_sc_hd/cells/xor3/README.html
 
 🚧 TODO 🚧 
-* https://github.com/google/skywater-pdk-libs-sky130_fd_sc_hd
 * https://www.zerotoasiccourse.com/post/3drendering/
-
-
 
 
 
