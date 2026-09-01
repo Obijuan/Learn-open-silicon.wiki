@@ -1097,6 +1097,8 @@ Siiii! ya las he encontrado!
 
 En el directorio de fuentes está toda la información. Ficheros verilog para las simulaciones, ficheros gds, ficheros svg con los dibujos...
 
+El número que aparece al final indica la cantidad de puertas no en paralelo, es decir, **el fan-out** o la fueraza!
+
 
 
 🚧 TODO 🚧 
