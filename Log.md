@@ -1073,6 +1073,14 @@ Voy a estudiar más sobre la tecnología sky130 y las celdas estándares: https:
 
 # Martes, 1 de Septiembre de 2026
 
+Seguimos con las celdas estándares. Este es el enlace donde está toda la documentación: https://skywater-pdk.readthedocs.io/en/main/index.html
+
+En esta url se describe la manera de nombrar las librerías de celdas: https://skywater-pdk.readthedocs.io/en/main/contents/libraries.html#library-naming
+
+Hay muchas, de bajo consumo, alta densidad... Para el estudio nos vamos a centrar en la de alta densidad, cuyo nombre es: **sky130_fd_sc_hd**. Las letas `sc` significan `standard cell`. Las letras `hd` significan `high density`
+
+
+
 
 🚧 TODO 🚧 
 * https://github.com/google/skywater-pdk-libs-sky130_fd_sc_hd
