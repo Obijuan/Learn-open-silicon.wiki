@@ -1074,10 +1074,8 @@ Voy a estudiar más sobre la tecnología sky130 y las celdas estándares: https:
 # Martes, 1 de Septiembre de 2026
 
 
-
-
 🚧 TODO 🚧 
-* Tutorial magic: https://www.youtube.com/watch?v=D32woicgdRk
+* https://github.com/google/skywater-pdk-libs-sky130_fd_sc_hd
 * https://www.zerotoasiccourse.com/post/3drendering/
 
 
