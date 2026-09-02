@@ -1590,6 +1590,13 @@ created 862 symlinks in user environment
 [nix-shell:~/Develop]$
 ```
 
+Las siguientes veces que lo ejecutamos ya entra directo, faltaría más:
+
+```bash
+obijuan@JANEL:~/Develop$ nix-shell librelane/shell.nix
+
+[nix-shell:~/Develop]$
+```
 
 
 🚧 TODO 🚧 
