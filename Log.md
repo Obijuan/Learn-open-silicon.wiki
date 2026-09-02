@@ -1539,6 +1539,34 @@ El tutorial tiene muy buena pinta....
 
 Voy a hacer un hola mundo de libreLane desde 0. Voy a probar a usar nix
 
+Sigo las instrucciones de aquí:  https://librelane.readthedocs.io/en/latest/getting_started/newcomers/index.html
+
+Nix lo tengo instalado. Lo compruebo desde una terminal:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-open-silicon/wiki/Log/examples$ nix --version
+nix (Nix) 2.34.7
+obijuan@JANEL:~/Develop/Learn-open-silicon/wiki/Log/examples$
+```
+
+Sigo las instrucciones:
+
+1. Clonamos el repositorio de LibreLane
+
+```bash
+obijuan@JANEL:~/Develop$ git clone https://github.com/librelane/librelane/ ~/librelane
+Cloning into '/home/obijuan/librelane'...
+remote: Enumerating objects: 10975, done.
+remote: Counting objects: 100% (77/77), done.
+remote: Compressing objects: 100% (50/50), done.
+remote: Total 10975 (delta 48), reused 46 (delta 27), pack-reused 10898 (from 1)
+Receiving objects: 100% (10975/10975), 33.46 MiB | 18.96 MiB/s, done.
+Resolving deltas: 100% (8323/8323), done.
+obijuan@JANEL:~/Develop$
+```
+
+
+
 🚧 TODO 🚧 
 * https://www.zerotoasiccourse.com/post/3drendering/
 
