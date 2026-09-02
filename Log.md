@@ -1577,7 +1577,7 @@ unpacking 'github:fossi-foundation/nix-eda/8f990fb77529c09e540e453cd836af9930ec5
 * Empieza: a las 11h:36
 * Termina: a las 14h:00
 
-Madre mía... ha tardado 2h y media más o menos!!! qué barbaridad...
+Madre mía... ha tardado **2h y media** más o menos!!! qué barbaridad...
 
 ```bash
 [...]
