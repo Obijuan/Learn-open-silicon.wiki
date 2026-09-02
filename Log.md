@@ -1533,7 +1533,7 @@ Voy a leer la información que está aquí:
 
 https://librelane.readthedocs.io/en/latest/getting_started/newcomers/index.html
 
-
+El tutorial tiene muy buena pinta....
 
 
 🚧 TODO 🚧 
