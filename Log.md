@@ -1554,13 +1554,13 @@ Sigo las instrucciones:
 1. Clonamos el repositorio de LibreLane
 
 ```bash
-obijuan@JANEL:~/Develop$ git clone https://github.com/librelane/librelane/ ~/librelane
-Cloning into '/home/obijuan/librelane'...
+obijuan@JANEL:~/Develop$ git clone https://github.com/librelane/librelane/
+Cloning into 'librelane'...
 remote: Enumerating objects: 10975, done.
 remote: Counting objects: 100% (77/77), done.
 remote: Compressing objects: 100% (50/50), done.
 remote: Total 10975 (delta 48), reused 46 (delta 27), pack-reused 10898 (from 1)
-Receiving objects: 100% (10975/10975), 33.46 MiB | 18.96 MiB/s, done.
+Receiving objects: 100% (10975/10975), 33.46 MiB | 9.07 MiB/s, done.
 Resolving deltas: 100% (8323/8323), done.
 obijuan@JANEL:~/Develop$
 ```
