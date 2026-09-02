@@ -1497,6 +1497,19 @@ GDS3D -p sky130.txt -i sky130_fd_sc_hd__inv_1.gds
 ```
 ## LibreLane
 
+LibreLane utiliza Nix... pffff... No he probado todavía la version de nix. He bajado la appimage que ya lo contiene todo. Para que funcione hay que ejecutar esto:
+
+```bash
+sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+```
+
+Ahora ya arranca el entorno:
+
+```bash
+obijuan@JANEL:~/Downloads$ ./librelane-devshell-x86_64.AppImage 
+
+[nix-shell:~/Downloads]$
+```
 
 
 🚧 TODO 🚧 
