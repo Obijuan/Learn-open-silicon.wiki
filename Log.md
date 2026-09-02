@@ -1565,6 +1565,16 @@ Resolving deltas: 100% (8323/8323), done.
 obijuan@JANEL:~/Develop$
 ```
 
+2. Arrancamos Nix. Eso hace que se bajen/compilen todos los paquetes necesarios. Lleva su tiempo...
+
+```bash
+obijuan@JANEL:~/Develop$ nix-shell librelane/shell.nix
+unpacking 'https://api.flakehub.com/f/pinned/edolstra/flake-compat/1.1.0/01948eb7-9cba-704f-bbf3-3fa956735b52/source.tar.gz' into the Git cache...
+unpacking 'github:fossi-foundation/nix-eda/8f990fb77529c09e540e453cd836af9930ec58db?narHash=sha256-nSKBMGP8/ZC7qB3Lzd%2BFwM8REqOxlh8wpYDf2hlK6Gg%3D' into the Git cache...
+[...]
+```
+
+
 
 
 🚧 TODO 🚧 
