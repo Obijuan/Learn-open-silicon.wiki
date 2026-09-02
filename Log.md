@@ -1129,6 +1129,18 @@ El número que aparece al final indica la cantidad de puertas no en paralelo, es
   * xor2: https://skywater-pdk.readthedocs.io/en/main/contents/libraries/sky130_fd_sc_hd/cells/xor2/README.html
   * xor3: https://skywater-pdk.readthedocs.io/en/main/contents/libraries/sky130_fd_sc_hd/cells/xor3/README.html
 
+# Miércoles, 2 de Septiembre de 2026
+
+Voy a aprender más sobre LibreLane... Esta es la información que hay en la página del curso from zero to asic:
+
+https://www.zerotoasiccourse.com/terminology/librelane/
+
+Esta es la página en github:
+
+https://github.com/librelane/librelane
+
+
+
 🚧 TODO 🚧 
 * https://www.zerotoasiccourse.com/post/3drendering/
 
