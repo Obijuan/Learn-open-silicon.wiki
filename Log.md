@@ -1535,6 +1535,9 @@ https://librelane.readthedocs.io/en/latest/getting_started/newcomers/index.html
 
 El tutorial tiene muy buena pinta....
 
+## LibreLane: hola mundo
+
+Voy a hacer un hola mundo de libreLane desde 0. Voy a probar a usar nix
 
 🚧 TODO 🚧 
 * https://www.zerotoasiccourse.com/post/3drendering/
