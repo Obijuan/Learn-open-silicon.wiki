@@ -1529,6 +1529,10 @@ Las documentacion de librelane están aquí:
 
 https://librelane.readthedocs.io/en/latest/installation/index.html
 
+Voy a leer la información que está aquí:
+
+https://librelane.readthedocs.io/en/latest/getting_started/newcomers/index.html
+
 
 
 
