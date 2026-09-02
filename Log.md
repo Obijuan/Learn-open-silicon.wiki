@@ -1579,6 +1579,18 @@ unpacking 'github:fossi-foundation/nix-eda/8f990fb77529c09e540e453cd836af9930ec5
 
 Madre mía... ha tardado 2h y media más o menos!!! qué barbaridad...
 
+```bash
+[...]
+building '/nix/store/2k46nal5yjciwfapq13vyznqb5h64c7z-python3-3.13.9-env.drv'...
+created 514 symlinks in user environment
+building '/nix/store/lxspavp5araz97npg0rn89ngg9pvyw47-devshell-env.bash.drv'...
+building '/nix/store/kris1sdkaxsnq09vk0j93s777m0g9qrx-devshell-dir.drv'...
+created 862 symlinks in user environment
+
+[nix-shell:~/Develop]$
+```
+
+
 
 🚧 TODO 🚧 
 * https://www.zerotoasiccourse.com/post/3drendering/
