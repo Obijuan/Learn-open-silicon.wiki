@@ -1143,7 +1143,11 @@ Todos los ficheros que se generan con Librelane están explicados en este artíc
 
 https://www.zerotoasiccourse.com/post/librelane_output_files/
 
+Esta es la herramienta para mostrar archivos gds en 3D:
 
+https://github.com/trilomix/GDS3D
+
+No tiene releases...
 
 
 🚧 TODO 🚧 
