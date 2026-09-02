@@ -1525,6 +1525,10 @@ Empieza a hacer un huevo de pruebas, y a descargarse cosas... Al final pasa el t
 [nix-shell:~/Downloads]$
 ```
 
+Las documentacion de librelane están aquí:
+
+https://librelane.readthedocs.io/en/latest/installation/index.html
+
 
 
 
