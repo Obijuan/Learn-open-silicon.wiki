@@ -1186,6 +1186,7 @@ obijuan@JANEL:~$
 
 Con este fichero de tecnología, generado con chatgpt, consigo que funcione:
 
+* Fichero: `sky130.txt`
 ```
 # SKY130A process definition for GDS3D v1.8
 # GDS3D process-definition syntax:
