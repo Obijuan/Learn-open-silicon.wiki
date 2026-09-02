@@ -1597,7 +1597,15 @@ obijuan@JANEL:~/Develop$ nix-shell librelane/shell.nix
 
 [nix-shell:~/Develop]$
 ```
+El tutorial indica que hay que hacer un "smoke test": `librelane --log-level ERROR --condensed --show-progress-bar --smoke-test`
 
+```bash
+[nix-shell:~/Develop]$ librelane --log-level ERROR --condensed --show-progress-bar --smoke-test
+Classic - Stage 80 - Report Manufacturability ━━━━━━━━━━━━━━━━━━━━ 80/80 0:01:03
+[nix-shell:~/Develop]$
+```
+
+OK. Se pasa sin problemas
 
 🚧 TODO 🚧 
 * https://www.zerotoasiccourse.com/post/3drendering/
