@@ -1511,6 +1511,22 @@ obijuan@JANEL:~/Downloads$ ./librelane-devshell-x86_64.AppImage
 [nix-shell:~/Downloads]$
 ```
 
+Siguiendo la documentación, ejecuto este comando:
+
+```bash
+[nix-shell:~/Downloads]$ librelane --smoke-test
+[...]
+```
+
+Empieza a hacer un huevo de pruebas, y a descargarse cosas... Al final pasa el test:
+
+```bash
+[07:55:47] INFO     Smoke test passed.                           __main__.py:297
+[nix-shell:~/Downloads]$
+```
+
+
+
 
 🚧 TODO 🚧 
 * https://www.zerotoasiccourse.com/post/3drendering/
