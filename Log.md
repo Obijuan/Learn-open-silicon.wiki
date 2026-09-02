@@ -1139,6 +1139,11 @@ Esta es la página en github:
 
 https://github.com/librelane/librelane
 
+Todos los ficheros que se generan con Librelane están explicados en este artículo:
+
+https://www.zerotoasiccourse.com/post/librelane_output_files/
+
+
 
 
 🚧 TODO 🚧 
