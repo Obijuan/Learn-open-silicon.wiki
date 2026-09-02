@@ -1574,6 +1574,9 @@ unpacking 'github:fossi-foundation/nix-eda/8f990fb77529c09e540e453cd836af9930ec5
 [...]
 ```
 
+🚧 TODO 🚧 
+* Empieza: a las 11h:36
+
 
 
 
