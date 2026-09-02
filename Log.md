@@ -1149,6 +1149,43 @@ https://github.com/trilomix/GDS3D
 
 No tiene releases...
 
+He encontrado el binario en sourceforge:
+
+https://sourceforge.net/projects/gds3d/
+
+Lo he copiado en $HOME/.local/bin
+
+```bash
+obijuan@JANEL:~$ GDS3D 
+
+==============================================================================
+GDS3D v1.8, Copyright (C) 2013 IC-Design Group, University of Twente
+Created by Jasper Velner and Michiel Soer, http://icd.el.utwente.nl
+Based on the gds2pov project by Roger Light, http://atchoo.org/gds2pov/
+Copyright (C) 2004-2008 by Roger Light
+This program comes with ABSOLUTELY NO WARRANTY. You may distribute it freely
+as described in the readme.txt distributed with this file.
+==============================================================================
+
+Error: No input arguments given.
+
+GDS3D is a program for viewing a GDSII file in 3D.
+Usage: GDS3D -p process.txt -i input.gds [-t topcell] [-f] [-u] [-h] [-v]
+
+Options
+ -p		Specify process file
+ -i		Input GDSII file
+ -t		Specify top cell name
+ -f		Fullscreen mode
+ -u		Don't check GDS for update
+ -h		Display this help
+ -v		Verbose output
+
+obijuan@JANEL:~$ 
+```
+
+
+
 
 🚧 TODO 🚧 
 * https://www.zerotoasiccourse.com/post/3drendering/
