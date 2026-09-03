@@ -1851,9 +1851,51 @@ Classic - Stage 80 - Report Manufacturability ━━━━━━━━━━━�
 [nix-shell:~/Develop/Learn-open-silicon/wiki/Log/examples/puerta_not]$
 ```
 
+Ahora dentro del directorio `runs/RUN_2026-09-03_07-15-17/` aparecen 76 subdirectorios, uno por cada etapa, y lo más importante, el directorio `final`
 
+```bash
+[nix-shell:~/Develop/Learn-open-silicon/wiki/Log/examples/puerta_not]$ ls runs/RUN_2026-09-03_07-15-17/
+01-verilator-lint                   29-odb-writeverilogheader         57-magic-streamout
+02-checker-linttimingconstructs     30-checker-powergridviolations    58-klayout-streamout
+03-checker-linterrors               31-openroad-stamidpnr             59-klayout-render
+04-checker-lintwarnings             32-openroad-repairdesignpostgpl   60-magic-writelef
+05-yosys-jsonheader                 33-odb-manualglobalplacement      61-odb-checkdesignantennaproperties
+06-yosys-synthesis                  34-openroad-detailedplacement     62-klayout-xor
+07-checker-yosysunmappedcells       35-openroad-cts                   63-checker-xor
+08-checker-yosyssynthchecks         36-openroad-stamidpnr-1           64-magic-drc
+09-checker-netlistassignstatements  37-openroad-resizertimingpostcts  65-klayout-drc
+10-openroad-checksdcfiles           38-openroad-stamidpnr-2           66-checker-magicdrc
+11-openroad-checkmacroinstances     39-openroad-globalrouting         67-checker-klayoutdrc
+12-openroad-staprepnr               40-openroad-checkantennas         68-magic-spiceextraction
+13-openroad-floorplan               41-odb-diodesonports              69-checker-illegaloverlap
+14-openroad-dumprcvalues            42-openroad-repairantennas        70-netgen-lvs
+15-odb-checkmacroantennaproperties  43-openroad-stamidpnr-3           71-checker-lvs
+16-odb-setpowerconnections          44-openroad-detailedrouting       72-checker-setupviolations
+17-odb-manualmacroplacement         45-odb-removeroutingobstructions  73-checker-holdviolations
+18-openroad-cutrows                 46-openroad-checkantennas-1       74-checker-maxslewviolations
+19-openroad-tapendcapinsertion      47-checker-trdrc                  75-checker-maxcapviolations
+20-odb-addpdnobstructions           48-odb-reportdisconnectedpins     76-misc-reportmanufacturability
+21-openroad-generatepdn             49-checker-disconnectedpins       error.log
+22-odb-removepdnobstructions        50-odb-reportwirelength           final
+23-odb-addroutingobstructions       51-checker-wirelength             flow.log
+24-openroad-globalplacementskipio   52-openroad-fillinsertion         resolved.json
+25-openroad-ioplacement             53-odb-cellfrequencytables        tmp
+26-odb-customioplacement            54-openroad-rcx                   warning.log
+27-odb-applydeftemplate             55-openroad-stapostpnr
+28-openroad-globalplacement         56-openroad-irdropreport
+[nix-shell:~/Develop/Learn-open-silicon/wiki/Log/examples/puerta_not]$
+```
 
+Echamos un vistazo al directorio `final`:
 
+```bash
+[nix-shell:~/Develop/Learn-open-silicon/wiki/Log/examples/puerta_not]$ ls runs/RUN_2026-09-03_07-15-17/final/
+def  json_h       lef  mag      metrics.csv   nl   pnl     sdc  spef   vh
+gds  klayout_gds  lib  mag_gds  metrics.json  odb  render  sdf  spice
+[nix-shell:~/Develop/Learn-open-silicon/wiki/Log/examples/puerta_not]$
+```
+
+Ahí se encuentran TODOS los detalles de la fabricación y la información
 
 
 🚧 TODO 🚧 
