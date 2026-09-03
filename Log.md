@@ -1728,7 +1728,37 @@ Classic - Stage 21 - Generate PDN ━━━━━━━━━━╺━━━━�
 [nix-shell:~/Develop/Learn-open-silicon/wiki/Log/examples/puerta_not]$ 
 ```
 
+Cuando termina de ejecutarse librelane, con o sin errores, se genera el directorio `runs`:
 
+```bash
+[nix-shell:~/Develop/Learn-open-silicon/wiki/Log/examples/puerta_not]$ ls
+config.json  inv.v  runs
+[nix-shell:~/Develop/Learn-open-silicon/wiki/Log/examples/puerta_not]$
+```
+
+y dentro se encuentra otro directorio con TODOS los detalles de la ejecución, fase a fases:
+
+```bash
+[nix-shell:~/Develop/Learn-open-silicon/wiki/Log/examples/puerta_not]$ ls runs
+RUN_2026-09-03_06-54-41
+[nix-shell:~/Develop/Learn-open-silicon/wiki/Log/examples/puerta_not]$
+```
+
+Echamos un vistazo a ese directorio:
+
+```bash
+[nix-shell:~/Develop/Learn-open-silicon/wiki/Log/examples/puerta_not]$ ls runs/RUN_2026-09-03_06-54-41/
+01-verilator-lint                   10-openroad-checksdcfiles           19-openroad-tapendcapinsertion
+02-checker-linttimingconstructs     11-openroad-checkmacroinstances     20-odb-addpdnobstructions
+03-checker-linterrors               12-openroad-staprepnr               21-openroad-generatepdn
+04-checker-lintwarnings             13-openroad-floorplan               error.log
+05-yosys-jsonheader                 14-openroad-dumprcvalues            flow.log
+06-yosys-synthesis                  15-odb-checkmacroantennaproperties  resolved.json
+07-checker-yosysunmappedcells       16-odb-setpowerconnections          tmp
+08-checker-yosyssynthchecks         17-odb-manualmacroplacement         warning.log
+09-checker-netlistassignstatements  18-openroad-cutrows
+[nix-shell:~/Develop/Learn-open-silicon/wiki/Log/examples/puerta_not]$
+```
 
 
 🚧 TODO 🚧 
