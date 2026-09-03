@@ -1760,6 +1760,16 @@ Echamos un vistazo a ese directorio:
 [nix-shell:~/Develop/Learn-open-silicon/wiki/Log/examples/puerta_not]$
 ```
 
+El error concreto se encuentra en el fichero `error.log`
+
+```bash
+[nix-shell:~/Develop/Learn-open-silicon/wiki/Log/examples/puerta_not]$ cat runs/RUN_2026-09-03_06-54-41/error.log 
+[PDN-0185] Insufficient width (2.30 um) to add straps on layer met4 in grid "stdcell_grid" with total strap width 4.9 um and offset 16.3 um.
+[nix-shell:~/Develop/Learn-open-silicon/wiki/Log/examples/puerta_not]$
+```
+
+
+
 
 🚧 TODO 🚧 
 * https://www.zerotoasiccourse.com/post/3drendering/
