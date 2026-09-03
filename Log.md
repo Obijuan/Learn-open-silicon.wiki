@@ -1901,6 +1901,8 @@ Ahí se encuentran TODOS los detalles de la fabricación y la información
 🚧 TODO 🚧 
 * https://www.zerotoasiccourse.com/post/3drendering/
 * Interactive GDS viewer: https://gds-viewer.tinytapeout.com/
+* https://github.com/TinyTapeout/tinytapeout_gds_viewer
+
 
 
 
