@@ -1609,6 +1609,126 @@ OK. Se pasa sin problemas
 
 # Jueves, 3 de Septiembre de 2026
 
+## LibreLane: hola mundo
+
+Para probar Librelane vamos a hacer el ejemplo más sencillo posible: una puerta nota. Esta es la estructura de directorio que creamos:
+
+```bash
+[nix-shell:~/Develop/Learn-open-silicon/wiki/Log/examples]$ tree puerta_not/
+puerta_not/
+├── config.json
+└── inv.v
+
+1 directory, 2 files
+[nix-shell:~/Develop/Learn-open-silicon/wiki/Log/examples]$
+```
+
+Por un lado tenemos el diseño en verilog. Lo metemos en el fichero **inv.v**:
+
+```verilog
+module inv (
+    input  wire a,
+    output wire y
+);
+
+    assign y = ~a;
+
+endmodule
+```
+
+El nombre del **top design** es `inv`
+
+Además necesitamos un fichero de configuración en formato `json`. El que usamos inicialmente es este:
+
+* **config.json**
+```json
+{
+    "DESIGN_NAME": "inv",
+    "VERILOG_FILES": [
+        "dir::inv.v"
+    ],
+    "CLOCK_PORT": null,
+    "PDK": "sky130A",
+    "STD_CELL_LIBRARY": "sky130_fd_sc_hd"
+}
+```
+
+El campo `DESIGN_NAME` se refiere a la **top entity** del verilog. Si se pone un nombre difeente a `inv` se producirá un error.  
+En este fichero de configuración se indica el PDK (sky130), la librería de células estándares a usar, el nombre del fichero verilog y que NO se está usando el reloj
+
+Para generar el fichero **GDS** a partir de este diseño se utiliza el comando: `librelane config.json`
+
+```bash
+[nix-shell:~/Develop/Learn-open-silicon/wiki/Log/examples/puerta_not]$ librelane config.json 
+[06:54:41] INFO     Starting a new run of the 'Classic' flow with the tag                         flow.py:654
+                    'RUN_2026-09-03_06-54-41'.                                                               
+[06:54:41] INFO     Starting…                                                               sequential.py:339
+────────────────────────────────────────────── Verilator Lint ───────────────────────────────────────────────
+[06:54:41] VERBOSE  Running 'Verilator.Lint' at                                                  step.py:1138
+                    'runs/RUN_2026-09-03_06-54-41/01-verilator-lint'…
+[...]
+```
+
+A partir de la **etapa 20** se producen errores. Así es como acaba:
+
+
+```bash
+─────────────────────────────────── Power Distribution Network Generation ───────────────────────────────────
+[06:54:46] VERBOSE  Running 'OpenROAD.GeneratePDN' at                                            step.py:1138
+                    'runs/RUN_2026-09-03_06-54-41/21-openroad-generatepdn'…                                  
+[06:54:46] INFO     'PDN_CFG' not explicitly set, setting it to                              openroad.py:1481
+                    /nix/store/lcvld6fc4m68z364dyg91rkipah5cj6n-python3-3.13.9-env/lib/pytho                 
+                    n3.13/site-packages/librelane/scripts/openroad/common/pdn_cfg.tcl…                       
+[06:54:46] VERBOSE  Logging subprocess to                                                        step.py:1338
+                    'runs/RUN_2026-09-03_06-54-41/21-openroad-generatepdn/openroad-generatepdn.l             
+                    og'…                                                                                     
+Reading timing models for corner nom_tt_025C_1v80…                                                           
+Reading timing library for the 'nom_tt_025C_1v80' corner at                                                  
+'/home/obijuan/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd
+_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…                                                               
+Reading OpenROAD database at                                                                                 
+'/home/obijuan/Develop/Learn-open-silicon/wiki/Log/examples/puerta_not/runs/RUN_2026-09-03_06-54-41/19-openro
+ad-tapendcapinsertion/inv.odb'…                                                                              
+Reading design constraints file at                                                                           
+'/nix/store/lcvld6fc4m68z364dyg91rkipah5cj6n-python3-3.13.9-env/lib/python3.13/site-packages/librelane/script
+s/base.sdc'…                                                                                                 
+[06:54:46] WARNING  [STA-0366] port '__VIRTUAL_CLK__' not found.                              openroad.py:314
+[INFO] Using clock __VIRTUAL_CLK__…                                                                          
+[INFO] Setting output delay to: 2.0                                                                          
+[INFO] Setting input delay to: 2.0                                                                           
+[06:54:46] WARNING  [STA-0366] port '__VIRTUAL_CLK__' not found.                              openroad.py:314
+[INFO] Setting load to: 0.033442                                                                             
+[INFO] Setting clock uncertainty to: 0.25                                                                    
+[INFO] Setting clock transition to: 0.1499999999999999944488848768742172978818416595458984375                
+[06:54:46] WARNING  [STA-0419] transition time can not be specified for virtual clocks.       openroad.py:314
+[INFO] Setting timing derate to: 5.0%                                                                        
+[06:54:46] WARNING  [STA-0450] virtual clock __VIRTUAL_CLK__ can not be propagated.           openroad.py:314
+[INFO] Setting global connections...                                                                         
+[INFO ODB-0403] 0 connections made, 0 conflicts skipped.                                                     
+[06:54:46] ERROR    [PDN-0185] Insufficient width (2.30 um) to add straps on layer met4 in    openroad.py:312
+                    grid "stdcell_grid" with total strap width 4.9 um and offset 16.3 um.                    
+PDN-0185                                                                                                     
+Classic - Stage 21 - Generate PDN ━━━━━━━━━━╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 20/80 0:00:05
+[06:54:46] WARNING  The following warnings were generated by the flow:                            flow.py:699
+[06:54:46] WARNING  [OpenROAD.CheckSDCFiles] 'PNR_SDC_FILE' is not defined. Using generic         flow.py:701
+                    fallback SDC for OpenROAD PnR steps.                                                     
+[06:54:46] WARNING  [OpenROAD.CheckSDCFiles] 'SIGNOFF_SDC_FILE' is not defined. Using generic     flow.py:701
+                    fallback SDC for OpenROAD PnR steps.                                                     
+[06:54:46] WARNING  [OpenROAD.Floorplan] [STA-0366] port '__VIRTUAL_CLK__' not found. (and 7      flow.py:701
+                    similar warnings)                                                                        
+[06:54:46] WARNING  [OpenROAD.Floorplan] [STA-0419] transition time can not be specified for      flow.py:701
+                    virtual clocks. (and 3 similar warnings)                                                 
+[06:54:46] WARNING  [OpenROAD.Floorplan] [STA-0450] virtual clock __VIRTUAL_CLK__ can not be      flow.py:701
+                    propagated. (and 3 similar warnings)                                                     
+[06:54:46] ERROR    The following error was encountered while running the flow:               __main__.py:189
+                    OpenROAD.GeneratePDN failed with the following errors:                                   
+                    [PDN-0185] Insufficient width (2.30 um) to add straps on layer met4 in                   
+                    grid "stdcell_grid" with total strap width 4.9 um and offset 16.3 um.                    
+[06:54:46] ERROR    LibreLane will now quit.                                                  __main__.py:190
+[nix-shell:~/Develop/Learn-open-silicon/wiki/Log/examples/puerta_not]$ 
+```
+
+
 
 
 🚧 TODO 🚧 
