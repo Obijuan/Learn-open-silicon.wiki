@@ -1,3 +1,6 @@
+> [!NOTE]
+> Este tutorial se ha migrado a mdbook. Accede a este enlace: [https://obijuan.github.io/Learn-open-silicon/](https://obijuan.github.io/Learn-open-silicon/)
+
 # Viaje al centro de los chips
 
 Notas y documentacion sobre el nivel más bajo de los circuitos: transistores en silicio. Es el nivel fundamental, que enlaza directamente con los átomos, la física y la química. Todo el edificio de nuestra tecnología actual parte de este punto
